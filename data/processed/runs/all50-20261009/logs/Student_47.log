@@ -1,0 +1,11 @@
+completed=1/1
+processed=1 failed=0 needs_review=1 skipped=0 output_count=1 page_errors={}
+
+--- STDERR ---
+WARNING:assessment_ingestion.vision:Transient Google Vision transport error; retry=1.
+WARNING:assessment_ingestion.llm:Gemini request retrying; status=429 retry=1
+WARNING:assessment_ingestion.llm:Gemini request retrying; status=429 retry=2
+WARNING:assessment_ingestion.llm_postprocessing:LLM assignment batch fell back to review; error_code=llm_http_429 pages=[1, 2]
+WARNING:assessment_ingestion.llm:Gemini request retrying; status=429 retry=1
+WARNING:assessment_ingestion.llm:Gemini request retrying; status=429 retry=2
+WARNING:assessment_ingestion.llm_postprocessing:LLM assignment batch fell back to review; error_code=llm_http_429 pages=[3, 4]

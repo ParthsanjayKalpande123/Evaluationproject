@@ -1,0 +1,4 @@
+method,character_accuracy_percent,word_accuracy_percent,normalized_edit_similarity_percent,sample_size,coverage_percent
+Google Vision OCR + source segmentation,53.68,11.04,61.43,29,96.55
+Google Vision OCR + preprocessing,,,,,Preprocessed OCR run not supplied
+Trustworthy Assessment Ingestion (generalized + MCQ layout),63.87,23.38,67.12,29,96.55

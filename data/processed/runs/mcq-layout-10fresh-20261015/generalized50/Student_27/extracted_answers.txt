@@ -1,0 +1,35 @@
+Q1 - ) . B
+Q2 - ) . C
+Q3 - ) . D
+Q4 - ખો- ) - B
+Q5 - ) . A
+Q6 - ) . AÐA
+Q7 - ) . B
+Q8 - ) B
+Q9 - ) . A
+Q10 - ) B
+Q11 - ) . B
+Q12 - ) . C
+Q13 - ) . B
+Q14 - ) . C IS ) . D
+Q15 - [MISSING — REVIEW REQUIRED]
+Q16 - ) . D
+Q17 - ) . BA
+Q18 - ) . B
+Q19 - ) B 10722
+Q20 - ) . C es
+Q21 - Supervised learn arning TS use to predict Linear the out come b navic by providing bayes , earstin . Example , data to be train and test . regression health , care . on data science are finance finance , , major application
+Q22 - ) . Model M1 might preking is of the the correct correct wrong , , and algorith algorith as it could for for training right be the feature Th or - balance the selation 9 not way of evaluation doing normalization or good te of data willout ( 3 ) / 03 / P
+Q23 - ) . Regression шад regression problem . in S ( 2 ) 103
+Q24 - ) . Elucidate is a way to required because imbalance data can
+Q25 - ) . Two IS a of data Heats are well Label Like label CSU , . Json
+Q26 - ) . Structured data are data type is atype of data that is partialy Semi- Structured m data we can use visualization . techniqe Outlier
+Q27 - ) . To find out an or Box plot and with another methods Scatter plot Like of data that are way to to processing and
+Q28 - ) . Data pre Labocessing . TS a type data cleaning calculate the distance in KNN . Example :
+Q29 - Data effeat normalization the result of . is
+Q30 - ) . Continouss attribute can be discretized by
+Q31 - ) . k in k - means algorith stand for k
+Q32 - ) . Some hyperparameters of machine learning algorithms : -epach A & andysis TS to analys He output of the prediction IM Jobom ( se mypony graper fow of
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - ) . Radial Basis function kernel in חה SUM

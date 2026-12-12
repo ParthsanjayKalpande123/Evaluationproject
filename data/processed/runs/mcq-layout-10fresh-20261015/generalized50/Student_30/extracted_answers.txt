@@ -1,0 +1,35 @@
+Q1 - [MISSING — REVIEW REQUIRED]
+Q2 - C
+Q3 - D R
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - A J 7B 7 % analysis such as data profiling data cleansing .... ( 29 because Data normalization is used to scale kan huge data So , it can be presented in a smaller range . number of as the k is the constant that we it can be represented Х group or cluster of those unlabted data points .
+Q6 - [MISSING — REVIEW REQUIRED]
+Q7 - [MISSING — REVIEW REQUIRED]
+Q8 - . D
+Q9 - A
+Q10 - A
+Q11 - B
+Q12 - [MISSING — REVIEW REQUIRED]
+Q13 - B ( 14 ) C
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - ) B ( 16 C B
+Q16 - [MISSING — REVIEW REQUIRED]
+Q17 - [MISSING — REVIEW REQUIRED]
+Q18 - C
+Q19 - B
+Q20 - B ( 21 supervised learning is a type mecline learning algorithon that Use lobelled data to train the machine learning dataset .
+Q21 - [MISSING — REVIEW REQUIRED]
+Q22 - Model M1 is not good since the accuracy between training and testing testin dataset didn't come with acceptable Value .
+Q23 - Regression analysis is used for supervised learning to find Continuous value of dependent barrable by using one or more independent variable .
+Q24 - - handling missing Value Outlier detection
+Q25 - colab - Jupyter
+Q26 - structured data Semi - structed data . - high good organization not really good organization Ex- Excel , cus , Ex . audio , html , XML - easily understand by computes need to pre do data pre - processin before make computer understand ( 27 ) lower = Q1 - 1.5 ( IQR ) higher = 03 + 1.5 ( IQR )
+Q27 - [MISSING — REVIEW REQUIRED]
+Q28 - Data pre - processing is the process of handling the data before pass it on to to mechine mechine leurning learni algorithm to do the prediction
+Q29 - [MISSING — REVIEW REQUIRED]
+Q30 - continuous value can be any value , Example 1.47 we can discretize them by look at value behind the ( o ) if it is below 5 , it will be I , if it is above 5 it will be 2 .
+Q31 - [MISSING — REVIEW REQUIRED]
+Q32 - linear Regression . - Logistic Regression support Vector machine Random Forest Decision Tree .
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - The 1st classifier is the best the other classifier . because correct data classification and spaces the fax lines far from each other . The send 2nd classifier is good for distance the lines but fail for data classification The 3rd classifier is good for data classification but but the space between two lines are too closed .
+Q35 - - try to classify data classification correctly to - try keep keep space between the two lines as far as possible .

@@ -1,0 +1,870 @@
+{
+  "schema_version": "1.0",
+  "student_id": "Student_10",
+  "source_document_id": "Student_10",
+  "input_sha256": "3e984138fa96f81b216d6350c4c8a7157dece81920fde2ca41c1a3a4037eb44e",
+  "original_provider": "google_vision",
+  "comparison_provider": "huggingface_trocr",
+  "model": "microsoft/trocr-base-handwritten",
+  "device": "cpu",
+  "note": "TrOCR is run on answer-line crops formed from existing OCR word boxes. Text missed by the original OCR may therefore be absent from these crops.",
+  "answers": [
+    {
+      "question_id": "Q1",
+      "original_extracted_text": "C",
+      "original_normalized_text": "C",
+      "original_ocr_confidence": 0.5393525,
+      "trocr_text": "e",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": "C",
+          "trocr_text": "e",
+          "bounding_box": {
+            "x": 890,
+            "y": 1438,
+            "width": 107,
+            "height": 83
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q2",
+      "original_extracted_text": "A",
+      "original_normalized_text": "A",
+      "original_ocr_confidence": 0.985542,
+      "trocr_text": "not",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": "A",
+          "trocr_text": "not",
+          "bounding_box": {
+            "x": 907,
+            "y": 1729,
+            "width": 89,
+            "height": 78
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q3",
+      "original_extracted_text": "D",
+      "original_normalized_text": "D",
+      "original_ocr_confidence": 0.951771,
+      "trocr_text": "d",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": "D",
+          "trocr_text": "d",
+          "bounding_box": {
+            "x": 901,
+            "y": 2043,
+            "width": 63,
+            "height": 82
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q4",
+      "original_extracted_text": "D\nS. A",
+      "original_normalized_text": "D S. A",
+      "original_ocr_confidence": 0.6743449,
+      "trocr_text": "d\ns. A",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": "D",
+          "trocr_text": "d",
+          "bounding_box": {
+            "x": 959,
+            "y": 2369,
+            "width": 72,
+            "height": 83
+          }
+        },
+        {
+          "page_number": 1,
+          "vision_text": "S. A",
+          "trocr_text": "s. A",
+          "bounding_box": {
+            "x": 712,
+            "y": 2669,
+            "width": 282,
+            "height": 69
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q5",
+      "original_extracted_text": "",
+      "original_normalized_text": "",
+      "original_ocr_confidence": null,
+      "trocr_text": "",
+      "lines": [],
+      "status": "no_usable_word_boxes"
+    },
+    {
+      "question_id": "Q6",
+      "original_extracted_text": "B",
+      "original_normalized_text": "B",
+      "original_ocr_confidence": 0.5876736,
+      "trocr_text": "13",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": "B",
+          "trocr_text": "13",
+          "bounding_box": {
+            "x": 944,
+            "y": 2925,
+            "width": 95,
+            "height": 95
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q7",
+      "original_extracted_text": "B",
+      "original_normalized_text": "B",
+      "original_ocr_confidence": 0.89689535,
+      "trocr_text": "mbbes",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": "B",
+          "trocr_text": "mbbes",
+          "bounding_box": {
+            "x": 965,
+            "y": 3258,
+            "width": 76,
+            "height": 83
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q8",
+      "original_extracted_text": "A",
+      "original_normalized_text": "A",
+      "original_ocr_confidence": 0.990107,
+      "trocr_text": "a",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": "A",
+          "trocr_text": "a",
+          "bounding_box": {
+            "x": 976,
+            "y": 3535,
+            "width": 84,
+            "height": 78
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q9",
+      "original_extracted_text": "D",
+      "original_normalized_text": "D",
+      "original_ocr_confidence": 0.93080986,
+      "trocr_text": "sp",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": "D",
+          "trocr_text": "sp",
+          "bounding_box": {
+            "x": 971,
+            "y": 3768,
+            "width": 92,
+            "height": 90
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q10",
+      "original_extracted_text": ". B",
+      "original_normalized_text": ". B",
+      "original_ocr_confidence": 0.9465611,
+      "trocr_text": "\" B.",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": ". B",
+          "trocr_text": "\" B.",
+          "bounding_box": {
+            "x": 826,
+            "y": 4108,
+            "width": 230,
+            "height": 77
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q11",
+      "original_extracted_text": "C",
+      "original_normalized_text": "C",
+      "original_ocr_confidence": 0.5684664,
+      "trocr_text": "c",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": "C",
+          "trocr_text": "c",
+          "bounding_box": {
+            "x": 983,
+            "y": 4371,
+            "width": 60,
+            "height": 67
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q12",
+      "original_extracted_text": ". с",
+      "original_normalized_text": ". с",
+      "original_ocr_confidence": 0.905810295,
+      "trocr_text": "2. C.",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": ". с",
+          "trocr_text": "2. C.",
+          "bounding_box": {
+            "x": 794,
+            "y": 4629,
+            "width": 276,
+            "height": 83
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q13",
+      "original_extracted_text": ". B",
+      "original_normalized_text": ". B",
+      "original_ocr_confidence": 0.86851648,
+      "trocr_text": "3. B.",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": ". B",
+          "trocr_text": "3. B.",
+          "bounding_box": {
+            "x": 777,
+            "y": 4909,
+            "width": 303,
+            "height": 88
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q14",
+      "original_extracted_text": ". C",
+      "original_normalized_text": ". C",
+      "original_ocr_confidence": 0.81448945,
+      "trocr_text": "t. C.",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": ". C",
+          "trocr_text": "t. C.",
+          "bounding_box": {
+            "x": 776,
+            "y": 5170,
+            "width": 286,
+            "height": 102
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q15",
+      "original_extracted_text": "C",
+      "original_normalized_text": "C",
+      "original_ocr_confidence": 0.51607394,
+      "trocr_text": "c",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": "C",
+          "trocr_text": "c",
+          "bounding_box": {
+            "x": 959,
+            "y": 5458,
+            "width": 90,
+            "height": 100
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q16",
+      "original_extracted_text": "C",
+      "original_normalized_text": "C",
+      "original_ocr_confidence": 0.8086262,
+      "trocr_text": "c",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": "C",
+          "trocr_text": "c",
+          "bounding_box": {
+            "x": 973,
+            "y": 5725,
+            "width": 97,
+            "height": 94
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q17",
+      "original_extracted_text": ". B",
+      "original_normalized_text": ". B",
+      "original_ocr_confidence": 0.9580800549999999,
+      "trocr_text": "t. B.",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": ". B",
+          "trocr_text": "t. B.",
+          "bounding_box": {
+            "x": 776,
+            "y": 6010,
+            "width": 265,
+            "height": 116
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q18",
+      "original_extracted_text": "C",
+      "original_normalized_text": "C",
+      "original_ocr_confidence": 0.8048293,
+      "trocr_text": "c",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": "C",
+          "trocr_text": "c",
+          "bounding_box": {
+            "x": 925,
+            "y": 6298,
+            "width": 96,
+            "height": 91
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q19",
+      "original_extracted_text": "B",
+      "original_normalized_text": "B",
+      "original_ocr_confidence": 0.95777696,
+      "trocr_text": "B",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": "B",
+          "trocr_text": "B",
+          "bounding_box": {
+            "x": 977,
+            "y": 6602,
+            "width": 87,
+            "height": 93
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q20",
+      "original_extracted_text": ". C",
+      "original_normalized_text": ". C",
+      "original_ocr_confidence": 0.609234,
+      "trocr_text": "to provide",
+      "lines": [
+        {
+          "page_number": 1,
+          "vision_text": ". C",
+          "trocr_text": "to provide",
+          "bounding_box": {
+            "x": 855,
+            "y": 6858,
+            "width": 269,
+            "height": 54
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q21",
+      "original_extracted_text": "12010",
+      "original_normalized_text": "12010",
+      "original_ocr_confidence": 0.5893036,
+      "trocr_text": "0 0",
+      "lines": [
+        {
+          "page_number": 4,
+          "vision_text": "12010",
+          "trocr_text": "0 0",
+          "bounding_box": {
+            "x": 2823,
+            "y": 1699,
+            "width": 194,
+            "height": 69
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q22",
+      "original_extracted_text": "",
+      "original_normalized_text": "",
+      "original_ocr_confidence": null,
+      "trocr_text": "",
+      "lines": [],
+      "status": "no_usable_word_boxes"
+    },
+    {
+      "question_id": "Q23",
+      "original_extracted_text": "",
+      "original_normalized_text": "",
+      "original_ocr_confidence": null,
+      "trocr_text": "",
+      "lines": [],
+      "status": "no_usable_word_boxes"
+    },
+    {
+      "question_id": "Q24",
+      "original_extracted_text": ". Two challenges\nof Machine learning :\n- Supervise learning , it's predict on Lable of variable\nto find out the input of feature and output by\ntarget\nClustering 2 Clustering is is part part of of unsupervised\nLearning , that that it Learn as Sub - group of variable\nbe like the the k K - - mea means algorithm 3",
+      "original_normalized_text": ". Two challenges of Machine learning : - Supervise learning , it's predict on Lable of variable to find out the input of feature and output by target Clustering 2 Clustering is is part part of of unsupervised Learning , that that it Learn as Sub - group of variable be like the the k K - - mea means algorithm 3",
+      "original_ocr_confidence": 0.8959640717741936,
+      "trocr_text": "24 . Two challenges of machine learning :\n( . Supervise learning , it's predict on table of variable\n# to find out the input of feature and output by\ntarget .\n( clustering : clustering is part of unsupervised\nexclaiming that it learn as sub-group of variable .\nI believe the k-means algorithm .",
+      "lines": [
+        {
+          "page_number": 3,
+          "vision_text": ". Two challenges of Machine learning :",
+          "trocr_text": "24 . Two challenges of machine learning :",
+          "bounding_box": {
+            "x": 496,
+            "y": 1246,
+            "width": 3008,
+            "height": 214
+          }
+        },
+        {
+          "page_number": 3,
+          "vision_text": "- Supervise learning , it's predict on Lable of variable",
+          "trocr_text": "( . Supervise learning , it's predict on table of variable",
+          "bounding_box": {
+            "x": 708,
+            "y": 1496,
+            "width": 4027,
+            "height": 161
+          }
+        },
+        {
+          "page_number": 3,
+          "vision_text": "to find out the input of feature and output by",
+          "trocr_text": "# to find out the input of feature and output by",
+          "bounding_box": {
+            "x": 731,
+            "y": 1724,
+            "width": 3902,
+            "height": 186
+          }
+        },
+        {
+          "page_number": 3,
+          "vision_text": "target",
+          "trocr_text": "target .",
+          "bounding_box": {
+            "x": 743,
+            "y": 2021,
+            "width": 401,
+            "height": 143
+          }
+        },
+        {
+          "page_number": 3,
+          "vision_text": "Clustering 2 Clustering is is part part of of unsupervised",
+          "trocr_text": "( clustering : clustering is part of unsupervised",
+          "bounding_box": {
+            "x": 828,
+            "y": 2230,
+            "width": 3745,
+            "height": 201
+          }
+        },
+        {
+          "page_number": 3,
+          "vision_text": "Learning , that that it Learn as Sub - group of variable",
+          "trocr_text": "exclaiming that it learn as sub-group of variable .",
+          "bounding_box": {
+            "x": 687,
+            "y": 2457,
+            "width": 3953,
+            "height": 260
+          }
+        },
+        {
+          "page_number": 3,
+          "vision_text": "be like the the k K - - mea means algorithm 3",
+          "trocr_text": "I believe the k-means algorithm .",
+          "bounding_box": {
+            "x": 700,
+            "y": 2729,
+            "width": 2461,
+            "height": 195
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q25",
+      "original_extracted_text": "",
+      "original_normalized_text": "",
+      "original_ocr_confidence": null,
+      "trocr_text": "",
+      "lines": [],
+      "status": "no_usable_word_boxes"
+    },
+    {
+      "question_id": "Q26",
+      "original_extracted_text": "",
+      "original_normalized_text": "",
+      "original_ocr_confidence": null,
+      "trocr_text": "",
+      "lines": [],
+      "status": "no_usable_word_boxes"
+    },
+    {
+      "question_id": "Q27",
+      "original_extracted_text": "",
+      "original_normalized_text": "",
+      "original_ocr_confidence": null,
+      "trocr_text": "",
+      "lines": [],
+      "status": "no_usable_word_boxes"
+    },
+    {
+      "question_id": "Q28",
+      "original_extracted_text": "Data pre - processing is tramforming data from raw data\ninto data that effeciency or Structure data .\nad\ndata",
+      "original_normalized_text": "Data pre - processing is tramforming data from raw data into data that effeciency or Structure data . ad data",
+      "original_ocr_confidence": 0.9273211140000001,
+      "trocr_text": "28 . Data pre-processing is transforming data from raw data\nI onto data that efficiency or structure data ...\n0 0\ndata",
+      "lines": [
+        {
+          "page_number": 4,
+          "vision_text": "Data pre - processing is tramforming data from raw data",
+          "trocr_text": "28 . Data pre-processing is transforming data from raw data",
+          "bounding_box": {
+            "x": 544,
+            "y": 1843,
+            "width": 3106,
+            "height": 136
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "into data that effeciency or Structure data .",
+          "trocr_text": "I onto data that efficiency or structure data ...",
+          "bounding_box": {
+            "x": 536,
+            "y": 2019,
+            "width": 2375,
+            "height": 105
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "ad",
+          "trocr_text": "0 0",
+          "bounding_box": {
+            "x": 3030,
+            "y": 2102,
+            "width": 114,
+            "height": 73
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "data",
+          "trocr_text": "data",
+          "bounding_box": {
+            "x": 1776,
+            "y": 2350,
+            "width": 165,
+            "height": 57
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q29",
+      "original_extracted_text": ". We need normalization , is required in K - NN because\nK- nearest neighbor is use classification to identify the\ndataset . K - run Can pointed the nearest of variable\nbetween two Or . more clusters .",
+      "original_normalized_text": ". We need normalization , is required in K - NN because K- nearest neighbor is use classification to identify the dataset . K - run Can pointed the nearest of variable between two Or . more clusters .",
+      "original_ocr_confidence": 0.8312073641025641,
+      "trocr_text": "29 . I've need normalization , I required in K.NN because\n# K-nearest neighbor is use classification to identify the\n' dataset . KENN can pointed the nearest of variable .\nIbehoeen two or more clusters .",
+      "lines": [
+        {
+          "page_number": 4,
+          "vision_text": ". We need normalization , is required in K - NN because",
+          "trocr_text": "29 . I've need normalization , I required in K.NN because",
+          "bounding_box": {
+            "x": 374,
+            "y": 2418,
+            "width": 3062,
+            "height": 117
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "K- nearest neighbor is use classification to identify the",
+          "trocr_text": "# K-nearest neighbor is use classification to identify the",
+          "bounding_box": {
+            "x": 518,
+            "y": 2568,
+            "width": 2953,
+            "height": 161
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "dataset . K - run Can pointed the nearest of variable",
+          "trocr_text": "' dataset . KENN can pointed the nearest of variable .",
+          "bounding_box": {
+            "x": 533,
+            "y": 2748,
+            "width": 2786,
+            "height": 139
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "between two Or . more clusters .",
+          "trocr_text": "Ibehoeen two or more clusters .",
+          "bounding_box": {
+            "x": 531,
+            "y": 2922,
+            "width": 1755,
+            "height": 137
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q30",
+      "original_extracted_text": "",
+      "original_normalized_text": "",
+      "original_ocr_confidence": null,
+      "trocr_text": "",
+      "lines": [],
+      "status": "no_usable_word_boxes"
+    },
+    {
+      "question_id": "Q31",
+      "original_extracted_text": "k is numberical of cluster ..",
+      "original_normalized_text": "k is numberical of cluster ..",
+      "original_ocr_confidence": 0.7523586516666667,
+      "trocr_text": "\" I know numerical of clusters . \"",
+      "lines": [
+        {
+          "page_number": 3,
+          "vision_text": "k is numberical of cluster ..",
+          "trocr_text": "\" I know numerical of clusters . \"",
+          "bounding_box": {
+            "x": 765,
+            "y": 414,
+            "width": 2108,
+            "height": 118
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q32",
+      "original_extracted_text": "",
+      "original_normalized_text": "",
+      "original_ocr_confidence": null,
+      "trocr_text": "",
+      "lines": [],
+      "status": "no_usable_word_boxes"
+    },
+    {
+      "question_id": "Q33",
+      "original_extracted_text": "",
+      "original_normalized_text": "",
+      "original_ocr_confidence": null,
+      "trocr_text": "",
+      "lines": [],
+      "status": "no_usable_word_boxes"
+    },
+    {
+      "question_id": "Q34",
+      "original_extracted_text": ". Now we point on three different SVM classi fires\n. A\nby Fig , Fig . B and Fig . C\nAS\n- Fig . A : It close to data cluster , We Can Said it no\nIt's not good .\n~ Fig . B : The data cluster stay inside linear boundaries ,\nNo good . CND осот AL\n• Fig.c : The data cluster far from Linear boundaries ,\nwo b\nGood .\n= > Fig . c better than Fig . A and Fig . B.\nงา",
+      "original_normalized_text": ". Now we point on three different SVM classi fires . A by Fig , Fig . B and Fig . C AS - Fig . A : It close to data cluster , We Can Said it no It's not good . ~ Fig . B : The data cluster stay inside linear boundaries , No good . CND осот AL • Fig.c : The data cluster far from Linear boundaries , wo b Good . = > Fig . c better than Fig . A and Fig . B. งา",
+      "original_ocr_confidence": 0.8407407811956522,
+      "trocr_text": "\" 34 ( now we point on three different sum classifies\n\" They Fight , Fig. Brand , Fig. ( ( permanent dead link\n( \" Fig.A. It close to data cluster , we can said # It #\nits not good .\n( \" Fig.B. The data cluster stag inside linear boundaries ,\nThe main good man was a member of the American American\n( ( Fig.c. : The data cluster far from linear boundaries ,\n0 0\nGood .\n# Big-c better than Fig.A. and Fig.B. \"",
+      "lines": [
+        {
+          "page_number": 4,
+          "vision_text": ". Now we point on three different SVM classi fires",
+          "trocr_text": "\" 34 ( now we point on three different sum classifies",
+          "bounding_box": {
+            "x": 411,
+            "y": 36,
+            "width": 2748,
+            "height": 154
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "by Fig . A , Fig . B and Fig . C AS",
+          "trocr_text": "\" They Fight , Fig. Brand , Fig. ( ( permanent dead link",
+          "bounding_box": {
+            "x": 534,
+            "y": 224,
+            "width": 2876,
+            "height": 158
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "- Fig . A : It close to data cluster , We Can Said it no",
+          "trocr_text": "( \" Fig.A. It close to data cluster , we can said # It #",
+          "bounding_box": {
+            "x": 544,
+            "y": 412,
+            "width": 3008,
+            "height": 149
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "It's not good .",
+          "trocr_text": "its not good .",
+          "bounding_box": {
+            "x": 572,
+            "y": 609,
+            "width": 689,
+            "height": 113
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "~ Fig . B : The data cluster stay inside linear boundaries ,",
+          "trocr_text": "( \" Fig.B. The data cluster stag inside linear boundaries ,",
+          "bounding_box": {
+            "x": 535,
+            "y": 808,
+            "width": 3134,
+            "height": 147
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "No good . CND осот AL",
+          "trocr_text": "The main good man was a member of the American American",
+          "bounding_box": {
+            "x": 612,
+            "y": 961,
+            "width": 2771,
+            "height": 193
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "• Fig.c : The data cluster far from Linear boundaries ,",
+          "trocr_text": "( ( Fig.c. : The data cluster far from linear boundaries ,",
+          "bounding_box": {
+            "x": 552,
+            "y": 1170,
+            "width": 3100,
+            "height": 166
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "wo b",
+          "trocr_text": "0 0",
+          "bounding_box": {
+            "x": 2503,
+            "y": 1315,
+            "width": 302,
+            "height": 62
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "Good .",
+          "trocr_text": "Good .",
+          "bounding_box": {
+            "x": 618,
+            "y": 1415,
+            "width": 273,
+            "height": 76
+          }
+        },
+        {
+          "page_number": 4,
+          "vision_text": "= > Fig . c better than Fig . A and งา Fig . B.",
+          "trocr_text": "# Big-c better than Fig.A. and Fig.B. \"",
+          "bounding_box": {
+            "x": 539,
+            "y": 1575,
+            "width": 2298,
+            "height": 196
+          }
+        }
+      ],
+      "status": "complete"
+    },
+    {
+      "question_id": "Q35",
+      "original_extracted_text": "",
+      "original_normalized_text": "",
+      "original_ocr_confidence": null,
+      "trocr_text": "",
+      "lines": [],
+      "status": "no_usable_word_boxes"
+    }
+  ]
+}

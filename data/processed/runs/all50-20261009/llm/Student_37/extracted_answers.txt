@@ -1,0 +1,35 @@
+Q1 - [MISSING — REVIEW REQUIRED]
+Q2 - C.
+Q3 - B goyer abbig bugre bre WY от but at upon wh
+Q4 - C
+Q5 - C
+Q6 - С с Э.С
+Q7 - [MISSING — REVIEW REQUIRED]
+Q8 - . С
+Q9 - C
+Q10 - B
+Q11 - C.
+Q12 - C.
+Q13 - A.
+Q14 - C
+Q15 - C
+Q16 - C
+Q17 - A.
+Q18 - B.
+Q19 - [MISSING — REVIEW REQUIRED]
+Q20 - C
+Q21 - Supervised learning B a type of machine learning which has data set of output and imput feature , such as it can predict the future output value based on the human expert mput value or . either way .
+Q22 - Mode M1 has accuracy on training dataset as 99 % and 30 % on . testing dataset because in the traming dataset it might be easy for . model ML to make prediction and for the actual testing dataset model MI might required outlier detection , data deanup such as handling missing value for the model M1 to make more accurate prediction .
+Q23 - Regression Analysis B the process of understanding and estimating the . relationship among variable .
+Q24 - Two challenges of machine learning Hard to find efficient dataset for the training proccess which . dataset is a very important part during training the machine it . could affect the afterward result . G Algorithm structure - time efficient . if the algorithm has bad performance in proccessing the dataset then it could affect the . duration to take to train the machine .
+Q25 - Two major application of data science are . Tesla Software chatgpt .
+Q26 - Structured data 13 ° a type of data that has organized data and . fixed format . This type of data в easy to . organized , sorted and . process . Semi - Structure data 13 a type of data that has no organized data but M fixed format . This type of data need to do data dean up to become structured data .
+Q27 - To find outlier in the data we have 4 method : Statistical method Distance - based method . - Visualization . - Machine Learing Algorithm . ©
+Q28 - Data pre - processing B a method of cleaning up the data make . the dataset organize and x understand the relationship of the 0 data . easy to .
+Q29 - Data Normalization . required in K - NN because K - NN require to find . K number of closest relation between dataset so m order to do that . it requires data normalization .
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - K m k - means algorithm B the number of dusters that formed after the proccess which data in each cluster has similar data point .
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

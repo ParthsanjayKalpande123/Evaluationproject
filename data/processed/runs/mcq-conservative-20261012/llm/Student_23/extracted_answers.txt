@@ -1,0 +1,35 @@
+Q1 - A & 12 = 2 , it mear , have 2 cluster , If 12 = 3 It mean it has
+Q2 - [MISSING — REVIEW REQUIRED]
+Q3 - A cluster , and so , on . normalization is required Tn K - NN because in
+Q4 - C
+Q5 - [MISSING — REVIEW REQUIRED]
+Q6 - D
+Q7 - B
+Q8 - A
+Q9 - D
+Q10 - B LL . B
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - L3 . B
+Q13 - [MISSING — REVIEW REQUIRED]
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - [MISSING — REVIEW REQUIRED]
+Q16 - [MISSING — REVIEW REQUIRED]
+Q17 - A
+Q18 - D 1/4
+Q19 - A
+Q20 - B
+Q21 - Supervised learning is a process providing the Input data as well as the correct output stara to the Training data set Th machme Learning model .
+Q22 - A model MI give 99 % . of accuracy for trainning dataset and give 30 % . of accuracy for testing dataset . when the Traming data set the machine applie the machine learming of algorithms and it make the accuracy Training data set as gg . % . When doing the data testing there TS hot yet applied the machine learning algorithm that why ти In testing data have only 30 % of accuracy .
+Q23 - Regression analysis Is a machine leaming Technique use to predict the descret value in the dataset . £ 40,3 , { spam , no spam ) .
+Q24 - Two Challengs of Machine learning : - Hard to collecting the data set and use the data to do the Processing and make the data cleansing . Challengs to manage the dataset in machime learing process . - Can't give the 100 7. correct output and have a problem to analyze the output .
+Q25 - List out any two major application of data science - Health care application : help to analyze the health car system . - Finance application . help in the Finance system .
+Q26 - Distinguish between the terms : Structure data and Semi - structure data + Structure data : data with a high degrees of organization and easy to understand + Semi - structure data : data with some degrees of organizational .
+Q27 - to find out her in the data we need to do the processi usmg outler Technique Tn Machme learing algorithm : - Detection : Defect the data in the data set . - Imputation : find the outheer data in data set .
+Q28 - Data pre - processing is a process we are collect ing the data , prepare data in the dataset , prepare the dataset for the data training in Machine Learning algorithms .
+Q29 - Data Data normalization need k - NN algorithm to do the Process in Data normalization and it help Dada normortization to make the data easy to do the process .
+Q30 - The continuous attributes are discretized Is because the value of the data in the data set are in the quantitative data and in can compresse in a mumber and all the data are can compress in the number . 4/4
+Q31 - K in K - means algorithms mean the number of cluster
+Q32 - Name few hyperparameters of machime learning algorithm - - Nearest Neighbor Naive Baye KNN Linear regression Support vector machine ( SVM ) - Nuoral Networks - K - mean- clustering - Association Rules - Q- Learning . - Temporal difference ( TO ) .
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

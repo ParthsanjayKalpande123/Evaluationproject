@@ -1,0 +1,35 @@
+Q1 - D
+Q2 - C Name : E Socmean ID
+Q3 - A
+Q4 - B
+Q5 - C
+Q6 - B
+Q7 - A
+Q8 - A
+Q9 - D banking
+Q10 - C
+Q11 - B
+Q12 - C
+Q13 - B
+Q14 - C
+Q15 - D
+Q16 - C
+Q17 - H
+Q18 - C
+Q19 - B
+Q20 - C E
+Q21 - % supervised learning is using tabel label data for prediction . It will predict the * model input based on the lable label and output are already disired . Example . Irnear regression , logistic regression
+Q22 - / . For model M the accuracy with- with between between the the traming traming and festing dataset is too far . Atleast the testing should be in a range of 70-80 % . accuracy . There's might be some problems when splitting dad dataset for training . The best ratro should be 80:20 which means
+Q23 - / Regression analysis is used for analysre the discrete value such as the stock price prediction , house price or to find specific number of data .
+Q24 - [MISSING — REVIEW REQUIRED]
+Q25 - [MISSING — REVIEW REQUIRED]
+Q26 - / Structured Us Semi - Structured data . + semi - structure data + structured data form of JSON , XML F : a form of exat , csv , relational database - can only understand by computer easy to read a standard data not fully standard has corresponding dala tyes - does not have
+Q27 - / Outrer can be an observation of a data points that Ires on an donormal distance from other data points . We can find it by perform some operation . And it can box plot and whisker plot to fond out detect the outlier ,
+Q28 - / Data pre - processing is a process of preparing data for pe before perform any predration or analysrc . The step of data pre - processing include data cleansing , Prncing missing value , outlier detection , normcirzation , data spliting and many more step before take the data to model .
+Q29 - / Data normalization in K - NN is to transforming the data into a similar sela- Scale . In order perform knind operation . If the cita is not in a similar seter scale it's hurd define K and find its neighbor .
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - / K in k - mean algorithm means number of clusters . center . on the gruen classifiers all those 3 , we can see that the 1st one is the best
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - / Based one : is wider and its next to the clata points . the boundary - Ast : Λ some some data pam ! inside the boundary which it should not . 2nd = there's boundar are are far from data points and the line is too close . 3rd : the
+Q35 - [MISSING — REVIEW REQUIRED]

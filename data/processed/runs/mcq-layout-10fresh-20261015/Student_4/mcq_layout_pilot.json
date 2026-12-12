@@ -1,0 +1,517 @@
+{
+  "schema_version": "1.0",
+  "experiment": "single_student_mcq_layout_pilot",
+  "student_id": "Student_4",
+  "source_document_id": "Student_4",
+  "input_sha256": "5c673b9847d2427a51ece2cee62d9b939c3007bd34af740c77d9b2aec3629e68",
+  "ocr_json": "D:\\Evaltionsystemproject\\data\\processed\\runs\\mcq-layout-10fresh-20261015\\ocr\\Student_4.json",
+  "reference_csv": "D:\\Evaltionsystemproject\\Dataset\\Teacher_manual_marks_Anonymized.csv",
+  "transcription_workbook": "D:\\Evaltionsystemproject\\Dataset\\Students_1_to_50_Extracted_Answers.xlsx",
+  "reference_mapping": "exact Student_ID-to-PDF-stem match; Q1-Q20 values from the same marks row",
+  "reference_questions_scored": 20,
+  "qualifying_layout_pages": [
+    1
+  ],
+  "ambiguous_question_ids": [],
+  "geometry_ambiguous_question_ids": [],
+  "metrics_by_method": {
+    "current_question_segment_text": {
+      "question_count": 20,
+      "nonempty_predictions": 12,
+      "coverage_percent": 60.0,
+      "exact_matches": 0,
+      "exact_match_percent": 0.0,
+      "character_accuracy_percent": -365.0,
+      "word_accuracy_percent": -70.0,
+      "normalized_edit_similarity_percent": 8.82,
+      "reference_characters": 20,
+      "predicted_characters": 94
+    },
+    "page_geometry_with_abstention": {
+      "question_count": 20,
+      "nonempty_predictions": 15,
+      "coverage_percent": 75.0,
+      "exact_matches": 15,
+      "exact_match_percent": 75.0,
+      "character_accuracy_percent": 75.0,
+      "word_accuracy_percent": 75.0,
+      "normalized_edit_similarity_percent": 75.0,
+      "reference_characters": 20,
+      "predicted_characters": 15
+    }
+  },
+  "whole_document_text_metrics": {
+    "sample_pairs": 32,
+    "current_question_segment_text": {
+      "question_count": 32,
+      "nonempty_predictions": 22,
+      "coverage_percent": 68.75,
+      "exact_matches": 0,
+      "exact_match_percent": 0.0,
+      "character_accuracy_percent": 67.87,
+      "word_accuracy_percent": 44.67,
+      "normalized_edit_similarity_percent": 71.83,
+      "reference_characters": 2107,
+      "predicted_characters": 2074
+    },
+    "mcq_layout_decoding_descriptive_text_unchanged": {
+      "question_count": 32,
+      "nonempty_predictions": 25,
+      "coverage_percent": 78.12,
+      "exact_matches": 15,
+      "exact_match_percent": 46.88,
+      "character_accuracy_percent": 72.05,
+      "word_accuracy_percent": 51.86,
+      "normalized_edit_similarity_percent": 74.62,
+      "reference_characters": 2107,
+      "predicted_characters": 1995
+    }
+  },
+  "decoded_choices": [
+    {
+      "question_id": "Q1",
+      "option": "B",
+      "evidence_source": "layout_alignment",
+      "marker_text": "1.",
+      "supporting_question_ids": [
+        "Q1"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 256,
+        "y": 928,
+        "width": 127,
+        "height": 85,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 404,
+        "y": 926,
+        "width": 66,
+        "height": 81,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.0381,
+      "marker_ocr_confidence": 0.871287,
+      "option_ocr_confidence": 0.9570872,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q2",
+      "option": "A",
+      "evidence_source": "layout_alignment",
+      "marker_text": "2.",
+      "supporting_question_ids": [
+        "Q2"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 258,
+        "y": 1138,
+        "width": 165,
+        "height": 99,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 429,
+        "y": 1127,
+        "width": 83,
+        "height": 89,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.1524,
+      "marker_ocr_confidence": 0.79935944,
+      "option_ocr_confidence": 0.97811043,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q3",
+      "option": "A",
+      "evidence_source": "layout_alignment",
+      "marker_text": "3.",
+      "supporting_question_ids": [
+        "Q3"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 259,
+        "y": 1321,
+        "width": 147,
+        "height": 105,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 419,
+        "y": 1310,
+        "width": 79,
+        "height": 96,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.1476,
+      "marker_ocr_confidence": 0.91952425,
+      "option_ocr_confidence": 0.9849271,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q4",
+      "option": "A",
+      "evidence_source": "layout_alignment",
+      "marker_text": "4.",
+      "supporting_question_ids": [
+        "Q4"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 264,
+        "y": 1512,
+        "width": 123,
+        "height": 109,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 411,
+        "y": 1485,
+        "width": 95,
+        "height": 102,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.2905,
+      "marker_ocr_confidence": 0.93151486,
+      "option_ocr_confidence": 0.98484176,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q7",
+      "option": "A",
+      "evidence_source": "layout_alignment",
+      "marker_text": "7.",
+      "supporting_question_ids": [
+        "Q7"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 282,
+        "y": 2073,
+        "width": 142,
+        "height": 96,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 432,
+        "y": 2073,
+        "width": 79,
+        "height": 96,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.0,
+      "marker_ocr_confidence": 0.76060814,
+      "option_ocr_confidence": 0.9780507,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q9",
+      "option": "A",
+      "evidence_source": "layout_alignment",
+      "marker_text": "9.",
+      "supporting_question_ids": [
+        "Q9"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 276,
+        "y": 2392,
+        "width": 162,
+        "height": 115,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 457,
+        "y": 2381,
+        "width": 87,
+        "height": 106,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.1476,
+      "marker_ocr_confidence": 0.53174424,
+      "option_ocr_confidence": 0.9732749,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q11",
+      "option": "B",
+      "evidence_source": "layout_alignment",
+      "marker_text": "11.",
+      "supporting_question_ids": [
+        "Q11"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 2056,
+        "y": 922,
+        "width": 138,
+        "height": 74,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 2234,
+        "y": 917,
+        "width": 55,
+        "height": 67,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.081,
+      "marker_ocr_confidence": 0.7444939,
+      "option_ocr_confidence": 0.9529563,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q12",
+      "option": "C",
+      "evidence_source": "layout_alignment",
+      "marker_text": "12.",
+      "supporting_question_ids": [
+        "Q12"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 2047,
+        "y": 1112,
+        "width": 167,
+        "height": 86,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 2235,
+        "y": 1106,
+        "width": 76,
+        "height": 79,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.0905,
+      "marker_ocr_confidence": 0.92973495,
+      "option_ocr_confidence": 0.78676164,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q13",
+      "option": "B",
+      "evidence_source": "layout_alignment",
+      "marker_text": "13.",
+      "supporting_question_ids": [
+        "Q13"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 2044,
+        "y": 1303,
+        "width": 190,
+        "height": 95,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 2242,
+        "y": 1295,
+        "width": 74,
+        "height": 86,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.119,
+      "marker_ocr_confidence": 0.9391973,
+      "option_ocr_confidence": 0.9456895,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q14",
+      "option": "C",
+      "evidence_source": "layout_alignment",
+      "marker_text": "14.",
+      "supporting_question_ids": [
+        "Q14"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 2057,
+        "y": 1516,
+        "width": 178,
+        "height": 89,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 2253,
+        "y": 1520,
+        "width": 89,
+        "height": 87,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.0286,
+      "marker_ocr_confidence": 0.91638285,
+      "option_ocr_confidence": 0.46849844,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q15",
+      "option": "B",
+      "evidence_source": "layout_alignment",
+      "marker_text": "15.",
+      "supporting_question_ids": [
+        "Q15"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 2062,
+        "y": 1687,
+        "width": 185,
+        "height": 69,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 2268,
+        "y": 1690,
+        "width": 62,
+        "height": 66,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.0143,
+      "marker_ocr_confidence": 0.7247822,
+      "option_ocr_confidence": 0.9760346,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q16",
+      "option": "C",
+      "evidence_source": "layout_alignment",
+      "marker_text": "16.",
+      "supporting_question_ids": [
+        "Q16"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 2071,
+        "y": 1824,
+        "width": 181,
+        "height": 87,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 2264,
+        "y": 1831,
+        "width": 86,
+        "height": 83,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.0476,
+      "marker_ocr_confidence": 0.8927697,
+      "option_ocr_confidence": 0.5925832,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q17",
+      "option": "A",
+      "evidence_source": "layout_alignment",
+      "marker_text": "17.",
+      "supporting_question_ids": [
+        "Q17"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 2063,
+        "y": 1993,
+        "width": 189,
+        "height": 109,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 2268,
+        "y": 1986,
+        "width": 87,
+        "height": 101,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.1048,
+      "marker_ocr_confidence": 0.90689635,
+      "option_ocr_confidence": 0.974022,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q19",
+      "option": "B",
+      "evidence_source": "layout_alignment",
+      "marker_text": "19.",
+      "supporting_question_ids": [
+        "Q19"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 2072,
+        "y": 2359,
+        "width": 186,
+        "height": 75,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 2290,
+        "y": 2359,
+        "width": 79,
+        "height": 75,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.0,
+      "marker_ocr_confidence": 0.673071,
+      "option_ocr_confidence": 0.951519,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q20",
+      "option": "B",
+      "evidence_source": "layout_alignment",
+      "marker_text": "20.",
+      "supporting_question_ids": [
+        "Q20"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 2075,
+        "y": 2545,
+        "width": 239,
+        "height": 68,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 2336,
+        "y": 2545,
+        "width": 66,
+        "height": 68,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.0,
+      "marker_ocr_confidence": 0.9243052,
+      "option_ocr_confidence": 0.968071,
+      "ocr_confidence_calibrated": false
+    }
+  ],
+  "interpolation_suggestions_for_human_review": [],
+  "abstained_question_ids": [
+    "Q5",
+    "Q6",
+    "Q8",
+    "Q10",
+    "Q18"
+  ],
+  "parameters": {
+    "maximum_horizontal_gap_fraction": 0.15,
+    "minimum_marker_option_gap_fraction": -0.01,
+    "minimum_aligned_rows_per_page": 3,
+    "minimum_vertical_sequence_fraction": 0.8,
+    "vertical_tolerance": "max(0.004 * page_height, 0.75 * median OCR word height)",
+    "single_missing_question_interpolation_suggestion": true,
+    "unresolved_or_conflicting_rows": "abstain for human review",
+    "no_external_ocr_calls": true
+  },
+  "limitations": [
+    "One inspected student only; exploratory and not a held-out estimate.",
+    "Teacher-recorded selected options are the target, not answer-key correctness.",
+    "The layout rule improves answer assignment/decoding, not handwriting recognition.",
+    "Uncalibrated Vision word confidence is retained only as source metadata.",
+    "All non-MCQ extracted text remains unchanged; unresolved MCQs are left blank in the experiment metric."
+  ]
+}

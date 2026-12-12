@@ -1,0 +1,35 @@
+Q1 - C
+Q2 - A
+Q3 - D
+Q4 - D S. A
+Q5 - [MISSING — REVIEW REQUIRED]
+Q6 - B
+Q7 - B
+Q8 - A
+Q9 - D
+Q10 - B
+Q11 - C
+Q12 - с
+Q13 - B
+Q14 - C
+Q15 - C
+Q16 - C
+Q17 - B
+Q18 - C
+Q19 - B
+Q20 - C .21 . Supervised Learning is type of machine learning that dataset predict on Lable variable . It used to from input ( teature ) into output ( taget ) Variable .
+Q21 - 12010
+Q22 - [MISSING — REVIEW REQUIRED]
+Q23 - Regression analysis is Statistic method that model Pelationship between dependent Variable and independent variable . In data Science 2 We use regression analysis to predict the numberical of value best on theire Variable .
+Q24 - Two challenges of Machine learning : - Supervise learning , it's predict on Lable of variable to find out the input of feature and output by target Clustering 2 clustering is is part part of of unsupervised Learning , that that it Learn as Sub - group of variable be like the the k K - - mea means algorithm 3
+Q25 - Two major applications of data science . Hospitalities Agriculture
+Q26 - Distinguish between between the terms = Structured data Semi - Structured data Full of Organization 1 Orgonization format format Such as HTML , XML , JSON Computer Can read and - Computer Can read as Lese analyst . HTML , XML , JSON - No need to do data - Need to do pre - proccessing proccessing . Before analyst need to do Can take data and Pre - proccess of data . analyst - Format in Rational Format in Rational data base data base .
+Q27 - [MISSING — REVIEW REQUIRED]
+Q28 - Data pre - processing is tramforming data from raw data into data that effeciency or Structure data . ad data
+Q29 - We need normalization , is required in K - NN because K- nearest neighbor is use classification to identify the dataset . K - run Can pointed the nearest of variable between two Or . more clusters .
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - k is numberical of cluster ..
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - Now we point on three different SVM classi fires . A by Fig , Fig . B and Fig . C AS - Fig . A : It close to data cluster , We Can Said it no It's not good . ~ Fig . B : The data cluster stay inside linear boundaries , No good . CND осот AL • Fig.c : The data cluster far from Linear boundaries , wo b Good . = > Fig . c better than Fig . A and Fig . B. งา
+Q35 - [MISSING — REVIEW REQUIRED]

@@ -1,0 +1,35 @@
+Q1 - d
+Q2 - C
+Q3 - B
+Q4 - A
+Q5 - E
+Q6 - B
+Q7 - B
+Q8 - C
+Q9 - C
+Q10 - B
+Q11 - B
+Q12 - C
+Q13 - 1 B
+Q14 - C
+Q15 - B
+Q16 - C
+Q17 - B
+Q18 - C
+Q19 - B
+Q20 - B
+Q21 - Supervised learning is a type of machine learing that required supervision to learn . It is trained using labeled dataset and it is mainly use d for classification and regression problems . of
+Q22 - Model ML gives 99 % accuracy for training dataset and it gives 30 % of accuracy for terting dataset so the mo del is Overfitting
+Q23 - Regression analysis is the process ) of predicting a numerical value ( target variables based 07 a single or multiple independent variables Two challenges of machine learning =
+Q24 - Finding dataset = very very tedious process that starts from data mining → data prepocessing a fit fit model ( No overfitting ΠΟΥ underfitting ) Training Major applications of dat a science
+Q25 - Health care ་ diabete checker , diagnosing diseases Business 八 chat bot 1 stock prediction
+Q26 - structured data : data that are adable readable by people and usually are in the form of tables . Example = Records im data base Semi - structured structured data = data that readable by and machince . Example : data in Json programmers Format . There are 3 common ways in finding outlier Visualization
+Q27 - Z - score IQR the Data prepocessing is proper proes process of
+Q28 - cleansing , transforming and enriching data to prepare a dataset that can be used more effectively in training machine learning models . Data normalization is required required in in K - 9 NUN is due to the algorithm used in K - TUM . We need to scale
+Q29 - the data points 50 that scatter K data points won't far wide fo from each other . be × ૦ Continuous attributes are it is cretized using
+Q30 - normalization techniques S
+Q31 - clusters .
+Q32 - max - pool entrophy
+Q33 - Gradient descent is used to optize optimize the better algorithm parameters for perf ormance For example , In SVM , it used to maximized marginal value- k in k - means algorithm refer to data points within
+Q34 - A. Acceptable result but can not be considered a good perfor mance B. Unacceptable 1 either the model overfit or underfit the marginal value c . Very good result be cause is high Kernel is Radial Basis Function a function
+Q35 - based that generate hyper planes on the dimensions Hyper parameters . 3

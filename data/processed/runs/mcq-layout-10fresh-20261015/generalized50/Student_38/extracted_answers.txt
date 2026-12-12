@@ -1,0 +1,35 @@
+Q1 - D Completely spilt the data into 2 class that without SVM was the second classifiers , we see that we lost I data data type remaining of but class when we split it out . each ( B )
+Q2 - A 12. C - score or plot it into graph .
+Q3 - B 13. B
+Q4 - C 14.C
+Q5 - B
+Q6 - D
+Q7 - A 18. C
+Q8 - C 19.B
+Q9 - D 20. B #
+Q10 - B
+Q11 - B
+Q12 - [MISSING — REVIEW REQUIRED]
+Q13 - [MISSING — REVIEW REQUIRED]
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - B
+Q16 - C
+Q17 - B
+Q18 - [MISSING — REVIEW REQUIRED]
+Q19 - [MISSING — REVIEW REQUIRED]
+Q20 - [MISSING — REVIEW REQUIRED]
+Q21 - Supervised learning is a modd for prediction base on lable of data of the input ( feature ) and the cutput ( target )
+Q22 - by seeing the result of MI we can say that this model is not relizable with and not the accuracy accuracy in real - time data , since it is get high accuratey train data , but get very low accuratcy only with testi testing data .
+Q23 - regression analysis is a superies learning use to predict the Conti Continuous values .
+Q24 - Elucidate two any challenges of machine learthing the accuracy difference expirement in algorithm Athm dificulty to find a siutable data sets . ( 2 ) | =
+Q25 - 2 major application of data science Image reconiztion - neural lannuage proccessing "
+Q26 - distinguish between the terms . + structured data well understandable structure data format in row and column - easy to take trime + Semi - structured data - some parts are structure and some parts are not un - calorices data data in the row and column but som in Json
+Q27 - we can find outlier of data sets by using Some technique such as
+Q28 - data pre - is processing a proccess to cleaning Our data set .
+Q29 - data data normalization required in K - NN because it's proccess to transter into a smaller re range .
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - [MISSING — REVIEW REQUIRED]
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - Comment on the performance of the classifiers . the first and the three thord classifiers , we can clearly see that
+Q35 - [MISSING — REVIEW REQUIRED]

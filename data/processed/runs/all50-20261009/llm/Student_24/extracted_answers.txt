@@ -1,0 +1,35 @@
+Q1 - 1C
+Q2 - major applications of data science : Fas Facebook : facebook has used data science with various of things , but one major thing they use it for analyze user behavior like what user mostly mostly chick chick like like on on , , what video that usor like to watch then facebook will start pop out those content to user for recommendation . Blood testes in health care . they use to to Banking : they use its to determime their busmess plan . After imput all datar from previous year they can know what their weakness , what to m prove what to create .
+Q3 - / 3.0
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - E. 6.A
+Q6 - [MISSING — REVIEW REQUIRED]
+Q7 - B
+Q8 - C
+Q9 - A
+Q10 - [MISSING — REVIEW REQUIRED]
+Q11 - B
+Q12 - $ 13. B
+Q13 - [MISSING — REVIEW REQUIRED]
+Q14 - C
+Q15 - B
+Q16 - С
+Q17 - B
+Q18 - E C
+Q19 - B
+Q20 - A
+Q21 - supervised learning ning is a a type type of of mach me leaving that use the labeled data which means that we have to provide all data even row and column and also expected out put . Then the machme will start process all data set with specific algorithm lite linear Regression or RNN to find the pattern that can reach the the expected outpl
+Q22 - Comment M1 : it give 99 % accuracy for Haming dataset , and grue 30 % of accuracy for testing . For amy idea , I thanks that it has 1/3 different so at first step we can say , machine didn't use proper algroithm which does not match to their dataset , maybe there is problem net with outlier data is testing dataset , missing data in the dataset , did not use classification metric to determme whether it is 15 good orno . So , restor idea , M1 my should do do data data pre - processing choose proper algorithm , dud the data cleason cleansing , dot the casssificaton metrie .
+Q23 - [MISSING — REVIEW REQUIRED]
+Q24 - [MISSING — REVIEW REQUIRED]
+Q25 - list out
+Q26 - Structure data . фо having table table , , now , column رکے most data are store m excel file t easy to read , clear used for data scrence Example : excel , csv file Semi - structure data . not 100 % structure ☑ some part clear some not not to read easy of compare to structure data . Example : xml , Jeson file
+Q27 - to food outlier in data is a process * of detect detect the ung coup data . That kind of dato com impact result of our mashme leammy too , we can find it like their value does not by seemg H # in the dataset make sense to the data set . We can determme it not in our condition using Z - score . and cat the outlier data if it is Data
+Q28 - preprocessing is a type of process that is used to make sure that our dataset is strong strong enough to process . it has many steps in m data preprocessing suchers date profiting , normalizing . & transforming .
+Q29 - nomalization is a tacchnique that is important in k - NN because it will beater make sure that feature in the data set are scale down between 0 and 1 , the so process of K - NN can до better because feature seems balance .
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - Kom k - means algorithm , is the amount of object that we want the apobject to be . In k - means all object are not komeans assigned to , so find we . the have object to . give specific amout of k to atask
+Q32 - hyperparameters of machine learing are : dataset , classification metric , normalization , outher detection .
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - In the Hbelow 3 chaff classitions , # the first one is the best one . I win explain why . -First triangle one : the boundaries Ime is sepearate the 2 objects well crete did nit до to square , the spee between boundary Ime to the dotted line also maximize . The dotted ime to triangle also not touch with each other . -second = both objects has exceed the motch to sum concept . both ag object boundary line which does not Space should not stay in that third both object are sparated from boundary true & well . but we can see that both Ime can до to near with bother object but it didn't . so first one is the best .
+Q35 - BBF work m SSUM by try my to maximize the space from boundary Ime to dotted Ime and from dotted Ime to object . arad . I maket the hyper to plane with valley between them , so it caster caster sec .

@@ -1,0 +1,35 @@
+Q1 - BA
+Q2 - C
+Q3 - D
+Q4 - C
+Q5 - شما . с
+Q6 - : D
+Q7 - Bado حال ل lob
+Q8 - [MISSING — REVIEW REQUIRED]
+Q9 - D
+Q10 - B ла B
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - C
+Q13 - DC
+Q14 - C
+Q15 - A
+Q16 - C
+Q17 - B
+Q18 - [MISSING — REVIEW REQUIRED]
+Q19 - B
+Q20 - C that that requred both imput and output to
+Q21 - . Supervised learning is an algorithms model . It acts like a teacher , the teacher give question and then the answer . tram the Then the model start to learn the pottern and predict or or give the output . smoke f
+Q22 - . Model M1 give 99 % for traning set and 30 % for testing set . In my opmion the way that they split the data is metficient . the dataset should be 80/20 and should be used by random to ensure the data is right for best for trang and testing .
+Q23 - [MISSING — REVIEW REQUIRED]
+Q24 - Normalization is required on K- NNV because we want to limit the range of value of data between 0 and 1 1 50 it is easier and more effrerent when we find nearest points , and give high accuracy Two challenges of machine learning . Data pe pre - processing lil- Choosing the the right right way algorithms for the model
+Q25 - Major Application of data scrence : Health care - Economic
+Q26 - . Structured data is data that has been prepared properly m CSV or excel sheet . Semi - structured data is a little messy of data than structured data , for that are normaly in form of HTML , etc. لاه
+Q27 - We found outher by thing ovalysing the data , it always be the abnormal data amongst their majority of data . We can use Artud . Virtualization , Statistic , avomynal , plot .
+Q28 - . Data pre - processing is a process of gathering dala , clean it , fill the missing value , and make sure the data is correct and wable for trang the model .
+Q29 - [MISSING — REVIEW REQUIRED]
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - The K m kornean algorithms is number of points
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - Regression analysis is process of studyong the classified output
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

@@ -1,0 +1,35 @@
+Q1 - . D
+Q2 - of 6 r 3 . D
+Q3 - [MISSING — REVIEW REQUIRED]
+Q4 - j . A
+Q5 - . D
+Q6 - . C
+Q7 - B
+Q8 - . C
+Q9 - . D
+Q10 - B
+Q11 - A
+Q12 - B
+Q13 - C
+Q14 - C M
+Q15 - A
+Q16 - B M
+Q17 - A
+Q18 - D 3
+Q19 - A
+Q20 - C Answer to try mode relationship and depode . cies
+Q21 - Supervised learning : try m between the target predict of output value and the feature input new data such the predict of output value base on the relationship
+Q22 - A model M. gives 99 % of for testing dataset . For the model and it gives 30 % of accuracy M. mean we reed reed to training machine first before testing it Example : we have one Robot and want it to dedict the color and the color that we have are threes such as red , yellor , blue So first w we need ! to train the robot of model M. and make it krown realy all color and then take it to test to know . it can know all the color this or not . We do like to make it must easy and make them to Check any Mistack ,
+Q23 - Regression analysis is the with Simple Kogression , multiple regression , and make it process and polynomial regresstion . accurracy for for training dataset
+Q24 - The two challenges of Machine learning : - Supervised - unsupervised boundaries identred by three different SVM sum classifiers
+Q25 - The two major applications of data Science - Qualitative data : it have two types descrete and Continuous - Qualitative data : It have two types Mominal and ordinal
+Q26 - . Structured data data and and semi - structured data Structured data : semi - structured data : the Combination between Supervise . it's work with small amont of super vise value and unsupervise and amont of unsupervise value . large in the data is we need to get the out an outlier
+Q27 - To To find find and combine it again and the outlier point point that near of out of data that not until can't find the point again it the group . is the data that can make
+Q28 - . Data pre- proprocessing data look clean . the variable of attributes are discretized
+Q29 - data normalization calegorical variables Value . Use to find
+Q30 - . Continuous ouput and Input salue . the is required In ты K - NN because it
+Q31 - K In k . means algorithm is used to calulation the value 4 ) of E. §2 . The Name few by perparameters of machine learning algorith IS Suport vector machine ( SVM ) .
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - gradien descent TS the algorithm that we used to and output of regression .
+Q34 - For Linear as shown below , the first picture TS good thouge way because Corret device the data is clear and line is set data by group . it's assumptions of multivariate normality
+Q35 - A Radial basis function kernel work in SVM The + ba

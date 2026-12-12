@@ -1,0 +1,35 @@
+Q1 - D ) All of the mentioned to p
+Q2 - c ) . Zero
+Q3 - A ) . Hamming Distance
+Q4 - C ) . Both A & B
+Q5 - B ) . Random Forest
+Q6 - A7 . Voting
+Q7 - A ) Zero of
+Q8 - C ) . Scatter plot
+Q9 - D ) . Points
+Q10 - B ) . Mean
+Q11 - B. a real number
+Q12 - C ) . feature selection
+Q13 - Bl . regression Structured data Semi - structured data -Data with hight -Data with some degree degree of organization of organization No need - preprocessing Need some preprocessing -Example : CSV , Spreetshoot - Example : JSON , HTML , DBMS XML
+Q14 - c ) . time series
+Q15 - B ) . Logistic regression
+Q16 - C ) . parameters of the ML algorithm ( model variable )
+Q17 - B ) . False
+Q18 - C ) . Along diagonal
+Q19 - B ) . TP / ( TP + FP )
+Q20 - B. ) Support vectors 1/6 DOV
+Q21 - Supervised Learnig is a type of machine learning . algorithm thm that we train the computer with the labled data . Which mean we provide the set of inputs along with the desired output or answer . Then computer will find the Correlation and relationship among variable and it will be able to predict the aswer for the new input based on what what they have learned and train from previouse dataset .
+Q22 - A model MI give 99 % of accuracy for training and it give 30 % of accuracy for dataset . This testing mean the model is : " -During the data into train pre - processing and test data set , , it in doesn't splitting properly splitted . Which mean they don't try or experiment with various splitting techige to find the suitable splitting set ! calise the -This may performance of the model since the test set are the data not balance as well as not in the same range of value with train set . Another reason , it might be have some outlines inside the test set that they 2/6 haven't remove .
+Q23 - Regression analysis is the type of algorithm that andyse the problem with the output is a real number or a continuous value .
+Q24 - Elucidate any two challenges of Machine Learning : • Data Collection : collecting data is one of most challenges in machine learning since some type of problem tha data is not alwa always available as public since it might related to their privacy . Moreover , the collected data is unstructure , so we need to do majority proccess to dean those data . Selecting build the model machine : the learning aren't algorithm one algorithm to that fit with all kind of problems , so we weed to try many type of algorimth nthm and experiment it to I result . Which is cost time compare the good
+Q25 - List out any two major applications and money . Data science : -E - comerce industry : the are a lot of application in this industry such as recomendation system or stock managment system . 3/6 Brunk Industry : analyse risk to loan customer , detect fraude
+Q26 - Distinguish between the terms : Structure and Semi - Stuctured data :
+Q27 - How to find out an outlier is the data are : - Using IQR methed to find the min - max accepted point of the data . So the data below or upper upper this this is the outiers . - Using Z - scorce method to normalize our data and find out the oufiers based on the threshold value . Apid to treat the outliers value : - Triming / remove outliers Quntile floor and capping .
+Q28 - Data pre - processing is process that we transform raw data to a form that is structure , ready to use and understand , analyse by computer .
+Q29 - Normalization is required in K - NN because there a huge rank of data , so in order to view it on reprenset it is a smaller range We need to do the data pormalization to easy to find k value .
+Q30 - The continuous attribute are discretized by converting it to interger type ..
+Q31 - K in K - means algorithm is the number of cluster or subgroup ; It is one of the hyper parameters ameters " in K - means algorithm .
+Q32 - Nome few hyperparameters ameters of of machin machin learning algorithm ! OM - K value is a hyperparameters of k - means algorithm that defind the number of duster . iterception is a hyperpameters in Linear regression algorithin that define that 5/6 wheather une use the interception in the . equation or not . G
+Q33 - Gradient decent is a method to find or visualize our data based on their color .
+Q34 - Comment on the performance of the plano classifiers : \\ - a - First classifiers too good performance than others since ist properly classifies the dataset and has maximume maximume margin from two support vectors . - Second classification is the worst classification one since it wrong or miss classifies som points an an aso also the mar . is small . -Third is a medurm marmee margine one finee it properly classified the dataset but has not have an optimal margin .
+Q35 - RFK work in SVM is to find the best от Maximume Basis Margin . Hyperplan ( MMI ) by using Randial خالد road Nast от 8/6

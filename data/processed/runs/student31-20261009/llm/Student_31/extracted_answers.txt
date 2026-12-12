@@ -1,0 +1,35 @@
+Q1 - → 77 0
+Q2 - 2.7 C
+Q3 - →
+Q4 - → C
+Q5 - नि
+Q6 - → B
+Q7 - A
+Q8 - 8.9 с
+Q9 - 7 D
+Q10 - 20 B
+Q11 - 24. → B
+Q12 - C
+Q13 - B
+Q14 - 24. C
+Q15 - es . → 8 B
+Q16 - C.
+Q17 - 17.7 A
+Q18 - 18.7 C
+Q19 - 19.4 A
+Q20 - B
+Q21 - [MISSING — REVIEW REQUIRED]
+Q22 - Diffinition of supervised learning is a strategy to predict the data by given dataset . This learning from the data or a lot of data in order to categorise of data or classify of data to the correct type . MI give 99 % of accuracy for training dataset and gives 30 % of accuracy for testing dataset . It means that machin learning M2 ; Supervised machine learning Training more than testing or predicting More accuracy of predicting the data in the future Better machine learning for analysing , controlling data and Keep the data
+Q23 - Pregression Analysis is the analysis between dependent variable to predict the independent variable . according to the relationship from both of them and dataset . Learn & from dependent or accurate data to predict the inclepenclent or unaccurate data .
+Q24 - Elucidate any two challenges of Machine Learning : Scallability - Capacity Speed Pedudency
+Q25 - List out any two major applications of cluta science : Sell Order Prediction Help bussiness of selling product . - Video or audio Prediction : Train the module how to predict the given data by learning from a lots of data .
+Q26 - Distinguish between the terms of Structure and Semi - Structured date + Structured Data Difined data Row and Columm ( Table ) Categorised data cleared datatype and clataset - Easy to understand and learning + Semi - Structured Data Uncompletely data set Half structured and half un - structured - Most of data are structured Better for learning and testing Rreed more improvement .
+Q27 - Find out an Outlier in the Data : Used outlier module to see the data Boxplote , Seabar , Linear Pregression modute ... Difine minimum and maximam scope of data in order to see Famular : Min ( Q - A.SIOR ) & Max ( Q + 1.5IQR ) .
+Q28 - Data Pre - processing is the type of data which already defined or classify into type of data and it is quality data for good predicting and get a high accuratecy result .
+Q29 - Data normalization is required in K - PURS ( K Nearest Righbor ) because : Easy to categorise the data High accuratecy Small or less distruction Datce already clean and good for making the decision . Speed faster .
+Q30 - Continuous attributes are discretized : it is the natural of data that we can not change . We can not represent as numericial data that is the natural data . But is true that continuous attributes are discretized .
+Q31 - [MISSING — REVIEW REQUIRED]
+Q32 - K in k - means algorithm is the represent number of group or type of data mumber . Name few hyperparameters of machine learning algorithem . Binary Multinomail -Radio ,
+Q33 - Gradient Descent it is the unsupervised learning for prediction the data .
+Q34 - Based on the given linear boundaries of SUM The third 2rd ' is greater than 1st and 2nd Long distand and Short distand between line - Short is better but everything is better based on the discition
+Q35 - Radial Basis Function Kernel work in SUM . → The function will from the dimention & into multiple dimention in polynomair .

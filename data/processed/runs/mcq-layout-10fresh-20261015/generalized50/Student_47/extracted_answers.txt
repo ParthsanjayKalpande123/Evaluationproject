@@ -1,0 +1,35 @@
+Q1 - C A
+Q2 - C C then using following process 2 t Trimming removing the outlier + Quantile based floorTy and cappiy + Mean | Medran imputation 23 . Regression Analysts is used to search for relationships among variable In Regression Analysis each observation has two 05 more features . Following the the a assumption that at least 00 of the the other , we try to establish a relation features depends 0 among them . as + The dependent features are i called the dependent varrables output or responses + The Independent features features are are called the independent variables imputs or regressors or predictors . ( 25 ) . Two major applications of data data scien ce Financial applicatieation + Medical applicatron
+Q3 - A C A 6 . B B ( 8 ) C 9 . D And Kninu algorithm used for both classification and regression problem based on features similarity approach 9 As we know in ты KNN algorither is applied with large group of data . then we applied K number in order to Find which data that are near to K. After that we group those K in the nearest data I then start voting majority vote consider the prediction data . with the approach the we consider it is suitable with Data # Normalization .
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - [MISSING — REVIEW REQUIRED]
+Q6 - [MISSING — REVIEW REQUIRED]
+Q7 - [MISSING — REVIEW REQUIRED]
+Q8 - [MISSING — REVIEW REQUIRED]
+Q9 - [MISSING — REVIEW REQUIRED]
+Q10 - B AD . B
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - [MISSING — REVIEW REQUIRED]
+Q13 - [MISSING — REVIEW REQUIRED]
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - [MISSING — REVIEW REQUIRED]
+Q16 - [MISSING — REVIEW REQUIRED]
+Q17 - [MISSING — REVIEW REQUIRED]
+Q18 - [MISSING — REVIEW REQUIRED]
+Q19 - [MISSING — REVIEW REQUIRED]
+Q20 - 1 . Supervised Learning is used to model labeled data by provide the input and output . Example , we are like a teacher who Timput all the data that contain reformation and we tell the machine to know that with these imput will produce this desire output . Supervised learning has : + Linear regression + Logistic regression .
+Q21 - [MISSING — REVIEW REQUIRED]
+Q22 - [MISSING — REVIEW REQUIRED]
+Q23 - [MISSING — REVIEW REQUIRED]
+Q24 - [MISSING — REVIEW REQUIRED]
+Q25 - [MISSING — REVIEW REQUIRED]
+Q26 - Distinguish between the terms Structured Sea - Structured the data - table is in forms the data in some degree of or ex cal form which computer Organization easy to understand Example : Json HTML , XML - the data is very organized Example : CSU , spreadsheet 1 relation database ( 29 ) . Outlier TS an observation of a data points that lies an abnormal distance from other values ты а gruen population - the odd one will be out . هے out Example : dat a point ( age ) = 10 , 15 , 20 1 150 = i 30 it is an objects that deviates significantly from the rest of the objects out Example city : London parrs I france new york in order to find outlier in need to find + Z - score + IQR techorque
+Q27 - [MISSING — REVIEW REQUIRED]
+Q28 - Data pre - processing TS 9 process that takes raw data and transforms it into a format that can be understand analyzed and interpretation by computer ( 29 ) . The reason dat a normalization II is { C required . in KNN that Because as you know data normalization B a method of scaling data so that it can be represented in a smaller range
+Q29 - [MISSING — REVIEW REQUIRED]
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - K in K - mean algorithm is consider cluster center center in order help the & group of data set become convergence . ( 34 ) Jo In linear boundaries . in these three different SUM below show Based on these Tinear bound arres we can say that the Third picture is considered the best performance of dassi frers Because the distance between data points and my per planee is far from than the first and second pictures If we calculate the margin of between hyperplane and datapoints , we also see the third picture is the farther So with thee this reason শ can say น
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

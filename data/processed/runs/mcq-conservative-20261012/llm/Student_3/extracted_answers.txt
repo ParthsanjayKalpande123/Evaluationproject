@@ -1,0 +1,35 @@
+Q1 - [MISSING — REVIEW REQUIRED]
+Q2 - A
+Q3 - T
+Q4 - P C
+Q5 - B
+Q6 - D
+Q7 - A
+Q8 - A
+Q9 - e
+Q10 - B
+Q11 - B
+Q12 - C
+Q13 - B
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - D
+Q16 - C
+Q17 - A
+Q18 - C
+Q19 - A
+Q20 - D totaly = 3 pages 0/3
+Q21 - Supervised learning is an algorithm that we use to classify the data that contains label .
+Q22 - based on mind the M1 need to do the A classification matrix to find based on mind the M1 model is not yet the best solution yet since it has only 30 % accuracy the data set shold use classification matrix to find the best one . another model then do
+Q23 - Regression analysis is a method that we use for search and then grouping the data and data identifying the data .
+Q24 - Elucidate any two challenges of machine Linear regression learning = -logistic regression
+Q25 - two major applications of data science - Mobile Bank and Net flex . application
+Q26 - Structured data is the data that contains in row and column . Semi - structurd data is the data that we know like language letters , etc.
+Q27 - to find the outlier in the data month 1 we need to loca n
+Q28 - Data pre - processing is the process for collecting the before going to analysis . data source
+Q29 - Dat Data normalization is required in k - NN because normalization help to scale all the same data for easier to analysis so that K - NN easy for classification .
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - k is a range for does the classfy the data in k - means mean that k - means algorithm do the process algorithm based on k .
+Q32 - Nome few hyperparameters of machine learning algorithms is the best hyperline to make different between classes .
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - based on mind I thought the bellow was = the first and last are classify clear . clear but the middle is not
+Q35 - [MISSING — REVIEW REQUIRED]

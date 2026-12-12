@@ -1,0 +1,35 @@
+Q1 - D
+Q2 - [MISSING — REVIEW REQUIRED]
+Q3 - partitions .
+Q4 - C
+Q5 - C
+Q6 - A
+Q7 - B
+Q8 - [MISSING — REVIEW REQUIRED]
+Q9 - C
+Q10 - B
+Q11 - D
+Q12 - B
+Q13 - D
+Q14 - C
+Q15 - B
+Q16 - D
+Q17 - True
+Q18 - A Allo
+Q19 - B
+Q20 - [MISSING — REVIEW REQUIRED]
+Q21 - Supervised learning is the process or a way of a machine learning algorithm to learn from tabeled input . or labeled data .
+Q22 - [MISSING — REVIEW REQUIRED]
+Q23 - Regression analysis is the process of mapping relationship of variables in a dataset .
+Q24 - Eludicate two challenges of Machine Learning : - Accurate Accuracy of predictions Not confident on making predictions ( Log - loss )
+Q25 - Predicting client's risk of death in insurance company , studying crowd control .
+Q26 - Distinguish between Structured and Semi - Structured data : Structured Data is like ordine ! data . It is sorted and order in sequence . Semi Structured Data is like Nominal data . It is in any order .
+Q27 - To find out the outlier in data we can used the following : Visualization method , statistical method and machine learning method .
+Q28 - Data pre - processing is the process of cleaning data before it is given to a model . Pre - processing includes finding null value , finding missing value , removing reduntdont or unnecessary data from dataset .
+Q29 - Data normalization is required in K - NN because : Data need a normalization to scale data points into the same scale
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - k in k - means algorithmn is the number of partitions that you input . Ex : k = 3 meaning
+Q32 - My per parameters of machine learning algrithms : - k - nn , Linear regression , Logistic regression , k - clustering , Supported Vector Machine .
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - Comment on the performance of classifiers : First SVM : Mediocre accuracy and precision . Bad recall - Able to seperate data points into two classes with an okay confidence . ( Log - loss ) Second SVM : Rad and accuracy precision . Terrible recall . Not able to seperate data points into two classed . Bad F - 1 scored and to confidence . Third SUM : Good precision and accuracy . Able to completely differentiate data points into two classes with its hyper plane . It should have a good F1 score and good log loss .
+Q35 - [MISSING — REVIEW REQUIRED]

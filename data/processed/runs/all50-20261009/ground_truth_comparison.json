@@ -1,0 +1,143 @@
+{
+  "run_id": "all50-20261009",
+  "ground_truth_workbook": "Dataset\\Students_1_to_50_Extracted_Answers.xlsx",
+  "ground_truth_rows": 1603,
+  "ground_truth_student_sheet_id_matches": 50,
+  "scored_students": 50,
+  "scored_answer_pairs": 1579,
+  "unmatched_ambiguous_or_out_of_catalog_rows": 5,
+  "unmatched_question_labels": {
+    "Unnumbered fragment": 1,
+    "Q22/Q29?": 1,
+    "Q22? / written as Q29": 1,
+    "Q36 (label appears 36)": 1,
+    "Q29 (label appears 29)": 1
+  },
+  "duplicate_question_groups_excluded": [
+    {
+      "student": "Student_8",
+      "question": "Q20",
+      "rows": 2
+    },
+    {
+      "student": "Student_33",
+      "question": "Q27",
+      "rows": 2
+    }
+  ],
+  "excluded_nonanswer_or_unavailable_reference_types": {
+    "Question only": 1,
+    "No answer": 3,
+    "Not found": 10
+  },
+  "explicit_continuation_rows_merged": 1,
+  "explicitly_uncertain_transcription_pairs_in_scored_sample": 15,
+  "metrics": {
+    "sample_answer_pairs": 1579,
+    "reference_characters": 97568,
+    "reference_words": 17496,
+    "character_accuracy_percent": 52.4086,
+    "word_accuracy_percent": 25.2,
+    "normalized_edit_similarity_percent": 60.1459,
+    "flexible_character_accuracy_percent": null,
+    "flexible_character_accuracy_status": "not_calculated_using_clausner_line_matching",
+    "exact_answer_matches": 385,
+    "exact_answer_match_percent": 24.3825,
+    "nonempty_predictions": 1262,
+    "nonempty_prediction_rate_percent": 79.924,
+    "review_flagged_answer_records": 1579,
+    "review_flag_rate_percent": 100.0
+  },
+  "macro_mean_student_character_accuracy_percent": 50.1742,
+  "metrics_by_answer_type": {
+    "MCQ": {
+      "sample_answer_pairs": 999,
+      "reference_characters": 2612,
+      "reference_words": 1271,
+      "character_accuracy_percent": -307.8101,
+      "word_accuracy_percent": -104.0126,
+      "normalized_edit_similarity_percent": 11.792,
+      "flexible_character_accuracy_percent": null,
+      "exact_answer_matches": 384,
+      "exact_answer_match_percent": 38.4384,
+      "nonempty_predictions": 754,
+      "nonempty_prediction_rate_percent": 75.4755,
+      "review_flagged_answer_records": 999,
+      "review_flag_rate_percent": 100.0
+    },
+    "Descriptive/other": {
+      "sample_answer_pairs": 580,
+      "reference_characters": 94956,
+      "reference_words": 16225,
+      "character_accuracy_percent": 62.3173,
+      "word_accuracy_percent": 35.322,
+      "normalized_edit_similarity_percent": 65.7372,
+      "flexible_character_accuracy_percent": null,
+      "exact_answer_matches": 1,
+      "exact_answer_match_percent": 0.1724,
+      "nonempty_predictions": 508,
+      "nonempty_prediction_rate_percent": 87.5862,
+      "review_flagged_answer_records": 580,
+      "review_flag_rate_percent": 100.0
+    }
+  },
+  "execution_process_failures": 0,
+  "source_pdf_hash_matches": 50,
+  "llm_status_counts": {
+    "partial_fallback": 50
+  },
+  "pipeline_provenance": "Google Vision OCR; Gemini assignment batches all rate-limited; outputs under test are deterministic fallback and all require review.",
+  "metric_definitions": {
+    "character_accuracy": "100 * (1 - pooled character Levenshtein edits / pooled reference characters); NFKC and whitespace collapsed; case and punctuation preserved.",
+    "word_accuracy": "100 * (1 - pooled token Levenshtein edits / pooled reference words); whitespace tokenization after NFKC; case and punctuation preserved.",
+    "normalized_edit_similarity": "100 * (1 - pooled character edit distance / sum per-answer max(reference length, hypothesis length)); named as a high-is-good similarity score for consistency with the PPT table.",
+    "flexible_character_accuracy": "Not reported: a reproducible implementation of the requested Clausner line-level flexible substring alignment is not available in this run. Prior punctuation-filtered scores are withdrawn.",
+    "exact_answer_match": "Count of answer pairs whose NFKC/whitespace-normalized full text matches exactly, divided by scored answer pairs.",
+    "sample_size": "50 student papers and scored_answer_pairs question-answer reference units; duplicate/ambiguous labels and explicit non-answer/unavailable rows excluded as listed."
+  },
+  "caveats": [
+    "These scores evaluate the end-to-end question-wise text output against the workbook transcriptions, not OCR recognition isolated from segmentation.",
+    "All Gemini batches returned HTTP 429 and used deterministic fallback; scores do not evaluate successful Gemini assignment.",
+    "The workbook labels its text as exact visible transcription, but it was not independently double-adjudicated in this analysis; reference uncertainty can affect scores.",
+    "The pipeline output flags every answer for review; the scores do not validate correctness or fairness of marks.",
+    "The run used original images; no controlled preprocessing comparison was performed.",
+    "Metrics differ from PPT reference rows unless the benchmark/sample and exact normalization are the same; do not claim head-to-head improvement."
+  ],
+  "sensitivity_excluding_15_explicitly_uncertain_reference_transcriptions": {
+    "sample_answer_pairs": 1564,
+    "character_accuracy_percent": 52.9771,
+    "word_accuracy_percent": 25.382,
+    "normalized_edit_similarity_percent": 60.7847,
+    "flexible_character_accuracy_percent": null,
+    "flexible_character_accuracy_status": "not_calculated_using_clausner_line_matching",
+    "exact_answer_matches": 385,
+    "exact_answer_match_percent": 24.6164,
+    "exclusion_rule": "Exclude answer-reference text explicitly containing uncertainty markers/terms; all other matching/exclusion rules unchanged."
+  },
+  "ppt_metric_note": "Character Accuracy, Word Accuracy and Normalized Edit Similarity use the user's explicit definitions. Flexible Character Accuracy has not been calculated with the requested Clausner et al. (2020) line-based flexible substring matching; the earlier punctuation-filtered value was invalid and is withdrawn. Figures from other datasets in the PPT are not a controlled comparison.",
+  "failed_gemini_batches": 101,
+  "gemini_batch_error_code_counts": {
+    "llm_http_429": 101
+  },
+  "fallback_evidence_items": 23375,
+  "student_id_mapping_validation": "All 50 workbook answer sheets matched pipeline Student_N IDs after normalizing numeric/string spreadsheet IDs.",
+  "nonanswer_reference_diagnostic": {
+    "total_rows": 14,
+    "rows_with_nonempty_pipeline_output": 2,
+    "by_type": {
+      "No answer": {
+        "total": 3,
+        "nonempty_pipeline_output": 1
+      },
+      "Not found": {
+        "total": 10,
+        "nonempty_pipeline_output": 0
+      },
+      "Question only": {
+        "total": 1,
+        "nonempty_pipeline_output": 1
+      }
+    },
+    "note": "Descriptive small-sample diagnostic; these cases are excluded from text accuracy metrics."
+  }
+}

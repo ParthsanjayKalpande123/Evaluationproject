@@ -1,0 +1,35 @@
+Q1 - 2
+Q2 - C
+Q3 - A
+Q4 - C
+Q5 - B
+Q6 - A
+Q7 - A
+Q8 - A
+Q9 - A
+Q10 - [MISSING — REVIEW REQUIRED]
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - [MISSING — REVIEW REQUIRED]
+Q13 - [MISSING — REVIEW REQUIRED]
+Q14 - C
+Q15 - ئق .
+Q16 - C Pade . I
+Q17 - A کے
+Q18 - Dade 4
+Q19 - A
+Q20 - [MISSING — REVIEW REQUIRED]
+Q21 - [MISSING — REVIEW REQUIRED]
+Q22 - for model MI it accuracy for the training data since given
+Q23 - Regression analysis is analy base on the independent Varaible . to A analy the dependent varaible . Independt Varaible can have one or more but dependent & Variable have only one . Dade : 2
+Q24 - Superviced Learning in the machine learning algorithm it's the algorithm that use and Learn from the Label data set .
+Q25 - [MISSING — REVIEW REQUIRED]
+Q26 - Distinguish between the form ! Structured and semi - structure is that structred data is more easy to understand than semi - structured data .
+Q27 - Outlier in the Data is the unnessary value that we need to delete . for an example you predict the age of people and most of data have two Marnumber but some data have three number iso the data that have a three number is the outlier that we need to deteted for reduce of oru dataset . for find the outlier we have function .
+Q28 - Data Qada pre - processing is use for cleaning data set . Imagine you have a data set that have alot of N / A value so for make your more clean we use Preprocessing . pre during the preprocessing it'll checka the missing value . After + t'll decise to to replace or detete and it find the outlier and out it out if unnessary .
+Q29 - in K - NN we need * to find the distance , voting , and choosing for findin ing the distance we have 4 function and 1 of them which is a call " Hamming Distance " is use in case of categorical Variable . and After that it required for normalization for Scaling data in range base on 12 that we provide when building . After the that ove have an activity for voting it wit which class wining , the new data will bt belog belong to that class .
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - . I in K - means algorithm which mean the number of block .
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

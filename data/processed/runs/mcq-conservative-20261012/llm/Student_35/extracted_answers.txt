@@ -1,0 +1,35 @@
+Q1 - A Stock price 1 prediction
+Q2 - Comment on model MA : model MI gives 99 % of accuracy for horning dataset it means the number of accuracy of Ml model has high percentage of successful . Model Number of Orders prediction between terms : Structured and semi - structured data , Momentum 9 2. Momentum- &
+Q3 - B
+Q4 - C Learning && d 1. Learning . 9 of 4
+Q5 - B
+Q6 - B
+Q7 - A 8D
+Q8 - [MISSING — REVIEW REQUIRED]
+Q9 - D
+Q10 - B
+Q11 - C
+Q12 - B B
+Q13 - B Regression analysis is a process of andysing set of data to enhance training dataset and testing data set that which used Linear Regression . Elucidate any two challenges of Machine Learning . model training as as it using AE dataset for training
+Q14 - C 15/6 24 .. Time Consumtion to make a model tob come more accuracy and get successful it migh take very long time and more effort .
+Q15 - [MISSING — REVIEW REQUIRED]
+Q16 - C
+Q17 - A
+Q18 - C
+Q19 - [MISSING — REVIEW REQUIRED]
+Q20 - C 10+ 4
+Q21 - Supervised Learning is a technique that we used data that trained for training dataset and for testing dataset .
+Q22 - Data pre - processing is the way of converting raw data fot into useful data for utilizing purposes .
+Q23 - [MISSING — REVIEW REQUIRED]
+Q24 - [MISSING — REVIEW REQUIRED]
+Q25 - List out any two major applications of data science
+Q26 - Distinguish Structure d Semi - structured - data well organized data is not well organized Json , Excel , Spreedsheat - Audio , music convinience for developer to for developer it needs building application time and effort it consider use for to use semi - structured #l t -in a specific format that data . to use allow us for any it may take time it want purpose to use it as training dataset . easy to manage for training purposes
+Q27 - We find out out We find out outlier in the data by using virtudization technique and calculate the distance .
+Q28 - [MISSING — REVIEW REQUIRED]
+Q29 - Data normalization is required in K. NN because it has big data and need to minimize .
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - 1 in K - means algorithm is class .
+Q32 - Name few hyperparameters of machine learning algorithms .
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

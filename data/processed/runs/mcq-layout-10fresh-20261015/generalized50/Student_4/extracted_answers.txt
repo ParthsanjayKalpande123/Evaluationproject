@@ -1,0 +1,35 @@
+Q1 - B 11. B
+Q2 - A 12. C
+Q3 - A 13. B A
+Q4 - 14. C
+Q5 - B 15. B
+Q6 - C 16. C
+Q7 - A 17. A
+Q8 - . 18.C
+Q9 - A 19. B
+Q10 - B 20. B Answer cell Question
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - [MISSING — REVIEW REQUIRED]
+Q13 - [MISSING — REVIEW REQUIRED]
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - [MISSING — REVIEW REQUIRED]
+Q16 - [MISSING — REVIEW REQUIRED]
+Q17 - [MISSING — REVIEW REQUIRED]
+Q18 - КИИ
+Q19 - [MISSING — REVIEW REQUIRED]
+Q20 - .
+Q21 - Supervised Learning is the machine Laearning algorithm in which dataset is label for the model so that it have has the target to predict k in K - mean algorithm is the number of clustering that the algorithm should use .
+Q22 - Model M1 мл seem to be overfitted that's the reason that is so well in predict the data on the train set however it's so so p poorly predict what they haven't train which is not good for real time prediction .
+Q23 - Regression analysis is the process of choosing and reducing the feature in the dataset so that st it Can increase the accuracy of the ML model . 1/2
+Q24 - The challenges in Machine Learning are to find the data Set to train the model and to siknow which model is best for the problem that we're solving .
+Q25 - Major applications of data science : Health - Care : whi with enough data data scientist can use Machine Learning to predict and prevent the patient from Aaheart attack or detect any symtom of some serious illness . also they can use machine Learning to come up with new cure for new diseases . - Self - driving car with the o . - Artificial Intelligent : with machine Machine learning learning we can create Intelligent machine which know and sometime thinks like human
+Q26 - Structured data is the organized data that mostly recorded in the form of spreadsheet , database , comma seperated valve ( CSV ) . While Semi - Structured data is a somewhat organize duta that store the data with the help of tag and it mostly In xml or html form .
+Q27 - We can find are an outlier in the data by identify Whether the data is out of the norm or we can use formula Q1- 1.SIQR to find lower boundary or or Qz + 1.5 IQR for upper boundry 02 MAO NAD 2/3
+Q28 - Data pre - processing is the method to clean the data and reduce the unneccessary feature before we can used it for training the model .
+Q29 - Data normalization is requiered requiered in in K - NN because it help to maximize and minimise the value of the dota
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - [MISSING — REVIEW REQUIRED]
+Q32 - hyperparameters arde weight , k in k - mean , number of neighbor in KNN .
+Q33 - .
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - . ( 3/3 ) NOLW

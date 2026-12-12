@@ -1,0 +1,35 @@
+Q1 - D 6. A 11. D Data validation : when the model has finished every steps of preprocessing and begin send to use However , the testing performance is low due to mistakes in pre - processing - Data cleansing : It needs alot of work and steps . concentration to find outliers , change format or data replace special characters , type data . removing and trimming
+Q2 - A 7. B 12. B 17. B
+Q3 - D 8. C 13. B 18. ウ B
+Q4 - A 9. D 14.C 19. A
+Q5 - C
+Q6 - [MISSING — REVIEW REQUIRED]
+Q7 - [MISSING — REVIEW REQUIRED]
+Q8 - [MISSING — REVIEW REQUIRED]
+Q9 - [MISSING — REVIEW REQUIRED]
+Q10 - B 15. A
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - [MISSING — REVIEW REQUIRED]
+Q13 - [MISSING — REVIEW REQUIRED]
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - [MISSING — REVIEW REQUIRED]
+Q16 - C
+Q17 - [MISSING — REVIEW REQUIRED]
+Q18 - [MISSING — REVIEW REQUIRED]
+Q19 - [MISSING — REVIEW REQUIRED]
+Q20 - C G. II . Answer the questions :
+Q21 - Supervised learning is a type of machine learning algorithm that takes one or more input variables ☐ to predict the outcome . It is trained on labeled data . The common supervised learning methods are Nearest Heigh Neighbor , Naive Bayes , Decision Tree , Linear regression ...
+Q22 - [MISSING — REVIEW REQUIRED]
+Q23 - [MISSING — REVIEW REQUIRED]
+Q24 - Two challenges of Machine Learning :
+Q25 - 2 major applications of data science : I Machine learning : it is used to train a model or o an agent to predict , classify or perform perform a certain task . Example : Chat GPT from OpenAI Data Analysis : is it is used to in Big Data or usually in financial sector which is allow the users to gather many data and depict or resi represent it in graphical or to shows patterns .
+Q26 - Structured vs Semi - Structured data : Structured data are se organized data which usually stores in tabular or JSON format with proper variables or column names and hierarchy . Semi - Structured data are also org · less organized data in a form of XML . It is has proper tag to classify its itself as something , but has no exact format to store data like JSON or rows and columns .
+Q27 - To find an Outlier in the Data : plot the data for find the unusual or ad abnormal data points calculate the median of the point or use boxplot if a point way to far from the middle , it is an outlier
+Q28 - Data- preprocessing is the first and most important step in machine learning . The quality of the outcome is good depends on on the the data- data - preprocessing . Data Data- proprocessing is IS a method which the data scientist use to check for relationship and structure of the data , removing or tim trimming null values , Then , sample and reduce data dimension changing , transform data typen data from low to high level , adding and enhancing and finally split data into 2 for the data training and testing .
+Q29 - K - NN of is an method algorithm which eatentet Ninaal elas etas . gathers gathers all of the possibles cases or variables then classify classifies as new case based on the similarity . Therefore , normalization is required because to et see the similarity , it must goes through some techinques to & calculate and put in a specific range like min - max regression and Z - score .
+Q30 - To discretize the continuous attributes : + Thi An ext example of this is the time - series data . You must split the the time frame into small pr periods and categorize it . Example : Date : 04-01-2023 031-01-2023 = > B Dates If the data contains , date and times , then classify it to only date and categorize the time to a period .
+Q31 - Kin K - means is used to separate the of the class . partition
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - Gradient descent is a multiplicative number which show the direction of a line in a function .
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

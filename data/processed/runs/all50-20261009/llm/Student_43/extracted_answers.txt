@@ -1,0 +1,35 @@
+Q1 - A
+Q2 - C Jan - 05-2003 . Both data IS has same meaning but different format . # 30 Continous attributes are dese discretized by its time value . Time is usually unig unique and continous data is usually time series .
+Q3 - B % K. Th K - means algorithmn is the number of centroids or group or classes that has similarity .
+Q4 - C
+Q5 - C
+Q6 - A
+Q7 - [MISSING — REVIEW REQUIRED]
+Q8 - C g 9c C
+Q9 - [MISSING — REVIEW REQUIRED]
+Q10 - B
+Q11 - B £ 2 C
+Q12 - [MISSING — REVIEW REQUIRED]
+Q13 - A
+Q14 - C
+Q15 - A
+Q16 - C
+Q17 - B
+Q18 - C
+Q19 - B
+Q20 - c
+Q21 - Supervised learning is a type of machine learning algorithm that used labeld labled data to train in order to identify relationship between independant variables and predict dependant variables .
+Q22 - I think model ML is not accurate . I think that the is used to train the model is is data that wrong or im balanced .
+Q23 - Regression analysis is a tech nique of visualizing data that is continuous . When visualize , you will see the requession will minimize the distance betwen all data points .
+Q24 - Challanges of machine learning : • Data collections : data can be impure or forge wrongly and we have to clean missing values and outlier • Picking algorith m : choosing algorithm that best fit your case can be hard .
+Q25 - Major applications of data science : E - commerce : use data science to analyze customer app behaviour in order to provide better service . Medical n : detect had health issues based on for syp symptom that user has . away group is an outlier .
+Q26 - Structured data Structured data is data that has clear labet labled and definition and allots value has the sume Formal л Semi - structured data is data is partially same vaiue format how ever of its value some can differ . For example : Date Date 1 is 11/09/2002 while Date
+Q27 - We detect outlier in data by using visualization technique like box plot or scatter plot . Data that is furthest from a
+Q28 - Duta pre - processing is a technique of before usage . The process include cleaning data values , detect outliers and remove handling it , data missing and at data normalization . generalization
+Q29 - Normalization is required in K - NN because the smaller the range of the data value , the better for K - NN to detect similarities and differences between classes .
+Q30 - Continuous ' dad attributes can be discretized by grouping them into different range .
+Q31 - [MISSING — REVIEW REQUIRED]
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

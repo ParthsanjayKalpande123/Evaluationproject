@@ -1,0 +1,35 @@
+Q1 - D
+Q2 - B
+Q3 - D U - Char B
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - A
+Q6 - B
+Q7 - B
+Q8 - A
+Q9 - [MISSING — REVIEW REQUIRED]
+Q10 - B
+Q11 - B
+Q12 - C
+Q13 - B
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - B
+Q16 - C
+Q17 - A
+Q18 - 19_A
+Q19 - [MISSING — REVIEW REQUIRED]
+Q20 - B 1/3 Answer all questions
+Q21 - Supervised Learning is has a label label , relationship and dependencies between prediction prediction target of input and output . out an outlier in the clata
+Q22 - Comment on model MI . A model MI give 99 % of accuracy for training but give 30 % of accuracy for testing so it's mean the testing dataset is not accurate enought eventhough training get the higest percentage .
+Q23 - Regression analysis is an analysis on the performance of the classifiers .
+Q24 - Elucidate any two challenges of ML . + Some distance is not accurate + Slow any two major applications of data science .
+Q25 - List out + Finance + Infrastructure between Structured and Semi - Structured cata
+Q26 - Distinguish + Structured duita is high level Semi - structured data is low level + discretized by converted float or String
+Q27 - Find + trimming / removing flooring outlier and capping + quantile based on imputation mean / meint first we collecting data ,
+Q28 - Data pre - processing is process implement that . cleaning , modeling and is required in K - NN because its can scaling
+Q29 - Data normalization that data so that it can represent in the smaller range and it can test fast . represent the number of variable in
+Q30 - Continuous attributes are to Integer .
+Q31 - K in k - means algorithm is and should choose from 1 to 10 . group on continuous values .
+Q32 - Name few hyperparameters of ML Converted variable - check null value train - test 3/3 JM
+Q33 - Gradient descent is a multiple descent
+Q34 - Comment line + first SUM classifier : the two Л is a little bit closer to the variable but the дар between the line is good : + second SVM classifier : it is not good because the variable has inside the gap of the two line . + third SVM classifier : the дар from the two line to the variable TS good but the two line is too close to each other . 2/3
+Q35 - [MISSING — REVIEW REQUIRED]

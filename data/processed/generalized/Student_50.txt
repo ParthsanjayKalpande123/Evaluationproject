@@ -1,0 +1,62 @@
+Q1 - [MISSING — REVIEW REQUIRED] (pages 4-4)
+  [REVIEW: missing_answer, uncertain_question_boundary]
+Q2 - C - sms to suburtssted app a (pages 1-1)
+  [REVIEW: answer_type_uncertain, low_ocr_confidence, possible_ocr_error]
+Q3 - 9 حماد (pages 1-1)
+  [REVIEW: answer_type_uncertain]
+Q4 - [MISSING — REVIEW REQUIRED]
+  [REVIEW: missing_answer, uncertain_question_boundary]
+Q5 - C (pages 1-1)
+Q6 - OB (pages 1-1)
+  [REVIEW: answer_type_uncertain]
+Q7 - B. (pages 1-1)
+Q8 - C (pages 1-1)
+Q9 - A (pages 1-1)
+Q10 - B (pages 1-1)
+Q11 - [MISSING — REVIEW REQUIRED]
+  [REVIEW: missing_answer, uncertain_question_boundary]
+Q12 - . C (pages 1-1)
+  [REVIEW: answer_type_uncertain, uncertain_question_boundary]
+Q13 - B (pages 1-1)
+Q14 - C d (pages 1-1)
+  [REVIEW: answer_type_uncertain]
+Q15 - B. B. (pages 1-1)
+  [REVIEW: answer_type_uncertain]
+Q16 - B. C (pages 1-1)
+  [REVIEW: answer_type_uncertain, duplicate_question_number, uncertain_question_boundary]
+Q17 - A page 1 of 5 (pages 1-1)
+  [REVIEW: answer_type_uncertain]
+Q18 - C ویر همان (pages 2-2)
+  [REVIEW: answer_type_uncertain]
+Q19 - C. 10003/302 (pages 2-2)
+  [REVIEW: answer_type_uncertain]
+Q20 - C. xaluan A Answer all question . Continuous attributes are discretized because the attributes and are the data that use can sub devided it (pages 2-4)
+  [REVIEW: answer_type_uncertain, duplicate_question_number, possible_ocr_error, uncertain_question_boundary]
+Q21 - Supervised learning a type of laorning of Machine learning with the model learn with the label data and the goal is to find the prediction or an outpat . a (pages 2-2)
+  [REVIEW: uncertain_question_boundary]
+Q22 - I think the model MI will face the issue issue or or error or foult the evaluation . The Model train very accurate but when we test are will see that the Mudel is not accurate because of the data set we use to test . Dage 2 of 59 (pages 2-2)
+Q23 - Regression analysis Is the analysis that are use on Regression problem to find the relationship between valie and the Varriable . (pages 3-3)
+Q24 - Two challenges of Machine learning : The accurate of Data set The model ove choose . Jon pllor sw jo paus bokong 8 of Ngayouse MV goog (pages 3-6)
+  [REVIEW: duplicate_question_number, low_ocr_confidence, possible_ocr_error, uncertain_question_boundary]
+Q25 - . Major application of ML . (pages 3-3)
+Q26 - Distinguish between structure and Semi- Structured data . f structure data . the data in a fomat Ex . SQL data & proper row calumn or table . f + Seine . a structure data • the data with a structure and format but not in a row or column . Ex . XMI , 8 (pages 2-2)
+  [REVIEW: possible_ocr_error, uncertain_question_boundary]
+Q27 - . • We find out the outher in dator by using the lising the chart or algorithm to show the relationship betwren data . Excumpla . Scatter plot . If it 18 defferent from other It is a outlier . (pages 3-3)
+  [REVIEW: possible_ocr_error, uncertain_question_boundary]
+Q28 - Data pre - processing is a state that we use to clean the data and from form the data to the accurate and usable data . We do do handling handling the the missing m data or nomalization . Dage 2 of 5 m (pages 3-4)
+Q29 - we need data normalization in K - NN since KAN we use to point data tento group with the closet data . If the data set is big the accurate of grouping or classification is low . So We use use data normalization , It will help the modal твоя accurate . (pages 4-4)
+  [REVIEW: uncertain_question_boundary]
+Q30 - [MISSING — REVIEW REQUIRED]
+  [REVIEW: missing_answer, uncertain_question_boundary]
+Q31 - Seff driving car prediction application Estee weather k in k - means algorithion is the number of cluster which we divided . (pages 3-4)
+  [REVIEW: duplicate_question_number, uncertain_question_boundary]
+Q32 - hyperparameters of machance learning . W rode of (pages 4-4)
+Q33 - what is gradient descent ? gradient descent is a outhier point which is the data that is out of group . (pages 4-4)
+Q34 - Based on the Given linear boundaries , the classification is more accurate when the distance of 2 line is a but four . In SUM we can extense the distance of 2 pararel line to see if we really classifye it accurately or not . So the performance of frist and third boundaries is accurate . (pages 5-5)
+  [REVIEW: possible_ocr_error]
+Q35 - Radral Basis function Kernel work in SVM . page 5 of . 5 . (pages 5-5)
+  [REVIEW: possible_ocr_error, uncertain_question_boundary]
+UNMAPPED 1 (4.0, pages 1-1) - [NO OCR TEXT]
+  [REVIEW: possible_ocr_error, uncertain_question_boundary]
+UNMAPPED 2 (89, pages 4-4) - 9/1 ab ow ob page 4 of 5
+  [REVIEW: possible_ocr_error, uncertain_question_boundary]

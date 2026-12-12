@@ -1,0 +1,35 @@
+Q1 - D , All of the mentioned
+Q2 - B , MinirEUM .
+Q3 - 2 , All of the mentioned .
+Q4 - B. regression
+Q5 - , A , Decision tree .
+Q6 - A , Voting
+Q7 - , B .; one
+Q8 - , A , Bar Chart .
+Q9 - C. Hyper planes .
+Q10 - , B. , Mean . HL , B. a real number
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - , C , Feature Selection . page D- ( ( 4 ) sdad
+Q13 - , B. regression .
+Q14 - , C , time series .
+Q15 - , B , logistic regression . HA
+Q16 - , C , parameters of ML algorithm .
+Q17 - , A , True
+Q18 - D. Non - diagonal element .
+Q19 - A.TP ( TP + FN )
+Q20 - , B.S. C , Margin points .
+Q21 - , supervised learning is the Machine learning that train model with laleled state , that the correct output . are known , then to predict the new output , of dataset . that didn't seen before , Example : linear regression , Dicision free KNN , SVM .
+Q22 - , the model MI are འ good start sta output output For for accuracy since . data the training set are more accuracy than testing dataset .
+Q23 - , Regression analysis is the process between two attribute . we know one . that can predict the another one if 28
+Q24 - No Challaange of Machine learning the dataset are not well structure . - didn't know the specific goal . Page ( 3 ) / ( 4 ) Distinguish between the terms : stucture and semi - structure data .
+Q25 - two major application of data science . Finance . Heath care .
+Q26 - data : is the high level data , that is well prepare . -Structured the low level dada , that the data still . Semi - structure I is missing value , and not well prepared . have ed attribute are discretized because it is
+Q27 - , Outlier is the data that abnormal from other struture . data , we can find out by use the library of code . which is box plot ,
+Q28 - , Data pre - processing is the process of taking raw data . transform to format data , that can be understand and analyzed by computer . Page ( 2 ) / ( 4 )
+Q29 - the data normalization is required in KNN because it need . to scaling data and it can represent within smaller range .
+Q30 - , the Continuous to set of data interval . need to transform hyperparameters of machine learning allgorithm .
+Q31 - , K in K - mean algorithm is represent Variable of number that it can be express From 1 to 10 .
+Q32 - , low level . hyper parameter . medium level hyper parameter . - - high level hyper parameter .
+Q33 - , gradient descent is the the data got error while processing . it's set the data and preference . The best data .
+Q34 - Comment on performance of classifiers . First the boundary are near the line so it's not a good performance . C Second The boundary are in the line so it's alss not a good performance . loop -X third the boundary are far from line so it's a good Performance Page ( 4 ) ₤ ( 4 )
+Q35 - ,

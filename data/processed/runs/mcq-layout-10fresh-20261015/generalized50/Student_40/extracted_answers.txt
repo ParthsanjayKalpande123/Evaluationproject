@@ -1,0 +1,35 @@
+Q1 - . A
+Q2 - . C
+Q3 - B
+Q4 - C
+Q5 - C
+Q6 - A
+Q7 - . A
+Q8 - . C
+Q9 - . C
+Q10 - B LL . C 220/76 llome for No word footb
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - . C
+Q13 - A
+Q14 - , C
+Q15 - A
+Q16 - C с
+Q17 - B
+Q18 - . C
+Q19 - B
+Q20 - го / с
+Q21 - . Supervised learning is a type of machine learning learning algorithm to that we labeled dataset in to train in order identify the relationship between each dataset and to predict dependent variable . يا dependent and independent variable .
+Q22 - . I think model ML is not accurate . I think the cata that is used to train the model is wrong or imbalance . น Ly Regression technique is a way of visualising a data that is continous yous . When visualise you will see the regression will minimize the data distance between all points . C قم
+Q23 - [MISSING — REVIEW REQUIRED]
+Q24 - . Elucidate any two challenges of Machine learning . Data being unreadble or too many eto error data Too little dataset for the us to feed to the machine
+Q25 - . List cut any two major applications of data science : e - comerce social - media ( Facebook , Tik Tok )
+Q26 - . + Star Strctured data : all data have same format same value + semi - structured dta data : data have different format but same value
+Q27 - . We detect outlier in data by uring viscialization technique by dividing them in to book plat or r plot . Data that is far away from the Graph is the outlier . furthes Group
+Q28 - . Data pre processing is a technique to make the data is readble by the . Säre machine in order to make any use of the data .
+Q29 - . to find out the distance required fetalt featured value . J
+Q30 - . Continuous attributes are discretized by grouping them into different branch .
+Q31 - . K in K - means algorithm It is the number of centreds of group of class that has similarity . First
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - . Gradient descent . Data nomalize is required in KNN is because the calculation
+Q34 - I think the classifier is good because the distance between two classes datu points is as far as it can be . The second is not good because some data points cross the line . distance The third is not good because the spread is too small between two classes .
+Q35 - [MISSING — REVIEW REQUIRED]

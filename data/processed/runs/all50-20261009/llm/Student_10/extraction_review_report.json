@@ -1,0 +1,866 @@
+{
+  "schema_version": "1.0",
+  "source_document_id": "Student_10",
+  "input_sha256": "3e984138fa96f81b216d6350c4c8a7157dece81920fde2ca41c1a3a4037eb44e",
+  "provider": "google_gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "ocr-line-assignment-v3",
+  "status": "partial_fallback",
+  "api_calls": 6,
+  "prompt_tokens": 0,
+  "output_tokens": 0,
+  "batch_page_count": 2,
+  "batch_count": 2,
+  "failed_batch_count": 2,
+  "batch_failure_rate": 1.0,
+  "batches": [
+    {
+      "pages": [
+        1,
+        2
+      ],
+      "status": "deterministic_fallback_unmapped",
+      "error_code": "llm_http_429",
+      "cache_hit": false,
+      "api_calls": 3,
+      "prompt_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "pages": [
+        3,
+        4
+      ],
+      "status": "deterministic_fallback_unmapped",
+      "error_code": "llm_http_429",
+      "cache_hit": false,
+      "api_calls": 3,
+      "prompt_tokens": 0,
+      "output_tokens": 0
+    }
+  ],
+  "fallback_evidence_count": 439,
+  "llm_confidence_calibrated": false,
+  "unscored_confidence_fields": [
+    "segmentation_confidence",
+    "assignment_confidence",
+    "answer_type_confidence",
+    "continuation_confidence"
+  ],
+  "source_evidence_count": 439,
+  "assigned_evidence_count": 439,
+  "evidence_traceability_complete": true,
+  "deterministic_vs_llm_coverage": {
+    "deterministic_nonempty_questions": 28,
+    "llm_nonempty_questions": 28,
+    "deterministic_only_question_ids": [],
+    "llm_only_question_ids": []
+  },
+  "answers_requiring_review": [
+    {
+      "question_id": "Q1",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0002-w0001",
+        "p001-l0002-w0002"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q2",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0003-w0001",
+        "p001-l0003-w0002"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q3",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0004-w0001",
+        "p001-l0004-w0002"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q4",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0005-w0001",
+        "p001-l0005-w0002",
+        "p001-l0006-w0001",
+        "p001-l0006-w0002"
+      ],
+      "review_reasons": [
+        "answer_type_uncertain",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q5",
+      "page_start": null,
+      "page_end": null,
+      "source_evidence_ids": [],
+      "review_reasons": [
+        "missing_answer"
+      ]
+    },
+    {
+      "question_id": "Q6",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0007-w0001",
+        "p001-l0007-w0002"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q7",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0008-w0001",
+        "p001-l0008-w0002"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q8",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0009-w0001",
+        "p001-l0009-w0002"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q9",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0010-w0001",
+        "p001-l0010-w0002"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q10",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0011-w0001",
+        "p001-l0011-w0002",
+        "p001-l0011-w0003"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q11",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0012-w0001",
+        "p001-l0012-w0002"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q12",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0013-w0001",
+        "p001-l0013-w0002",
+        "p001-l0013-w0003"
+      ],
+      "review_reasons": [
+        "answer_type_uncertain",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q13",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0014-w0001",
+        "p001-l0014-w0002",
+        "p001-l0014-w0003"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q14",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0015-w0001",
+        "p001-l0015-w0002",
+        "p001-l0015-w0003"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q15",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0016-w0001",
+        "p001-l0016-w0002"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q16",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0017-w0001",
+        "p001-l0017-w0002"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q17",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0018-w0001",
+        "p001-l0018-w0002",
+        "p001-l0018-w0003"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q18",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0019-w0001",
+        "p001-l0019-w0002"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q19",
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0020-w0001",
+        "p001-l0020-w0002"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q20",
+      "page_start": 1,
+      "page_end": 2,
+      "source_evidence_ids": [
+        "p001-l0021-w0001",
+        "p001-l0021-w0002",
+        "p001-l0021-w0003",
+        "p002-l0001-w0001",
+        "p002-l0001-w0002",
+        "p002-l0001-w0003",
+        "p002-l0001-w0004",
+        "p002-l0001-w0005",
+        "p002-l0001-w0006",
+        "p002-l0001-w0007",
+        "p002-l0001-w0008",
+        "p002-l0001-w0009",
+        "p002-l0001-w0010",
+        "p002-l0002-w0001",
+        "p002-l0002-w0002",
+        "p002-l0002-w0003",
+        "p002-l0002-w0004",
+        "p002-l0002-w0005",
+        "p002-l0002-w0006",
+        "p002-l0002-w0007",
+        "p002-l0002-w0008",
+        "p002-l0002-w0009",
+        "p002-l0003-w0001",
+        "p002-l0003-w0002",
+        "p002-l0003-w0003",
+        "p002-l0003-w0004",
+        "p002-l0003-w0005",
+        "p002-l0003-w0006",
+        "p002-l0003-w0007",
+        "p002-l0003-w0008",
+        "p002-l0003-w0009",
+        "p002-l0003-w0010",
+        "p002-l0003-w0011",
+        "p002-l0003-w0012"
+      ],
+      "review_reasons": [
+        "answer_type_uncertain",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q21",
+      "page_start": 4,
+      "page_end": 4,
+      "source_evidence_ids": [
+        "p004-l0014-w0001",
+        "p004-l0014-w0002"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q22",
+      "page_start": null,
+      "page_end": null,
+      "source_evidence_ids": [],
+      "review_reasons": [
+        "missing_answer"
+      ]
+    },
+    {
+      "question_id": "Q23",
+      "page_start": 2,
+      "page_end": 2,
+      "source_evidence_ids": [
+        "p002-l0004-w0001",
+        "p002-l0004-w0002",
+        "p002-l0004-w0003",
+        "p002-l0004-w0004",
+        "p002-l0004-w0005",
+        "p002-l0004-w0006",
+        "p002-l0004-w0007",
+        "p002-l0004-w0008",
+        "p002-l0005-w0001",
+        "p002-l0005-w0002",
+        "p002-l0005-w0003",
+        "p002-l0005-w0004",
+        "p002-l0005-w0005",
+        "p002-l0006-w0001",
+        "p002-l0006-w0002",
+        "p002-l0006-w0003",
+        "p002-l0006-w0004",
+        "p002-l0006-w0005",
+        "p002-l0006-w0006",
+        "p002-l0006-w0007",
+        "p002-l0006-w0008",
+        "p002-l0007-w0001",
+        "p002-l0007-w0002",
+        "p002-l0007-w0003",
+        "p002-l0007-w0004",
+        "p002-l0007-w0005",
+        "p002-l0007-w0006",
+        "p002-l0007-w0007",
+        "p002-l0007-w0008",
+        "p002-l0008-w0001",
+        "p002-l0008-w0002",
+        "p002-l0008-w0003",
+        "p002-l0008-w0004",
+        "p002-l0008-w0005",
+        "p002-l0008-w0006",
+        "p002-l0008-w0007"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q24",
+      "page_start": 3,
+      "page_end": 3,
+      "source_evidence_ids": [
+        "p003-l0002-w0001",
+        "p003-l0002-w0002",
+        "p003-l0002-w0003",
+        "p003-l0002-w0004",
+        "p003-l0003-w0001",
+        "p003-l0003-w0002",
+        "p003-l0003-w0003",
+        "p003-l0003-w0004",
+        "p003-l0004-w0001",
+        "p003-l0004-w0002",
+        "p003-l0004-w0003",
+        "p003-l0004-w0004",
+        "p003-l0004-w0005",
+        "p003-l0004-w0006",
+        "p003-l0004-w0007",
+        "p003-l0004-w0008",
+        "p003-l0004-w0009",
+        "p003-l0004-w0010",
+        "p003-l0005-w0001",
+        "p003-l0005-w0002",
+        "p003-l0005-w0003",
+        "p003-l0005-w0004",
+        "p003-l0005-w0005",
+        "p003-l0005-w0006",
+        "p003-l0005-w0007",
+        "p003-l0005-w0008",
+        "p003-l0005-w0009",
+        "p003-l0005-w0010",
+        "p003-l0006-w0001",
+        "p003-l0007-w0001",
+        "p003-l0007-w0002",
+        "p003-l0007-w0003",
+        "p003-l0007-w0004",
+        "p003-l0007-w0005",
+        "p003-l0007-w0006",
+        "p003-l0007-w0007",
+        "p003-l0007-w0008",
+        "p003-l0007-w0009",
+        "p003-l0007-w0010",
+        "p003-l0008-w0001",
+        "p003-l0008-w0002",
+        "p003-l0008-w0003",
+        "p003-l0008-w0004",
+        "p003-l0008-w0005",
+        "p003-l0008-w0006",
+        "p003-l0008-w0007",
+        "p003-l0008-w0008",
+        "p003-l0008-w0009",
+        "p003-l0008-w0010",
+        "p003-l0008-w0011",
+        "p003-l0008-w0012",
+        "p003-l0009-w0001",
+        "p003-l0009-w0002",
+        "p003-l0009-w0003",
+        "p003-l0009-w0004",
+        "p003-l0009-w0005",
+        "p003-l0009-w0006",
+        "p003-l0009-w0007",
+        "p003-l0009-w0008",
+        "p003-l0009-w0009",
+        "p003-l0009-w0010",
+        "p003-l0009-w0011",
+        "p003-l0009-w0012"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q25",
+      "page_start": 2,
+      "page_end": 2,
+      "source_evidence_ids": [
+        "p002-l0009-w0001",
+        "p002-l0009-w0002",
+        "p002-l0009-w0003",
+        "p002-l0009-w0004",
+        "p002-l0009-w0005",
+        "p002-l0009-w0006",
+        "p002-l0009-w0007",
+        "p002-l0009-w0008",
+        "p002-l0009-w0009",
+        "p002-l0010-w0001",
+        "p002-l0011-w0001"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q26",
+      "page_start": 2,
+      "page_end": 2,
+      "source_evidence_ids": [
+        "p002-l0012-w0001",
+        "p002-l0012-w0002",
+        "p002-l0012-w0003",
+        "p002-l0012-w0004",
+        "p002-l0012-w0005",
+        "p002-l0012-w0006",
+        "p002-l0012-w0007",
+        "p002-l0013-w0001",
+        "p002-l0013-w0002",
+        "p002-l0013-w0003",
+        "p002-l0013-w0004",
+        "p002-l0013-w0005",
+        "p002-l0013-w0006",
+        "p002-l0014-w0001",
+        "p002-l0014-w0002",
+        "p002-l0014-w0003",
+        "p002-l0014-w0004",
+        "p002-l0014-w0005",
+        "p002-l0014-w0006",
+        "p002-l0015-w0001",
+        "p002-l0015-w0002",
+        "p002-l0015-w0003",
+        "p002-l0015-w0004",
+        "p002-l0015-w0005",
+        "p002-l0015-w0006",
+        "p002-l0015-w0007",
+        "p002-l0015-w0008",
+        "p002-l0016-w0001",
+        "p002-l0016-w0002",
+        "p002-l0016-w0003",
+        "p002-l0016-w0004",
+        "p002-l0016-w0005",
+        "p002-l0016-w0006",
+        "p002-l0016-w0007",
+        "p002-l0016-w0008",
+        "p002-l0016-w0009",
+        "p002-l0016-w0010",
+        "p002-l0017-w0001",
+        "p002-l0017-w0002",
+        "p002-l0017-w0003",
+        "p002-l0017-w0004",
+        "p002-l0017-w0005",
+        "p002-l0017-w0006",
+        "p002-l0017-w0007",
+        "p002-l0018-w0001",
+        "p002-l0018-w0002",
+        "p002-l0018-w0003",
+        "p002-l0018-w0004",
+        "p002-l0018-w0005",
+        "p002-l0018-w0006",
+        "p002-l0018-w0007",
+        "p002-l0018-w0008",
+        "p002-l0018-w0009",
+        "p002-l0018-w0010",
+        "p002-l0018-w0011",
+        "p002-l0018-w0012",
+        "p002-l0018-w0013",
+        "p002-l0019-w0001",
+        "p002-l0019-w0002",
+        "p002-l0019-w0003",
+        "p002-l0019-w0004",
+        "p002-l0019-w0005",
+        "p002-l0019-w0006",
+        "p002-l0019-w0007",
+        "p002-l0020-w0001",
+        "p002-l0020-w0002",
+        "p002-l0020-w0003",
+        "p002-l0020-w0004",
+        "p002-l0020-w0005",
+        "p002-l0020-w0006",
+        "p002-l0020-w0007",
+        "p002-l0020-w0008",
+        "p002-l0020-w0009",
+        "p002-l0020-w0010",
+        "p002-l0021-w0001",
+        "p002-l0021-w0002",
+        "p002-l0021-w0003",
+        "p002-l0021-w0004",
+        "p002-l0021-w0005",
+        "p002-l0022-w0001",
+        "p002-l0022-w0002",
+        "p002-l0022-w0003",
+        "p002-l0022-w0004",
+        "p002-l0022-w0005",
+        "p002-l0023-w0001",
+        "p002-l0023-w0002",
+        "p002-l0023-w0003"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q27",
+      "page_start": null,
+      "page_end": null,
+      "source_evidence_ids": [],
+      "review_reasons": [
+        "missing_answer"
+      ]
+    },
+    {
+      "question_id": "Q28",
+      "page_start": 4,
+      "page_end": 4,
+      "source_evidence_ids": [
+        "p004-l0015-w0001",
+        "p004-l0015-w0002",
+        "p004-l0015-w0003",
+        "p004-l0015-w0004",
+        "p004-l0015-w0005",
+        "p004-l0015-w0006",
+        "p004-l0015-w0007",
+        "p004-l0015-w0008",
+        "p004-l0015-w0009",
+        "p004-l0015-w0010",
+        "p004-l0015-w0011",
+        "p004-l0016-w0001",
+        "p004-l0016-w0002",
+        "p004-l0016-w0003",
+        "p004-l0016-w0004",
+        "p004-l0016-w0005",
+        "p004-l0016-w0006",
+        "p004-l0016-w0007",
+        "p004-l0016-w0008",
+        "p004-l0017-w0001",
+        "p004-l0018-w0001"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q29",
+      "page_start": 4,
+      "page_end": 4,
+      "source_evidence_ids": [
+        "p004-l0019-w0001",
+        "p004-l0019-w0002",
+        "p004-l0019-w0003",
+        "p004-l0019-w0004",
+        "p004-l0019-w0005",
+        "p004-l0019-w0006",
+        "p004-l0019-w0007",
+        "p004-l0019-w0008",
+        "p004-l0019-w0009",
+        "p004-l0019-w0010",
+        "p004-l0019-w0011",
+        "p004-l0019-w0012",
+        "p004-l0019-w0013",
+        "p004-l0020-w0001",
+        "p004-l0020-w0002",
+        "p004-l0020-w0003",
+        "p004-l0020-w0004",
+        "p004-l0020-w0005",
+        "p004-l0020-w0006",
+        "p004-l0020-w0007",
+        "p004-l0020-w0008",
+        "p004-l0020-w0009",
+        "p004-l0021-w0001",
+        "p004-l0021-w0002",
+        "p004-l0021-w0003",
+        "p004-l0021-w0004",
+        "p004-l0021-w0005",
+        "p004-l0021-w0006",
+        "p004-l0021-w0007",
+        "p004-l0021-w0008",
+        "p004-l0021-w0009",
+        "p004-l0021-w0010",
+        "p004-l0021-w0011",
+        "p004-l0022-w0001",
+        "p004-l0022-w0002",
+        "p004-l0022-w0003",
+        "p004-l0022-w0004",
+        "p004-l0022-w0005",
+        "p004-l0022-w0006",
+        "p004-l0022-w0007"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q30",
+      "page_start": null,
+      "page_end": null,
+      "source_evidence_ids": [],
+      "review_reasons": [
+        "missing_answer"
+      ]
+    },
+    {
+      "question_id": "Q31",
+      "page_start": 3,
+      "page_end": 3,
+      "source_evidence_ids": [
+        "p003-l0001-w0001",
+        "p003-l0001-w0002",
+        "p003-l0001-w0003",
+        "p003-l0001-w0004",
+        "p003-l0001-w0005",
+        "p003-l0001-w0006",
+        "p003-l0001-w0007"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q32",
+      "page_start": null,
+      "page_end": null,
+      "source_evidence_ids": [],
+      "review_reasons": [
+        "missing_answer"
+      ]
+    },
+    {
+      "question_id": "Q33",
+      "page_start": null,
+      "page_end": null,
+      "source_evidence_ids": [],
+      "review_reasons": [
+        "missing_answer"
+      ]
+    },
+    {
+      "question_id": "Q34",
+      "page_start": 4,
+      "page_end": 4,
+      "source_evidence_ids": [
+        "p004-l0001-w0001",
+        "p004-l0001-w0002",
+        "p004-l0001-w0003",
+        "p004-l0001-w0004",
+        "p004-l0001-w0005",
+        "p004-l0001-w0006",
+        "p004-l0001-w0007",
+        "p004-l0001-w0008",
+        "p004-l0001-w0009",
+        "p004-l0001-w0010",
+        "p004-l0001-w0011",
+        "p004-l0002-w0001",
+        "p004-l0002-w0002",
+        "p004-l0003-w0001",
+        "p004-l0003-w0002",
+        "p004-l0003-w0003",
+        "p004-l0003-w0004",
+        "p004-l0003-w0005",
+        "p004-l0003-w0006",
+        "p004-l0003-w0007",
+        "p004-l0003-w0008",
+        "p004-l0003-w0009",
+        "p004-l0003-w0010",
+        "p004-l0004-w0001",
+        "p004-l0005-w0001",
+        "p004-l0005-w0002",
+        "p004-l0005-w0003",
+        "p004-l0005-w0004",
+        "p004-l0005-w0005",
+        "p004-l0005-w0006",
+        "p004-l0005-w0007",
+        "p004-l0005-w0008",
+        "p004-l0005-w0009",
+        "p004-l0005-w0010",
+        "p004-l0005-w0011",
+        "p004-l0005-w0012",
+        "p004-l0005-w0013",
+        "p004-l0005-w0014",
+        "p004-l0005-w0015",
+        "p004-l0005-w0016",
+        "p004-l0006-w0001",
+        "p004-l0006-w0002",
+        "p004-l0006-w0003",
+        "p004-l0006-w0004",
+        "p004-l0007-w0001",
+        "p004-l0007-w0002",
+        "p004-l0007-w0003",
+        "p004-l0007-w0004",
+        "p004-l0007-w0005",
+        "p004-l0007-w0006",
+        "p004-l0007-w0007",
+        "p004-l0007-w0008",
+        "p004-l0007-w0009",
+        "p004-l0007-w0010",
+        "p004-l0007-w0011",
+        "p004-l0007-w0012",
+        "p004-l0007-w0013",
+        "p004-l0008-w0001",
+        "p004-l0008-w0002",
+        "p004-l0008-w0003",
+        "p004-l0008-w0004",
+        "p004-l0008-w0005",
+        "p004-l0008-w0006",
+        "p004-l0009-w0001",
+        "p004-l0009-w0002",
+        "p004-l0009-w0003",
+        "p004-l0009-w0004",
+        "p004-l0009-w0005",
+        "p004-l0009-w0006",
+        "p004-l0009-w0007",
+        "p004-l0009-w0008",
+        "p004-l0009-w0009",
+        "p004-l0009-w0010",
+        "p004-l0009-w0011",
+        "p004-l0010-w0001",
+        "p004-l0010-w0002",
+        "p004-l0011-w0001",
+        "p004-l0011-w0002",
+        "p004-l0012-w0001",
+        "p004-l0012-w0002",
+        "p004-l0012-w0003",
+        "p004-l0012-w0004",
+        "p004-l0012-w0005",
+        "p004-l0012-w0006",
+        "p004-l0012-w0007",
+        "p004-l0012-w0008",
+        "p004-l0012-w0009",
+        "p004-l0012-w0010",
+        "p004-l0012-w0011",
+        "p004-l0012-w0012",
+        "p004-l0012-w0013",
+        "p004-l0012-w0014",
+        "p004-l0013-w0001"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "question_id": "Q35",
+      "page_start": null,
+      "page_end": null,
+      "source_evidence_ids": [],
+      "review_reasons": [
+        "missing_answer"
+      ]
+    }
+  ],
+  "unmapped_regions": [
+    {
+      "page_start": 1,
+      "page_end": 1,
+      "source_evidence_ids": [
+        "p001-l0001-w0001"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "page_start": 4,
+      "page_end": 4,
+      "source_evidence_ids": [
+        "p004-l0023-w0001"
+      ],
+      "review_reasons": [
+        "uncertain_question_boundary"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "run_id": "all50-20261009",
+  "processing_mode": "Google Vision OCR followed by Gemini line assignment; sequential per student",
+  "code_changed": false,
+  "expected_students": 50,
+  "completed_student_outputs": 50,
+  "process_failures": 0,
+  "missing_or_invalid_outputs": [],
+  "source_hash_matches": 50,
+  "all_evidence_traceability_complete": true,
+  "ocr_processing_status_counts": {
+    "needs_review": 50
+  },
+  "gemini_report_status_counts": {
+    "partial_fallback": 50
+  },
+  "gemini_batch_status_counts": {
+    "deterministic_fallback_unmapped": 101
+  },
+  "aggregate": {
+    "pages": 200,
+    "ocr_words": 23375,
+    "raw_ocr_characters": 111404,
+    "answers": 1750,
+    "nonempty_answers": 1272,
+    "unmapped_regions": 477,
+    "missing_answers": 478,
+    "gemini_api_calls_including_retries": 303,
+    "fallback_evidence": 23375,
+    "failed_gemini_batches": 101,
+    "gemini_batches": 101,
+    "pages_with_ocr_errors": 0,
+    "mean_vision_word_confidence_uncalibrated": 0.885667,
+    "answers_flagged_for_review": 1750,
+    "answer_review_rate": 1.0,
+    "answer_review_denominator": 1750,
+    "answer_review_numerator": 1750,
+    "review_flag_counts": {
+      "answer_type_uncertain": 352,
+      "low_ocr_confidence": 47,
+      "uncertain_question_boundary": 1302,
+      "missing_answer": 478,
+      "possible_ocr_error": 35
+    }
+  },
+  "accuracy_metrics": {
+    "Character_Accuracy": null,
+    "Word_Accuracy": null,
+    "Normalized_Edit_Distance": null,
+    "Flexible_Character_Accuracy": null,
+    "Sample_Size": 0,
+    "status": "not_evaluated_no_verified_human_transcriptions",
+    "note": "OCR confidence and answer-key agreement are not transcription accuracy. The dataset contains no adjudicated student-answer transcripts for these metrics."
+  },
+  "outputs": {
+    "ocr_json_directory": "ocr/",
+    "llm_outputs_directory": "llm/Student_N/",
+    "execution_status": "execution_status.csv",
+    "per_student_summary": "cohort_student_summary.csv",
+    "cohort_summary": "cohort_summary.json"
+  },
+  "gemini_batch_error_code_counts": {
+    "llm_http_429": 101
+  },
+  "text_outputs_complete": true,
+  "missing_text_outputs": [],
+  "invalid_text_outputs": []
+}

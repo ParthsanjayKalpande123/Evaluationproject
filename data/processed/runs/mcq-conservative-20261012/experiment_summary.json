@@ -1,0 +1,41 @@
+{
+  "experiment_id": "mcq-conservative-20261012",
+  "source_run": "all50-20261009",
+  "method": "reclassify saved fallback extraction; no new OCR or Gemini calls; originals preserved",
+  "documents_processed": 50,
+  "normalized_text_updates": 15,
+  "mcq_choice_normalizations": 15,
+  "output_directory": "data\\processed\\runs\\mcq-conservative-20261012\\llm",
+  "comparison": {
+    "ground_truth": "Dataset\\Students_1_to_50_Extracted_Answers.xlsx",
+    "metric_scope": "999 matched MCQ answer pairs after existing benchmark exclusions",
+    "baseline_exact_matches": 384,
+    "experiment_exact_matches": 399,
+    "baseline_exact_match_percent": 38.44,
+    "experiment_exact_match_percent": 39.94,
+    "exact_match_change_percentage_points": 1.5,
+    "changed_pairs": 15,
+    "changed_pairs_matching_reference": 15,
+    "changed_pairs_losing_exact_match": 0,
+    "character_accuracy_percent": {
+      "baseline": -307.81,
+      "experiment": -307.08
+    },
+    "word_accuracy_percent": {
+      "baseline": -104.01,
+      "experiment": -102.83
+    },
+    "normalized_edit_similarity_percent": {
+      "baseline": 11.79,
+      "experiment": 11.95
+    },
+    "students_41_to_50_mcq_pairs": 200,
+    "students_41_to_50_exact_matches": {
+      "baseline": 107,
+      "experiment": 110
+    },
+    "students_41_to_50_changed_pairs_matching_reference": 3,
+    "students_41_to_50_changed_pairs_losing_exact_match": 0,
+    "generalization_claim": false
+  }
+}

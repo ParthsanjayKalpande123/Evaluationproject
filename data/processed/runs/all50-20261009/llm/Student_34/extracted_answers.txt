@@ -1,0 +1,35 @@
+Q1 - D જ C си ↑ → A
+Q2 - [MISSING — REVIEW REQUIRED]
+Q3 - [MISSING — REVIEW REQUIRED]
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - A
+Q6 - B
+Q7 - B
+Q8 - D
+Q9 - D
+Q10 - B
+Q11 - , в
+Q12 - T C
+Q13 - B
+Q14 - ↑ D C
+Q15 - → B
+Q16 - C
+Q17 - A
+Q18 - C page 1 of 4 YVIHMAD H
+Q19 - B C
+Q20 - P , B
+Q21 - Supervised Learning is used for prediction based on Labelled training data . The algorithim learn a function from the model input variables ( feature ) to the output variables ( Target ) .
+Q22 - [MISSING — REVIEW REQUIRED]
+Q23 - Regression analysis is an analysis that used for numerous problem . It predicts the value of a variable based on the value of the other variables . 21 page 2 of of 4 4 1
+Q24 - two challenges of machine learning : · Data preparation real life data is messy , need . a lot stof cleaning . Data security and Privacy tob old d for N page 4 of 4
+Q25 - List two major application of data science : Healthcare bank
+Q26 - Distinguish between the term structured and semi- Structured data Structured data : is the data with high organization . Example : CSV file , spread sheet file Semi - structured data : is the data with some organization ει Example : HTML file , XML file .
+Q27 - guilt fromma
+Q28 - Data pre - processing is a process process that take raw data and tranform it into a format that can be analyze and understood by a co omputer . . NT
+Q29 - Data normalization is required in KNN because data normalization is a process of scaling the value of variable is the value between 0 and 1. data normalization allow the comparation between the data that has difference unit or scale in KNN . page 3 of 4 YVIHOVAT
+Q30 - The continous attributes are disscretized by Convert them using one hot encoding or use dummy technique
+Q31 - K - mean algorithm is an iterative algorithm to that tries to partition the data set into K pre - defined distinct non - overlapping ( cluster ) where each data point belong to only one group
+Q32 - Name few hyperparameters :
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - Comment the performance of the classifiers : Represent them as A , B and C in order : - Classifiers A is the best case the hyperplanes . tagib seperate the data into two classes correctly . The distance between the hyperplanes also great because they are far enough from each other . classifiers B is the worst case the hyperplanes does not se seperate the data / object well since there are Some remaining data in between the hyperplanes classifier C is good but not the best : the hyperplanes Seperate the data / object well but the distance between hyperplanes is too short .
+Q35 - [MISSING — REVIEW REQUIRED]

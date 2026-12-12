@@ -1,0 +1,35 @@
+Q1 - A
+Q2 - [MISSING — REVIEW REQUIRED]
+Q3 - A
+Q4 - A
+Q5 - [MISSING — REVIEW REQUIRED]
+Q6 - C
+Q7 - A
+Q8 - [MISSING — REVIEW REQUIRED]
+Q9 - [MISSING — REVIEW REQUIRED]
+Q10 - B
+Q11 - B
+Q12 - C
+Q13 - B
+Q14 - C
+Q15 - A
+Q16 - C
+Q17 - A
+Q18 - C
+Q19 - B
+Q20 - C
+Q21 - Supervised learning is a type of ML algorithms that uses labeled dataset to train the model with a specific target .
+Q22 - The model MI is overfitting because it has a very high accuracy when training , but a very low accuracy when testing .
+Q23 - Regression analysis analysis is a process of analysing the predicted value of a regression model .
+Q24 - Two challenges of Machine learning : Gather the data and make sure the data is legit , accurate and useful Choosing the correct model for the dataset
+Q25 - Two major application of data science : - Business : To analyze the trends , and satisfaction rate of customer Banking : Analyze the customer before giving the loan
+Q26 - Distinguish structured and semi - structured data 99 Semi structured data : The data that has some sort of hieritical . For example = sql Structured data : The data that has 8 a very high - level of hieritical and be understood by machine . For example : html tags , ( 2 )
+Q27 - We can find outlier in the data by plotting the data and verify or 2 using the the formula formula Q. - 1.5IQR fort and Qz + 1.5IQR . If the output is lower data is lower than Q , - 1.SIQ it will be an outlier under the group range , and if the numbe is more than Q3 + 1.5IQR it will be an outlier group range . over the
+Q28 - Data - preprocessing is a process of modifying the data before fitting it into the model . This process often involve duta cleaning , missing value treatment , outher detection , data normalization etc.
+Q29 - Data normalization is required in K - NN in order to scale the big data into smaller range SO the distant calculation would be faster .
+Q30 - Continuous attributes are discretized by using data discretization method such such as as putting the data in Bin and apply operation such as replacing with min / max value .
+Q31 - k in K - mean algorithm refer to the number of neighbor that will be used for label voting . For example , if K = 3 , mean that the 3 nearest neighbor will be use for label voting
+Q32 - Hyper parameters of ML algorithms : ـي Random Forest
+Q33 - Gradient descent is
+Q34 - - SUM 1 : This is the best because the linear classification is correct and the space between the line is wide SUME = This is a bad sum because it classify incorrectly -SVM3 = This is a bad SVM because it classify correctly but the space between line is very small .
+Q35 - Radical Basis Function Kernal work by changing dimension of a dataset so hyperplane and classification the can be applied correctly .

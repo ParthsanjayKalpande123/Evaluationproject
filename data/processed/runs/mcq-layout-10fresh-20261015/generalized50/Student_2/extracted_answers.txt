@@ -1,0 +1,35 @@
+Q1 - [MISSING — REVIEW REQUIRED]
+Q2 - A and 19 will Under stand and can make the data а to scale .
+Q3 - A
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - B b . BC
+Q6 - [MISSING — REVIEW REQUIRED]
+Q7 - A
+Q8 - C
+Q9 - C
+Q10 - B
+Q11 - , B
+Q12 - , C
+Q13 - , в
+Q14 - я C
+Q15 - A
+Q16 - C
+Q17 - A
+Q18 - C
+Q19 - B Page ( 1 )
+Q20 - C
+Q21 - . Supervised learning is to to make make the machine to do What We farget it to do . For Example : A we have a label for every friangle square slyn So ma chince will learn by knowing it label .
+Q22 - , Model M1 have 94 % of Acuracy which is an highest linear give regression regression that to predict . and for the other 30 % It really hot Good for the testing data set .
+Q23 - . Regression analysis Is for prediction and for casting . there are 2 Valve in It which is independence and dependence Value OF we can Call 17 95 In pue and out put
+Q24 - [MISSING — REVIEW REQUIRED]
+Q25 - two major application of data science Linear regression Logistic regression
+Q26 - [MISSING — REVIEW REQUIRED]
+Q27 - [MISSING — REVIEW REQUIRED]
+Q28 - Darea pre processing Is the way to Clean and hake or prepare Data p before using and I H have many step Data Cleansing Data transform Дача
+Q29 - , data normalization Is required KNN because . I to get the Categories output ( o , 1 ) from KNN
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - [MISSING — REVIEW REQUIRED]
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - gradient descent is ал Opel mizarjen algoritha which Commonly User to train machine learning and Nereval Net Work the two Challage In Machine learning an . H hard to hake the Ma Chine to learn . what we want li to learn take Wo buch & the . much time
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - Radial Basis function Kernel work reaty by the finding right thing to spp support and HAB making the good classification and also the distance . Page ( 5 ) W الله WUYUJA WT dow داد we

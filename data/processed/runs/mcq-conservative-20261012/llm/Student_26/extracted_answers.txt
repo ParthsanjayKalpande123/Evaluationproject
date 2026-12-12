@@ -1,0 +1,35 @@
+Q1 - 9
+Q2 - A
+Q3 - DA
+Q4 - A
+Q5 - A
+Q6 - B
+Q7 - - В
+Q8 - [MISSING — REVIEW REQUIRED]
+Q9 - [MISSING — REVIEW REQUIRED]
+Q10 - C
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - C B. D
+Q13 - [MISSING — REVIEW REQUIRED]
+Q14 - C
+Q15 - B
+Q16 - C
+Q17 - A
+Q18 - C
+Q19 - B
+Q20 - जे C
+Q21 - Supervised learning is when d · given are labeled . It's being used to improve the accurrag of the ML based on the existing imput . EX : Image , Text .
+Q22 - [MISSING — REVIEW REQUIRED]
+Q23 - [MISSING — REVIEW REQUIRED]
+Q24 - challenges of ML : Data Collection and training the model .
+Q25 - Two major applications of Data Science Weather forcasting : by analysing the previous weather data We can predict and for the pee pare up comming weather . A • Stark price prediction : by learning about the stock price patter over frame we Can predict the stock price in the future and Jion into the market on the right time .
+Q26 - Structured Data all the data is labeled all data have its corresponding data type ready to used
+Q27 - Dal·lier detection is the process of separating . odd thidata in order to of model and decrease the I Drove the accuvacu 14merand scale of later model data
+Q28 - Data pre processing is the process of getting rid of unusable data such null valere , cleansing- and normdizing the data in other to make the model much more efficient of for training .
+Q29 - [MISSING — REVIEW REQUIRED]
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - K in K K - - means means represent the number of data point .
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

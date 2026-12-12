@@ -1,0 +1,35 @@
+Q1 - . B
+Q2 - . C
+Q3 - B
+Q4 - C I t
+Q5 - . B
+Q6 - [MISSING — REVIEW REQUIRED]
+Q7 - B
+Q8 - [MISSING — REVIEW REQUIRED]
+Q9 - [MISSING — REVIEW REQUIRED]
+Q10 - ) C
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - . C
+Q13 - D
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - [MISSING — REVIEW REQUIRED]
+Q16 - . C
+Q17 - [MISSING — REVIEW REQUIRED]
+Q18 - . C
+Q19 - . C
+Q20 - . C / B
+Q21 - . Supervised learning S model that trained with label data and it is used to predict the outpat For the given input .
+Q22 - . A model MI gives go 99 % of accuracy for training dataset and it gives only 30 % of accuracy Fo testing would dataset . I say the model M1 medal was not trained properly sin co it only give 30 % of accuracy in the torting dataset .
+Q23 - [MISSING — REVIEW REQUIRED]
+Q24 - Two challenges of Machino louring are Delta processing and Juta training .
+Q25 - The two major application of data science are Algorithm and Data Types . ES a
+Q26 - . Structured a organized data which has a proper structure while semi - structuro data Somewhere т the midde of structured and unstructured data
+Q27 - [MISSING — REVIEW REQUIRED]
+Q28 - [MISSING — REVIEW REQUIRED]
+Q29 - [MISSING — REVIEW REQUIRED]
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - [MISSING — REVIEW REQUIRED]
+Q32 - Machine learning algorithm : - Linear regression - SVM - KNN - Logistic Regression K - means clustering
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

@@ -1,0 +1,35 @@
+Q1 - [MISSING — REVIEW REQUIRED]
+Q2 - A c . TA
+Q3 - B
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - [MISSING — REVIEW REQUIRED]
+Q6 - B A 6 A ज ' D No B IB C
+Q7 - [MISSING — REVIEW REQUIRED]
+Q8 - C ( 16 ) C
+Q9 - [MISSING — REVIEW REQUIRED]
+Q10 - [MISSING — REVIEW REQUIRED]
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - [MISSING — REVIEW REQUIRED]
+Q13 - Regression analysis is the study of real number such as number . prediction , and future data prediction Two challenges of Machine learning are some dataset might have nell value that need to be optimize . and the lack of existed dataset to study . Two major applications of Data Science are : Landa and Mitplotlibs .
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - [MISSING — REVIEW REQUIRED]
+Q16 - [MISSING — REVIEW REQUIRED]
+Q17 - A
+Q18 - [MISSING — REVIEW REQUIRED]
+Q19 - [MISSING — REVIEW REQUIRED]
+Q20 - [MISSING — REVIEW REQUIRED]
+Q21 - [MISSING — REVIEW REQUIRED]
+Q22 - [MISSING — REVIEW REQUIRED]
+Q23 - [MISSING — REVIEW REQUIRED]
+Q24 - We can find an outlier in the data by the differentrate by that dota . The data that fall into another category from the other or has differen type . A Data - pre processing is the the process of go through the data before traming with it . To check if there is any null value that Can be optimize before further processing .
+Q25 - [MISSING — REVIEW REQUIRED]
+Q26 - Different between structured and semi - structured data : ↳ Structured data : data that is well organized and can be read ↳ Semr - Structured date as : ( 4 is ) , ( the 0 ) . Included data that : Image can , Video be written , File , Voorce as HTML Message or JSON or XML . of
+Q27 - [MISSING — REVIEW REQUIRED]
+Q28 - B C DIC V Supervised learning is the process of obsevation labled Data . Data that fall into the same category . Based on the result that we've got , the percentage result of testing dataset seemed not to meet the expectation . The accuracy is so lew and the gap between training dataset and testing dataset is too far .
+Q29 - [MISSING — REVIEW REQUIRED]
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - [MISSING — REVIEW REQUIRED]
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

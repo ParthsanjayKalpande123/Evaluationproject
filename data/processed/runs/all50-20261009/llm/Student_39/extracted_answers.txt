@@ -1,0 +1,35 @@
+Q1 - D 11. D Name learning . Date
+Q2 - C 12. A
+Q3 - D
+Q4 - A I 14. c
+Q5 - w
+Q6 - B
+Q7 - B 17. A
+Q8 - A
+Q9 - D 19 . с Integers short suff or inllerssts Types
+Q10 - B 20. C
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - [MISSING — REVIEW REQUIRED]
+Q13 - A
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - D
+Q16 - с
+Q17 - [MISSING — REVIEW REQUIRED]
+Q18 - C D
+Q19 - [MISSING — REVIEW REQUIRED]
+Q20 - [MISSING — REVIEW REQUIRED]
+Q21 - Supervised learning is a type of machine learning where user has labeled data input inputted in the dependencies in order to find the output . There is teacher that tells which data has to be inputted and which data is not . Example includes : decision trees
+Q22 - A model M1 gives 99 % of accuracy for training dataset and it gives 30 % of accuracy for testing dataset . Comment on model MI : Training dataset has proper input values Testing dataset has missing input values . page : 1
+Q23 - Regression analysis is the type of regression model where mer analyze of which input values should the regression takes and which values should be deleted or that are irrelevant for regression .
+Q24 - In Machine Learning there are many challenges including : Finding the correct data to do machine learning lea on . Because need to not find only that datas are very complex , but we which we need the to data which com represent the field study . Optimizing dute : After finding relevant datas , user needs to optimize them in order for the machine's performance better , faster and more accurate
+Q25 - Тио major applications of data Science . weather app : πt uses data of winds , hamidity to accurately predicts the weather airs , rains , when it rains , average temperature , ... like Language translation app : Ex = Google translate , Apple translate , uses machine learning to translate real time language input source to desired translated and put language .
+Q26 - Distinguish between the terms . Structured and Semi - Structured data . Structured : All of the category of datas or input 0 Source are categorized in the same type such as Columns and rows so that they are easy to and analyze . read Semar structured date : Most if not some are categorized in the same same type type and the rem remaini ining type of data is unknown or unclassified .
+Q27 - We find out an outlier in data by using machine learning algorithmn to retentity which data are the same and which are not the same ,
+Q28 - Dafa pre - processing is : Loading of the input dataset Input requires module - We- need a technique to model to be able the data 948 to classify
+Q29 - Normalization requires in K - NN because we to make the data readable need and to do that K. NN and understandable to humans helps with changing type of data . page 3
+Q30 - Continuous attributes are discretized by finding which data are continous data and then It continues and finding where where it stops .
+Q31 - [MISSING — REVIEW REQUIRED]
+Q32 - Hyper parameters of machine
+Q33 - Gradient descent is 8e
+Q34 - Comment on performance : First one is fast Second one is slow اماد ابو Third one is fastest . ре
+Q35 - Radial Basis function Kernel functions in SVM . N ) ( How 29/34 un Dage : 4

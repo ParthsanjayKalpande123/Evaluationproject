@@ -1,0 +1,35 @@
+Q1 - B 2D
+Q2 - [MISSING — REVIEW REQUIRED]
+Q3 - D H. D transformation . 32MA
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - . A D
+Q6 - B
+Q7 - A
+Q8 - C
+Q9 - D 0
+Q10 - . B
+Q11 - B
+Q12 - C
+Q13 - B
+Q14 - C
+Q15 - B
+Q16 - C
+Q17 - A
+Q18 - C
+Q19 - A
+Q20 - B m Page 01 of 04
+Q21 - Supervised learning is a machine learning algorithm that take the label input data as impurt and train the data and make prediction based on the previous dataset .
+Q22 - . comment on model M1 : since M1 gives ggd . accuracy on the trainning dataset and only ماد
+Q23 - Regression analysis is the process of analyzing the numerical data .
+Q24 - Two challenges of Machine learning .. - Model not accuracy - wrong prediction due to data not cleanse
+Q25 - Two major applications of data science : A House Price prediction - chatbot language defection Page 02 of 04
+Q26 - Structured and semi - structure data : structured is a well define and place in at table for mat . Ex : RDBMS , spread sheet . data is a well define data but not in Semi - structure a tabular format . Ex : XML , HTML .
+Q27 - There are ways to an outlier : - Boxplot -he Scatterplot slab suburts Jonas
+Q28 - Data Pre - processing is the process of cleaning data and make the dataset ready to use . by machine learning . Page 03 of 04
+Q29 - Data normalization is required in K - NN because some data point is too big and hard to handle there fore we need to mate our data into a smaller range .
+Q30 - % accuracy on testing datased which mean that their are اولاد Some problem with our testing dataset which can be outlier . The continuos attributes are discretized by doing the data
+Q31 - K in K - means algorithm is the number of partition to be devided out data into . H - means algorithm is a dustering dustering problem that
+Q32 - Few byperparameters of machine learning algorithm : nestimator RMSE - R2 - Score
+Q33 - Gradient descent is the process of unsupervised leaning
+Q34 - - For the first classification , is the best performance since the distance between two line is far and their is no data Point in between the line . For second and third classification is not really good since the lines are near to each other and their are points in between the line .
+Q35 - Radial Basis function Wernel will turn the dimension of the B data into higher dimension like polynomial . $ 1

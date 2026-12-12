@@ -1,0 +1,518 @@
+{
+  "schema_version": "1.0",
+  "experiment": "single_student_mcq_layout_pilot",
+  "student_id": "Student_7",
+  "source_document_id": "Student_7",
+  "input_sha256": "ec3831ed8b3cbce573f25548ac26c68bb8d7649ac6d2f0dc8a776049c2276752",
+  "ocr_json": "D:\\Evaltionsystemproject\\data\\processed\\runs\\mcq-layout-10fresh-20261015\\ocr\\Student_7.json",
+  "reference_csv": "D:\\Evaltionsystemproject\\Dataset\\Teacher_manual_marks_Anonymized.csv",
+  "transcription_workbook": "D:\\Evaltionsystemproject\\Dataset\\Students_1_to_50_Extracted_Answers.xlsx",
+  "reference_mapping": "exact Student_ID-to-PDF-stem match; Q1-Q20 values from the same marks row",
+  "reference_questions_scored": 20,
+  "qualifying_layout_pages": [
+    1
+  ],
+  "ambiguous_question_ids": [],
+  "geometry_ambiguous_question_ids": [],
+  "metrics_by_method": {
+    "current_question_segment_text": {
+      "question_count": 20,
+      "nonempty_predictions": 18,
+      "coverage_percent": 90.0,
+      "exact_matches": 15,
+      "exact_match_percent": 75.0,
+      "character_accuracy_percent": -120.0,
+      "word_accuracy_percent": 40.0,
+      "normalized_edit_similarity_percent": 27.87,
+      "reference_characters": 20,
+      "predicted_characters": 59
+    },
+    "page_geometry_with_abstention": {
+      "question_count": 20,
+      "nonempty_predictions": 13,
+      "coverage_percent": 65.0,
+      "exact_matches": 13,
+      "exact_match_percent": 65.0,
+      "character_accuracy_percent": 65.0,
+      "word_accuracy_percent": 65.0,
+      "normalized_edit_similarity_percent": 65.0,
+      "reference_characters": 20,
+      "predicted_characters": 13
+    }
+  },
+  "whole_document_text_metrics": {
+    "sample_pairs": 34,
+    "current_question_segment_text": {
+      "question_count": 34,
+      "nonempty_predictions": 32,
+      "coverage_percent": 94.12,
+      "exact_matches": 15,
+      "exact_match_percent": 44.12,
+      "character_accuracy_percent": 56.26,
+      "word_accuracy_percent": 34.2,
+      "normalized_edit_similarity_percent": 60.97,
+      "reference_characters": 1692,
+      "predicted_characters": 1806
+    },
+    "mcq_layout_decoding_descriptive_text_unchanged": {
+      "question_count": 34,
+      "nonempty_predictions": 27,
+      "coverage_percent": 79.41,
+      "exact_matches": 13,
+      "exact_match_percent": 38.24,
+      "character_accuracy_percent": 58.45,
+      "word_accuracy_percent": 35.83,
+      "normalized_edit_similarity_percent": 62.1,
+      "reference_characters": 1692,
+      "predicted_characters": 1760
+    }
+  },
+  "decoded_choices": [
+    {
+      "question_id": "Q1",
+      "option": "D",
+      "evidence_source": "layout_alignment",
+      "marker_text": "1.",
+      "supporting_question_ids": [
+        "Q1"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 409,
+        "y": 1125,
+        "width": 124,
+        "height": 125,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 578,
+        "y": 1122,
+        "width": 103,
+        "height": 124,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.0373,
+      "marker_ocr_confidence": 0.71556145,
+      "option_ocr_confidence": 0.94173807,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q2",
+      "option": "B",
+      "evidence_source": "layout_alignment",
+      "marker_text": "2.",
+      "supporting_question_ids": [
+        "Q2"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 419,
+        "y": 1358,
+        "width": 147,
+        "height": 128,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 590,
+        "y": 1355,
+        "width": 81,
+        "height": 125,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.048,
+      "marker_ocr_confidence": 0.67186916,
+      "option_ocr_confidence": 0.8649962,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q3",
+      "option": "D",
+      "evidence_source": "layout_alignment",
+      "marker_text": "3.",
+      "supporting_question_ids": [
+        "Q3"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 402,
+        "y": 1602,
+        "width": 161,
+        "height": 135,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 596,
+        "y": 1596,
+        "width": 99,
+        "height": 130,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.0907,
+      "marker_ocr_confidence": 0.8307412,
+      "option_ocr_confidence": 0.9218333,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q5",
+      "option": "A",
+      "evidence_source": "layout_alignment",
+      "marker_text": "5",
+      "supporting_question_ids": [
+        "Q5"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 409,
+        "y": 2123,
+        "width": 82,
+        "height": 122,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 604,
+        "y": 2121,
+        "width": 94,
+        "height": 121,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.0267,
+      "marker_ocr_confidence": 0.91323346,
+      "option_ocr_confidence": 0.9407699,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q6",
+      "option": "B",
+      "evidence_source": "layout_alignment",
+      "marker_text": "6.",
+      "supporting_question_ids": [
+        "Q6"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 421,
+        "y": 2369,
+        "width": 162,
+        "height": 118,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 670,
+        "y": 2361,
+        "width": 100,
+        "height": 116,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.096,
+      "marker_ocr_confidence": 0.57448244,
+      "option_ocr_confidence": 0.9256508,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q8",
+      "option": "A",
+      "evidence_source": "layout_alignment",
+      "marker_text": "8",
+      "supporting_question_ids": [
+        "Q8"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 426,
+        "y": 2837,
+        "width": 90,
+        "height": 135,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 603,
+        "y": 2825,
+        "width": 96,
+        "height": 136,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.1227,
+      "marker_ocr_confidence": 0.9601665,
+      "option_ocr_confidence": 0.9858644,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q10",
+      "option": "B",
+      "evidence_source": "layout_alignment",
+      "marker_text": "10.",
+      "supporting_question_ids": [
+        "Q10"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 415,
+        "y": 3399,
+        "width": 175,
+        "height": 136,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 619,
+        "y": 3387,
+        "width": 93,
+        "height": 127,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.176,
+      "marker_ocr_confidence": 0.7800192,
+      "option_ocr_confidence": 0.963402,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q12",
+      "option": "C",
+      "evidence_source": "layout_alignment",
+      "marker_text": "12.",
+      "supporting_question_ids": [
+        "Q12"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 376,
+        "y": 3895,
+        "width": 236,
+        "height": 125,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 619,
+        "y": 3883,
+        "width": 96,
+        "height": 108,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.2187,
+      "marker_ocr_confidence": 0.69469416,
+      "option_ocr_confidence": 0.78566295,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q13",
+      "option": "B",
+      "evidence_source": "layout_alignment",
+      "marker_text": "13.",
+      "supporting_question_ids": [
+        "Q13"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 396,
+        "y": 4155,
+        "width": 196,
+        "height": 129,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 620,
+        "y": 4139,
+        "width": 96,
+        "height": 116,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.24,
+      "marker_ocr_confidence": 0.8355311,
+      "option_ocr_confidence": 0.9610109,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q15",
+      "option": "B",
+      "evidence_source": "layout_alignment",
+      "marker_text": "15",
+      "supporting_question_ids": [
+        "Q15"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 379,
+        "y": 4682,
+        "width": 153,
+        "height": 136,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 592,
+        "y": 4643,
+        "width": 103,
+        "height": 125,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.4747,
+      "marker_ocr_confidence": 0.9407706,
+      "option_ocr_confidence": 0.8645231,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q16",
+      "option": "C",
+      "evidence_source": "layout_alignment",
+      "marker_text": "16",
+      "supporting_question_ids": [
+        "Q16"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 381,
+        "y": 4934,
+        "width": 141,
+        "height": 113,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 595,
+        "y": 4926,
+        "width": 91,
+        "height": 112,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.0907,
+      "marker_ocr_confidence": 0.8780682,
+      "option_ocr_confidence": 0.7771694,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q17",
+      "option": "A",
+      "evidence_source": "layout_alignment",
+      "marker_text": "17",
+      "supporting_question_ids": [
+        "Q17"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 390,
+        "y": 5166,
+        "width": 163,
+        "height": 140,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 597,
+        "y": 5158,
+        "width": 91,
+        "height": 133,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.1227,
+      "marker_ocr_confidence": 0.9216044,
+      "option_ocr_confidence": 0.91032916,
+      "ocr_confidence_calibrated": false
+    },
+    {
+      "question_id": "Q20",
+      "option": "B",
+      "evidence_source": "layout_alignment",
+      "marker_text": "20.",
+      "supporting_question_ids": [
+        "Q20"
+      ],
+      "page_number": 1,
+      "marker_box": {
+        "x": 398,
+        "y": 5907,
+        "width": 194,
+        "height": 139,
+        "coordinate_space": "pixel"
+      },
+      "option_box": {
+        "x": 621,
+        "y": 5886,
+        "width": 102,
+        "height": 123,
+        "coordinate_space": "pixel"
+      },
+      "vertical_alignment_fraction": 0.3093,
+      "marker_ocr_confidence": 0.7280338,
+      "option_ocr_confidence": 0.85443354,
+      "ocr_confidence_calibrated": false
+    }
+  ],
+  "interpolation_suggestions_for_human_review": [
+    {
+      "question_id": "Q4",
+      "suggested_option": "B",
+      "evidence_source": "sequence_interpolation",
+      "page_number": 1,
+      "option_box": {
+        "x": 591,
+        "y": 1882,
+        "width": 87,
+        "height": 125,
+        "coordinate_space": "pixel"
+      },
+      "supporting_question_ids": [
+        "Q3",
+        "Q5"
+      ],
+      "vertical_alignment_fraction": 0.1893
+    },
+    {
+      "question_id": "Q7",
+      "suggested_option": "B",
+      "evidence_source": "sequence_interpolation",
+      "page_number": 1,
+      "option_box": {
+        "x": 609,
+        "y": 2573,
+        "width": 99,
+        "height": 133,
+        "coordinate_space": "pixel"
+      },
+      "supporting_question_ids": [
+        "Q6",
+        "Q8"
+      ],
+      "vertical_alignment_fraction": 0.2853
+    },
+    {
+      "question_id": "Q11",
+      "suggested_option": "B",
+      "evidence_source": "sequence_interpolation",
+      "page_number": 1,
+      "option_box": {
+        "x": 636,
+        "y": 3652,
+        "width": 88,
+        "height": 102,
+        "coordinate_space": "pixel"
+      },
+      "supporting_question_ids": [
+        "Q10",
+        "Q12"
+      ],
+      "vertical_alignment_fraction": 0.0987
+    }
+  ],
+  "abstained_question_ids": [
+    "Q4",
+    "Q7",
+    "Q9",
+    "Q11",
+    "Q14",
+    "Q18",
+    "Q19"
+  ],
+  "parameters": {
+    "maximum_horizontal_gap_fraction": 0.15,
+    "minimum_marker_option_gap_fraction": -0.01,
+    "minimum_aligned_rows_per_page": 3,
+    "minimum_vertical_sequence_fraction": 0.8,
+    "vertical_tolerance": "max(0.004 * page_height, 0.75 * median OCR word height)",
+    "single_missing_question_interpolation_suggestion": true,
+    "unresolved_or_conflicting_rows": "abstain for human review",
+    "no_external_ocr_calls": true
+  },
+  "limitations": [
+    "One inspected student only; exploratory and not a held-out estimate.",
+    "Teacher-recorded selected options are the target, not answer-key correctness.",
+    "The layout rule improves answer assignment/decoding, not handwriting recognition.",
+    "Uncalibrated Vision word confidence is retained only as source metadata.",
+    "All non-MCQ extracted text remains unchanged; unresolved MCQs are left blank in the experiment metric."
+  ]
+}

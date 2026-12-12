@@ -1,0 +1,35 @@
+Q1 - C C ( 16 ) C Healthcare f tub o glidings of trow sw
+Q2 - C
+Q3 - 1.C B
+Q4 - countable ↳ cand divide into subdivision into small preces . We can find the outlier in the Data by checking that thoes data are m the same group of it or not .
+Q5 - A 6D
+Q6 - [MISSING — REVIEW REQUIRED]
+Q7 - A
+Q8 - D
+Q9 - D
+Q10 - [MISSING — REVIEW REQUIRED]
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - C
+Q13 - [MISSING — REVIEW REQUIRED]
+Q14 - C
+Q15 - [MISSING — REVIEW REQUIRED]
+Q16 - [MISSING — REVIEW REQUIRED]
+Q17 - A ( 18 ) A ( 19 B ( 20 ) .C 1
+Q18 - [MISSING — REVIEW REQUIRED]
+Q19 - [MISSING — REVIEW REQUIRED]
+Q20 - [MISSING — REVIEW REQUIRED]
+Q21 - Supervised Learning is the type of algorithm which is we need the to tram the dataset in order to do the prediction of the va labeled . ( 29 ) In KNUN why we required the data normalization because I KNN we don't need to tram the dataset because it's a Lazy learner , so they just predict the data to know and using the K va neighbor value . K - of
+Q22 - • gives 99 % of accuracy for traming data - set and it gives 30 % of accuracy for testing dataset which mean that this model MI need is TS supervised learning and it takes more # times and cost on trang tramning process and testing B ( 25 ) List out two major applications of data science
+Q23 - Regression analysis TS the technique that we use to predict the output of the variable . b ( ၂ ) phob barbourte asylomp of pebe 1209 at bopterabry of pros robro ar tom aruburle me bro Turque
+Q24 - Identify the performance of classifiers . + The first picture It's the good classifiers because the linear boundaries are separate the data into 2 parts and with the well space between and don't face any challenges while separating the data . + The P senond picture It's not really good classifiers because there's a few challenges in it but for the space TS Good which is it's not really close to each other . + The third picture The both Imears is too close to each other and in SUM we don't recomment to have smaller space between each other like this even it doesn't have any challenges , but it's not the good classifier among the 3 .
+Q25 - [MISSING — REVIEW REQUIRED]
+Q26 - Distinguish between the terms : structured and Semi - Structured data structured data semi - structured data - easy to analyze - combinatation of structured and - easy to understand the unstructured . structure not in order - hard to any analized Smee MI
+Q27 - [MISSING — REVIEW REQUIRED]
+Q28 - [MISSING — REVIEW REQUIRED]
+Q29 - [MISSING — REVIEW REQUIRED]
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - В k ты means · ' algorithm algorithm is is the the number number of clusters that we want to have while we we clustering the data .
+Q32 - , Name few hyperparameters of Machme learning algorithm ↳ را regression aldstruas ↳ He K - means clustering due of abrumb mes ↳ classification .
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

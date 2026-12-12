@@ -1,0 +1,7370 @@
+{
+  "schema_version": "2.0",
+  "student_id": "Student_8",
+  "source_document_id": "Student_8",
+  "input_sha256": "6b3162dbc2d9b5920b9ff87c753ff0a5ccad014dc5f37f1c011c930778a64a99",
+  "provider": "google_vision",
+  "page_count": 4,
+  "pages": [
+    {
+      "page_number": 1,
+      "render_dpi": 200,
+      "width": 4960,
+      "height": 7014,
+      "raw_text": "1)\nD\n21\nA\n31\nB\n41\nC\n5)\nC\n67\n@ A\n71\nA\nจา\nC\n9)\n10)\nC\nB\n11)\nB\n12 1\nC\n13)\nB\n141 C\n151\nC\n161\nC\n171\nA\n1\nof\n2",
+      "words": [
+        {
+          "text": "1",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 107,
+            "y": 1141,
+            "width": 80,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.63166803
+        },
+        {
+          "text": ")",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 171,
+            "y": 1141,
+            "width": 74,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.61766714
+        },
+        {
+          "text": "D",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 582,
+            "y": 1158,
+            "width": 93,
+            "height": 84,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.88052523
+        },
+        {
+          "text": "21",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 116,
+            "y": 1492,
+            "width": 162,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7250966
+        },
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 539,
+            "y": 1511,
+            "width": 95,
+            "height": 85,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95038086
+        },
+        {
+          "text": "31",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 131,
+            "y": 1846,
+            "width": 201,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.75237787
+        },
+        {
+          "text": "B",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 539,
+            "y": 1860,
+            "width": 90,
+            "height": 88,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93535215
+        },
+        {
+          "text": "41",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 125,
+            "y": 2162,
+            "width": 186,
+            "height": 122,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.72679853
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 503,
+            "y": 2179,
+            "width": 72,
+            "height": 75,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8389595
+        },
+        {
+          "text": "5",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 135,
+            "y": 2513,
+            "width": 112,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7295339
+        },
+        {
+          "text": ")",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 226,
+            "y": 2499,
+            "width": 98,
+            "height": 116,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7048463
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 550,
+            "y": 2478,
+            "width": 86,
+            "height": 106,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7712892
+        },
+        {
+          "text": "67",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 144,
+            "y": 2869,
+            "width": 145,
+            "height": 122,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7647121
+        },
+        {
+          "text": "@",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 487,
+            "y": 2873,
+            "width": 117,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.39515135
+        },
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 645,
+            "y": 2832,
+            "width": 129,
+            "height": 128,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9771117
+        },
+        {
+          "text": "71",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 128,
+            "y": 3156,
+            "width": 170,
+            "height": 137,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9819861
+        },
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 503,
+            "y": 3175,
+            "width": 84,
+            "height": 83,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97411263
+        },
+        {
+          "text": "จา",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 162,
+            "y": 3544,
+            "width": 133,
+            "height": 108,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9100605
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 526,
+            "y": 3554,
+            "width": 85,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7702178
+        },
+        {
+          "text": "9",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 144,
+            "y": 3897,
+            "width": 87,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.47126386
+        },
+        {
+          "text": ")",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 215,
+            "y": 3897,
+            "width": 80,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.525501
+        },
+        {
+          "text": "10",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 129,
+            "y": 4173,
+            "width": 136,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.89734316
+        },
+        {
+          "text": ")",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 256,
+            "y": 4166,
+            "width": 72,
+            "height": 114,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.46633914
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 510,
+            "y": 3863,
+            "width": 82,
+            "height": 141,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8099914
+        },
+        {
+          "text": "B",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 479,
+            "y": 4165,
+            "width": 116,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95245445
+        },
+        {
+          "text": "11",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 133,
+            "y": 4545,
+            "width": 99,
+            "height": 82,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9397503
+        },
+        {
+          "text": ")",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 255,
+            "y": 4545,
+            "width": 39,
+            "height": 82,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8000566
+        },
+        {
+          "text": "B",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 480,
+            "y": 4538,
+            "width": 107,
+            "height": 132,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9287207
+        },
+        {
+          "text": "12",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 125,
+            "y": 4867,
+            "width": 119,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.89483756
+        },
+        {
+          "text": "1",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 259,
+            "y": 4876,
+            "width": 71,
+            "height": 113,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7978214
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 526,
+            "y": 4871,
+            "width": 100,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9305756
+        },
+        {
+          "text": "13",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 96,
+            "y": 5174,
+            "width": 124,
+            "height": 133,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9276017
+        },
+        {
+          "text": ")",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 231,
+            "y": 5191,
+            "width": 66,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7105864
+        },
+        {
+          "text": "B",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 503,
+            "y": 5177,
+            "width": 98,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95378125
+        },
+        {
+          "text": "141",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 80,
+            "y": 5466,
+            "width": 270,
+            "height": 135,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.73236305
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 484,
+            "y": 5442,
+            "width": 104,
+            "height": 119,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7970039
+        },
+        {
+          "text": "151",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 91,
+            "y": 5777,
+            "width": 202,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.82564527
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 495,
+            "y": 5762,
+            "width": 85,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91800576
+        },
+        {
+          "text": "161",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 92,
+            "y": 6074,
+            "width": 205,
+            "height": 109,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.69250715
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 471,
+            "y": 6075,
+            "width": 105,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8361119
+        },
+        {
+          "text": "171",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 90,
+            "y": 6407,
+            "width": 240,
+            "height": 131,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95567614
+        },
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 488,
+            "y": 6424,
+            "width": 84,
+            "height": 93,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95313185
+        },
+        {
+          "text": "1",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2059,
+            "y": 6858,
+            "width": 31,
+            "height": 47,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.92452693
+        },
+        {
+          "text": "of",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2251,
+            "y": 6843,
+            "width": 136,
+            "height": 65,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.4908284
+        },
+        {
+          "text": "2",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2534,
+            "y": 6852,
+            "width": 60,
+            "height": 56,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8497297
+        }
+      ],
+      "ocr_confidence": 0.8004444902222222,
+      "review_flags": [],
+      "error_code": null
+    },
+    {
+      "page_number": 2,
+      "render_dpi": 125,
+      "width": 3100,
+      "height": 4384,
+      "raw_text": "158\nf\n-2. Challenges\nof\n3/30\n201 D\n317\n21)\nk is\nuser specified parameter.\nis used to model relationship and dependencies\nSupervised learning\nbetween the target per prediction output and input features.\nBased on the relationship of previous dataset, we can find predict new\n231 Data Science is used in\nvalues\nFinance and Health care industry.\noutlier in data, we can use\n271 To find\nan\nstatistical method ( z-score)\nDistance based method\n- Density based method\nClustering\nbased method\nclassification based method\nNeural Network based method\n287 Data pre-processing\nis a phase where we transform data into\nformat that can be understand by computer.\nthe\n29) Because we want to scale the value of variable to be\nsimilar.\n331 Gradient Descent is used to find coefficient.\n·depth tree i\nmin depth tree\nanalysis.\nand can be used for data\nStructured data is well structured and can understand\n321\n261\nIt includes\nCsv files\ndb...\n/\nSemi-structured need to\nIt includes Json file, XML\n• to structured data.\n03\nP\nРя",
+      "words": [
+        {
+          "text": "158",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 47,
+            "y": 538,
+            "width": 127,
+            "height": 63,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.63232374
+        },
+        {
+          "text": "f",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 289,
+            "y": 508,
+            "width": 44,
+            "height": 65,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.48467305
+        },
+        {
+          "text": "-2",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 327,
+            "y": 6,
+            "width": 65,
+            "height": 69,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6283013
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 406,
+            "y": 5,
+            "width": 52,
+            "height": 68,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.32798225
+        },
+        {
+          "text": "Challenges",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 462,
+            "y": 0,
+            "width": 453,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9528447
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 984,
+            "y": 1,
+            "width": 117,
+            "height": 42,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9026227
+        },
+        {
+          "text": "3/30",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1145,
+            "y": 136,
+            "width": 150,
+            "height": 61,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.54420644
+        },
+        {
+          "text": "201",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 28,
+            "y": 783,
+            "width": 171,
+            "height": 93,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7951679
+        },
+        {
+          "text": "D",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 302,
+            "y": 774,
+            "width": 70,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8432059
+        },
+        {
+          "text": "317",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 52,
+            "y": 944,
+            "width": 108,
+            "height": 58,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8386728
+        },
+        {
+          "text": "21",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 28,
+            "y": 1080,
+            "width": 104,
+            "height": 56,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9773296
+        },
+        {
+          "text": ")",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 134,
+            "y": 1079,
+            "width": 29,
+            "height": 55,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.79978883
+        },
+        {
+          "text": "k",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 302,
+            "y": 905,
+            "width": 78,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.5150068
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 407,
+            "y": 893,
+            "width": 77,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9437511
+        },
+        {
+          "text": "user",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 542,
+            "y": 845,
+            "width": 168,
+            "height": 99,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96718067
+        },
+        {
+          "text": "specified",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 736,
+            "y": 808,
+            "width": 372,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98580056
+        },
+        {
+          "text": "parameter",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1144,
+            "y": 767,
+            "width": 391,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.970999
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1526,
+            "y": 764,
+            "width": 51,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.70415276
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1068,
+            "y": 977,
+            "width": 62,
+            "height": 97,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9311632
+        },
+        {
+          "text": "used",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1143,
+            "y": 963,
+            "width": 194,
+            "height": 106,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9820626
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1380,
+            "y": 954,
+            "width": 97,
+            "height": 98,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9898989
+        },
+        {
+          "text": "model",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1487,
+            "y": 934,
+            "width": 278,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93888247
+        },
+        {
+          "text": "relationship",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1785,
+            "y": 899,
+            "width": 484,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94437873
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2282,
+            "y": 888,
+            "width": 150,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9714802
+        },
+        {
+          "text": "dependencies",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2453,
+            "y": 850,
+            "width": 551,
+            "height": 129,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96733356
+        },
+        {
+          "text": "Supervised",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 271,
+            "y": 1025,
+            "width": 417,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9193427
+        },
+        {
+          "text": "learning",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 714,
+            "y": 1010,
+            "width": 319,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9508218
+        },
+        {
+          "text": "between",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 239,
+            "y": 1153,
+            "width": 344,
+            "height": 123,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99050176
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 614,
+            "y": 1143,
+            "width": 143,
+            "height": 110,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9926125
+        },
+        {
+          "text": "target",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 792,
+            "y": 1123,
+            "width": 290,
+            "height": 119,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91165996
+        },
+        {
+          "text": "per",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1092,
+            "y": 1123,
+            "width": 135,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96382743
+        },
+        {
+          "text": "prediction",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1218,
+            "y": 1077,
+            "width": 448,
+            "height": 145,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9668797
+        },
+        {
+          "text": "output",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1704,
+            "y": 1041,
+            "width": 307,
+            "height": 130,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9446583
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2030,
+            "y": 1022,
+            "width": 169,
+            "height": 115,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95871866
+        },
+        {
+          "text": "input",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2229,
+            "y": 992,
+            "width": 255,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8814071
+        },
+        {
+          "text": "features",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2489,
+            "y": 954,
+            "width": 359,
+            "height": 135,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9435779
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2801,
+            "y": 953,
+            "width": 58,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.58855647
+        },
+        {
+          "text": "Based",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 250,
+            "y": 1269,
+            "width": 198,
+            "height": 109,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9828565
+        },
+        {
+          "text": "on",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 456,
+            "y": 1259,
+            "width": 105,
+            "height": 99,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98212457
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 593,
+            "y": 1244,
+            "width": 124,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9941363
+        },
+        {
+          "text": "relationship",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 742,
+            "y": 1203,
+            "width": 431,
+            "height": 129,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95227814
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1187,
+            "y": 1191,
+            "width": 115,
+            "height": 100,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9891211
+        },
+        {
+          "text": "previous",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1329,
+            "y": 1157,
+            "width": 330,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95636654
+        },
+        {
+          "text": "dataset",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1694,
+            "y": 1123,
+            "width": 337,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97043
+        },
+        {
+          "text": ",",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2035,
+            "y": 1119,
+            "width": 37,
+            "height": 93,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8727418
+        },
+        {
+          "text": "we",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2094,
+            "y": 1107,
+            "width": 119,
+            "height": 100,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9685155
+        },
+        {
+          "text": "can",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2245,
+            "y": 1091,
+            "width": 134,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9937017
+        },
+        {
+          "text": "find",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2406,
+            "y": 1073,
+            "width": 174,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.88522524
+        },
+        {
+          "text": "predict",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2587,
+            "y": 1044,
+            "width": 297,
+            "height": 118,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.873785
+        },
+        {
+          "text": "new",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2908,
+            "y": 1029,
+            "width": 139,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9880806
+        },
+        {
+          "text": "231",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 38,
+            "y": 1427,
+            "width": 171,
+            "height": 82,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.77926034
+        },
+        {
+          "text": "Data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 264,
+            "y": 1408,
+            "width": 204,
+            "height": 84,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9909241
+        },
+        {
+          "text": "Science",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 517,
+            "y": 1381,
+            "width": 308,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9782071
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 888,
+            "y": 1369,
+            "width": 78,
+            "height": 75,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.912972
+        },
+        {
+          "text": "used",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 994,
+            "y": 1349,
+            "width": 236,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9906773
+        },
+        {
+          "text": "in",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1255,
+            "y": 1341,
+            "width": 92,
+            "height": 75,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97147095
+        },
+        {
+          "text": "values",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2764,
+            "y": 1130,
+            "width": 232,
+            "height": 74,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8229276
+        },
+        {
+          "text": "Finance",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1427,
+            "y": 1288,
+            "width": 330,
+            "height": 128,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9603089
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1800,
+            "y": 1270,
+            "width": 202,
+            "height": 119,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9759684
+        },
+        {
+          "text": "Health",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2050,
+            "y": 1246,
+            "width": 278,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9857985
+        },
+        {
+          "text": "care",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2336,
+            "y": 1230,
+            "width": 210,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9421485
+        },
+        {
+          "text": "industry",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2573,
+            "y": 1199,
+            "width": 403,
+            "height": 134,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9343651
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2964,
+            "y": 1197,
+            "width": 45,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7381849
+        },
+        {
+          "text": "outlier",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 815,
+            "y": 1586,
+            "width": 271,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9467972
+        },
+        {
+          "text": "in",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1129,
+            "y": 1575,
+            "width": 90,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6423273
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1266,
+            "y": 1553,
+            "width": 228,
+            "height": 98,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96760976
+        },
+        {
+          "text": ",",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1499,
+            "y": 1550,
+            "width": 39,
+            "height": 83,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9138602
+        },
+        {
+          "text": "we",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1569,
+            "y": 1537,
+            "width": 129,
+            "height": 90,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93335664
+        },
+        {
+          "text": "can",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1715,
+            "y": 1522,
+            "width": 174,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9906092
+        },
+        {
+          "text": "use",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1929,
+            "y": 1508,
+            "width": 136,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98389596
+        },
+        {
+          "text": "271",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 37,
+            "y": 1673,
+            "width": 173,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9563708
+        },
+        {
+          "text": "To",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 270,
+            "y": 1655,
+            "width": 107,
+            "height": 82,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96811104
+        },
+        {
+          "text": "find",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 392,
+            "y": 1630,
+            "width": 198,
+            "height": 93,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9721036
+        },
+        {
+          "text": "an",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 659,
+            "y": 1659,
+            "width": 82,
+            "height": 33,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.92975533
+        },
+        {
+          "text": "statistical",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 345,
+            "y": 1735,
+            "width": 422,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94730574
+        },
+        {
+          "text": "method",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 794,
+            "y": 1697,
+            "width": 321,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9844725
+        },
+        {
+          "text": "(",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1181,
+            "y": 1685,
+            "width": 57,
+            "height": 71,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.4891658
+        },
+        {
+          "text": "z",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1263,
+            "y": 1674,
+            "width": 71,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6080035
+        },
+        {
+          "text": "-",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1337,
+            "y": 1668,
+            "width": 53,
+            "height": 71,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8235473
+        },
+        {
+          "text": "score",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1390,
+            "y": 1639,
+            "width": 267,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8869402
+        },
+        {
+          "text": ")",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1662,
+            "y": 1632,
+            "width": 50,
+            "height": 71,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95975745
+        },
+        {
+          "text": "Distance",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 344,
+            "y": 1851,
+            "width": 329,
+            "height": 110,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.947703
+        },
+        {
+          "text": "based",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 711,
+            "y": 1816,
+            "width": 263,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9859144
+        },
+        {
+          "text": "method",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 996,
+            "y": 1773,
+            "width": 363,
+            "height": 114,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96960664
+        },
+        {
+          "text": "-",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 276,
+            "y": 1983,
+            "width": 55,
+            "height": 99,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8523195
+        },
+        {
+          "text": "Density",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 337,
+            "y": 1943,
+            "width": 324,
+            "height": 132,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9864854
+        },
+        {
+          "text": "based",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 703,
+            "y": 1908,
+            "width": 243,
+            "height": 123,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9822377
+        },
+        {
+          "text": "method",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 979,
+            "y": 1860,
+            "width": 370,
+            "height": 138,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99275625
+        },
+        {
+          "text": "Clustering",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 353,
+            "y": 2051,
+            "width": 425,
+            "height": 136,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9205274
+        },
+        {
+          "text": "based",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 824,
+            "y": 2002,
+            "width": 242,
+            "height": 95,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98816323
+        },
+        {
+          "text": "method",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1108,
+            "y": 1962,
+            "width": 340,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93052673
+        },
+        {
+          "text": "classification",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 363,
+            "y": 2111,
+            "width": 622,
+            "height": 164,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97021776
+        },
+        {
+          "text": "based",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1034,
+            "y": 2073,
+            "width": 246,
+            "height": 116,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9788593
+        },
+        {
+          "text": "method",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1325,
+            "y": 2012,
+            "width": 430,
+            "height": 139,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9254107
+        },
+        {
+          "text": "Neural",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 346,
+            "y": 2275,
+            "width": 292,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9709489
+        },
+        {
+          "text": "Network",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 667,
+            "y": 2222,
+            "width": 362,
+            "height": 127,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98996335
+        },
+        {
+          "text": "based",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1076,
+            "y": 2183,
+            "width": 252,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9820981
+        },
+        {
+          "text": "method",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1386,
+            "y": 2131,
+            "width": 335,
+            "height": 123,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9119701
+        },
+        {
+          "text": "287",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 56,
+            "y": 2507,
+            "width": 154,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7863507
+        },
+        {
+          "text": "Data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 291,
+            "y": 2507,
+            "width": 211,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9561067
+        },
+        {
+          "text": "pre",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 551,
+            "y": 2507,
+            "width": 128,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9889802
+        },
+        {
+          "text": "-",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 679,
+            "y": 2507,
+            "width": 42,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98632735
+        },
+        {
+          "text": "processing",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 726,
+            "y": 2507,
+            "width": 408,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9620356
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1193,
+            "y": 2454,
+            "width": 105,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.42286956
+        },
+        {
+          "text": "a",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1307,
+            "y": 2448,
+            "width": 55,
+            "height": 97,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98964894
+        },
+        {
+          "text": "phase",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1370,
+            "y": 2423,
+            "width": 236,
+            "height": 116,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9725703
+        },
+        {
+          "text": "where",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1635,
+            "y": 2396,
+            "width": 259,
+            "height": 118,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9926005
+        },
+        {
+          "text": "we",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1932,
+            "y": 2381,
+            "width": 120,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.83750105
+        },
+        {
+          "text": "transform",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2068,
+            "y": 2339,
+            "width": 427,
+            "height": 134,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94667053
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2537,
+            "y": 2311,
+            "width": 255,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98306334
+        },
+        {
+          "text": "into",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2832,
+            "y": 2290,
+            "width": 176,
+            "height": 110,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97205055
+        },
+        {
+          "text": "format",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 301,
+            "y": 2619,
+            "width": 337,
+            "height": 151,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9904524
+        },
+        {
+          "text": "that",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 673,
+            "y": 2598,
+            "width": 220,
+            "height": 139,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9794025
+        },
+        {
+          "text": "can",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 923,
+            "y": 2582,
+            "width": 152,
+            "height": 133,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98984164
+        },
+        {
+          "text": "be",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1100,
+            "y": 2572,
+            "width": 96,
+            "height": 128,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98682237
+        },
+        {
+          "text": "understand",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1224,
+            "y": 2521,
+            "width": 537,
+            "height": 168,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9544721
+        },
+        {
+          "text": "by",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1808,
+            "y": 2506,
+            "width": 131,
+            "height": 132,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98971593
+        },
+        {
+          "text": "computer",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1969,
+            "y": 2465,
+            "width": 445,
+            "height": 159,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9661663
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2405,
+            "y": 2460,
+            "width": 62,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7000138
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2197,
+            "y": 2632,
+            "width": 103,
+            "height": 51,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91559166
+        },
+        {
+          "text": "29",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 60,
+            "y": 2907,
+            "width": 123,
+            "height": 96,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.77369374
+        },
+        {
+          "text": ")",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 175,
+            "y": 2903,
+            "width": 52,
+            "height": 88,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7423429
+        },
+        {
+          "text": "Because",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 295,
+            "y": 2857,
+            "width": 378,
+            "height": 122,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9823129
+        },
+        {
+          "text": "we",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 720,
+            "y": 2838,
+            "width": 145,
+            "height": 98,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.981063
+        },
+        {
+          "text": "want",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 905,
+            "y": 2809,
+            "width": 248,
+            "height": 109,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99020416
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1200,
+            "y": 2795,
+            "width": 97,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98657894
+        },
+        {
+          "text": "scale",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1344,
+            "y": 2768,
+            "width": 233,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93539065
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1623,
+            "y": 2748,
+            "width": 150,
+            "height": 99,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99445295
+        },
+        {
+          "text": "value",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1814,
+            "y": 2721,
+            "width": 225,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9540188
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2065,
+            "y": 2707,
+            "width": 118,
+            "height": 95,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98141503
+        },
+        {
+          "text": "variable",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2173,
+            "y": 2672,
+            "width": 363,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91623265
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2586,
+            "y": 2653,
+            "width": 134,
+            "height": 97,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9911313
+        },
+        {
+          "text": "be",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2779,
+            "y": 2637,
+            "width": 109,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9921863
+        },
+        {
+          "text": "similar",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 293,
+            "y": 3011,
+            "width": 344,
+            "height": 108,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.85404986
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 645,
+            "y": 3007,
+            "width": 37,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8060639
+        },
+        {
+          "text": "331",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 62,
+            "y": 3225,
+            "width": 149,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97228783
+        },
+        {
+          "text": "Gradient",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 292,
+            "y": 3174,
+            "width": 400,
+            "height": 138,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.989653
+        },
+        {
+          "text": "Descent",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 719,
+            "y": 3134,
+            "width": 363,
+            "height": 134,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9652618
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1124,
+            "y": 3120,
+            "width": 99,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98081124
+        },
+        {
+          "text": "used",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1256,
+            "y": 3090,
+            "width": 252,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98917055
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1574,
+            "y": 3071,
+            "width": 111,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9855927
+        },
+        {
+          "text": "find",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1727,
+            "y": 3045,
+            "width": 215,
+            "height": 118,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98986024
+        },
+        {
+          "text": "coefficient",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1993,
+            "y": 2983,
+            "width": 542,
+            "height": 152,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9769765
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2519,
+            "y": 2980,
+            "width": 52,
+            "height": 100,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9050002
+        },
+        {
+          "text": "·",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 528,
+            "y": 3470,
+            "width": 32,
+            "height": 46,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.31567594
+        },
+        {
+          "text": "depth",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 552,
+            "y": 3426,
+            "width": 272,
+            "height": 98,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96835095
+        },
+        {
+          "text": "tree",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 851,
+            "y": 3411,
+            "width": 171,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98163486
+        },
+        {
+          "text": "i",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1019,
+            "y": 3448,
+            "width": 67,
+            "height": 58,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.69933385
+        },
+        {
+          "text": "min",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1126,
+            "y": 3352,
+            "width": 185,
+            "height": 133,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97408307
+        },
+        {
+          "text": "depth",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1331,
+            "y": 3316,
+            "width": 263,
+            "height": 143,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9922262
+        },
+        {
+          "text": "tree",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1610,
+            "y": 3292,
+            "width": 167,
+            "height": 131,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99084675
+        },
+        {
+          "text": "analysis",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2667,
+            "y": 3292,
+            "width": 326,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.92486554
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2992,
+            "y": 3289,
+            "width": 37,
+            "height": 76,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9100864
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2024,
+            "y": 3306,
+            "width": 146,
+            "height": 109,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9652264
+        },
+        {
+          "text": "can",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2184,
+            "y": 3282,
+            "width": 141,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.85542035
+        },
+        {
+          "text": "be",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2330,
+            "y": 3262,
+            "width": 123,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8909787
+        },
+        {
+          "text": "used",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2421,
+            "y": 3236,
+            "width": 192,
+            "height": 116,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96047217
+        },
+        {
+          "text": "for",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2639,
+            "y": 3209,
+            "width": 145,
+            "height": 108,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98618656
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2802,
+            "y": 3173,
+            "width": 208,
+            "height": 118,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9838171
+        },
+        {
+          "text": "Structured",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 328,
+            "y": 3612,
+            "width": 513,
+            "height": 156,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96620893
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 882,
+            "y": 3576,
+            "width": 256,
+            "height": 123,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9887376
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1191,
+            "y": 3558,
+            "width": 93,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.5983408
+        },
+        {
+          "text": "well",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1316,
+            "y": 3531,
+            "width": 181,
+            "height": 114,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9789263
+        },
+        {
+          "text": "structured",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1518,
+            "y": 3468,
+            "width": 487,
+            "height": 153,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9192475
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2047,
+            "y": 3439,
+            "width": 187,
+            "height": 116,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8841965
+        },
+        {
+          "text": "can",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2254,
+            "y": 3418,
+            "width": 156,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7033054
+        },
+        {
+          "text": "understand",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2425,
+            "y": 3357,
+            "width": 474,
+            "height": 151,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.81456447
+        },
+        {
+          "text": "321",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 45,
+            "y": 3480,
+            "width": 163,
+            "height": 78,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9862895
+        },
+        {
+          "text": "261",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 56,
+            "y": 3722,
+            "width": 143,
+            "height": 74,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9607938
+        },
+        {
+          "text": "It",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 326,
+            "y": 3821,
+            "width": 116,
+            "height": 75,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.90711105
+        },
+        {
+          "text": "includes",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 454,
+            "y": 3765,
+            "width": 361,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97640324
+        },
+        {
+          "text": "Csv",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 946,
+            "y": 3737,
+            "width": 175,
+            "height": 81,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7347978
+        },
+        {
+          "text": "files",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1150,
+            "y": 3710,
+            "width": 209,
+            "height": 84,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99229634
+        },
+        {
+          "text": "db",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1481,
+            "y": 3669,
+            "width": 176,
+            "height": 80,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9231619
+        },
+        {
+          "text": "...",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1655,
+            "y": 3661,
+            "width": 159,
+            "height": 78,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.84351355
+        },
+        {
+          "text": "/",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1410,
+            "y": 3756,
+            "width": 25,
+            "height": 27,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.5547884
+        },
+        {
+          "text": "Semi",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 322,
+            "y": 3930,
+            "width": 228,
+            "height": 145,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9698107
+        },
+        {
+          "text": "-",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 559,
+            "y": 3919,
+            "width": 65,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7863098
+        },
+        {
+          "text": "structured",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 625,
+            "y": 3839,
+            "width": 536,
+            "height": 191,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9751451
+        },
+        {
+          "text": "need",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1189,
+            "y": 3802,
+            "width": 217,
+            "height": 144,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9893068
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1434,
+            "y": 3782,
+            "width": 111,
+            "height": 127,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9926854
+        },
+        {
+          "text": "It",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 347,
+            "y": 4080,
+            "width": 136,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9715221
+        },
+        {
+          "text": "includes",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 505,
+            "y": 4045,
+            "width": 360,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9427698
+        },
+        {
+          "text": "Json",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 922,
+            "y": 4021,
+            "width": 231,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8002508
+        },
+        {
+          "text": "file",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1175,
+            "y": 4000,
+            "width": 213,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9734837
+        },
+        {
+          "text": ",",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1384,
+            "y": 3997,
+            "width": 47,
+            "height": 95,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9254618
+        },
+        {
+          "text": "XML",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1447,
+            "y": 3977,
+            "width": 210,
+            "height": 110,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9151481
+        },
+        {
+          "text": "•",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1901,
+            "y": 3763,
+            "width": 41,
+            "height": 54,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.27166674
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1943,
+            "y": 3716,
+            "width": 128,
+            "height": 99,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9690802
+        },
+        {
+          "text": "structured",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2087,
+            "y": 3633,
+            "width": 482,
+            "height": 163,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9411591
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2634,
+            "y": 3637,
+            "width": 230,
+            "height": 80,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98795056
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2872,
+            "y": 3663,
+            "width": 61,
+            "height": 53,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.62094456
+        },
+        {
+          "text": "03",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1429,
+            "y": 4282,
+            "width": 100,
+            "height": 35,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6868851
+        },
+        {
+          "text": "P",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1697,
+            "y": 4277,
+            "width": 41,
+            "height": 42,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.69417495
+        },
+        {
+          "text": "Ря",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1709,
+            "y": 4270,
+            "width": 147,
+            "height": 51,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.53757966
+        }
+      ],
+      "ocr_confidence": 0.8980629576923077,
+      "review_flags": [],
+      "error_code": null
+    },
+    {
+      "page_number": 3,
+      "render_dpi": 200,
+      "width": 4960,
+      "height": 7014,
+      "raw_text": "18)\nC\n19)\nB\n24\n2 challenges\nof ML\nwork with huge\ndataset\n3 of 3",
+      "words": [
+        {
+          "text": "18",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 34,
+            "y": 1041,
+            "width": 159,
+            "height": 84,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9303983
+        },
+        {
+          "text": ")",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 203,
+            "y": 1041,
+            "width": 74,
+            "height": 83,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7745629
+        },
+        {
+          "text": "C",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 500,
+            "y": 1006,
+            "width": 107,
+            "height": 106,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.68011415
+        },
+        {
+          "text": "19",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 74,
+            "y": 1360,
+            "width": 154,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.63910735
+        },
+        {
+          "text": ")",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 239,
+            "y": 1352,
+            "width": 72,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9177144
+        },
+        {
+          "text": "B",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 557,
+            "y": 1315,
+            "width": 99,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94550526
+        },
+        {
+          "text": "24",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 53,
+            "y": 1719,
+            "width": 188,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98705375
+        },
+        {
+          "text": "2",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 528,
+            "y": 1650,
+            "width": 109,
+            "height": 154,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9744818
+        },
+        {
+          "text": "challenges",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 717,
+            "y": 1637,
+            "width": 743,
+            "height": 165,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9879769
+        },
+        {
+          "text": "of",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 1597,
+            "y": 1577,
+            "width": 273,
+            "height": 132,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99175656
+        },
+        {
+          "text": "ML",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 1960,
+            "y": 1552,
+            "width": 258,
+            "height": 132,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.804559
+        },
+        {
+          "text": "work",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 642,
+            "y": 1866,
+            "width": 378,
+            "height": 182,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9761146
+        },
+        {
+          "text": "with",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 1075,
+            "y": 1837,
+            "width": 351,
+            "height": 181,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9678723
+        },
+        {
+          "text": "huge",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 1540,
+            "y": 1804,
+            "width": 353,
+            "height": 181,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93987465
+        },
+        {
+          "text": "dataset",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 1996,
+            "y": 1733,
+            "width": 630,
+            "height": 150,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9575807
+        },
+        {
+          "text": "3",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 2370,
+            "y": 6798,
+            "width": 85,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9738784
+        },
+        {
+          "text": "of",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 2497,
+            "y": 6798,
+            "width": 174,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99016285
+        },
+        {
+          "text": "3",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 2759,
+            "y": 6799,
+            "width": 91,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98527294
+        }
+      ],
+      "ocr_confidence": 0.9124437116666667,
+      "review_flags": [],
+      "error_code": null
+    },
+    {
+      "page_number": 4,
+      "render_dpi": 200,
+      "width": 4960,
+      "height": 7014,
+      "raw_text": "пень",
+      "words": [
+        {
+          "text": "пень",
+          "page_number": 4,
+          "bounding_box": {
+            "x": 3944,
+            "y": 88,
+            "width": 352,
+            "height": 76,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7330568
+        }
+      ],
+      "ocr_confidence": 0.7330568,
+      "review_flags": [],
+      "error_code": null
+    }
+  ],
+  "page_profiles": [
+    {
+      "page_number": 1,
+      "width": 4960,
+      "height": 7014,
+      "orientation": "portrait",
+      "rotation_degrees": 0,
+      "word_count": 45,
+      "text_density_per_megapixel": 1.293495957393968,
+      "estimated_blank": false,
+      "column_count": 1,
+      "mean_luminance": 253.61712988946314,
+      "contrast_std": 14.830790267365238,
+      "ink_coverage": 0.01424378453038674,
+      "skew_degrees": null,
+      "skew_assessment": "not_implemented",
+      "image_quality_flags": [
+        "very_light_page",
+        "low_contrast"
+      ]
+    },
+    {
+      "page_number": 2,
+      "width": 3100,
+      "height": 4384,
+      "orientation": "portrait",
+      "rotation_degrees": 0,
+      "word_count": 195,
+      "text_density_per_megapixel": 14.348363550741698,
+      "estimated_blank": false,
+      "column_count": 1,
+      "mean_luminance": 248.29676049931774,
+      "contrast_std": 32.59548528042893,
+      "ink_coverage": 0.0719419026243094,
+      "skew_degrees": null,
+      "skew_assessment": "not_implemented",
+      "image_quality_flags": [
+        "very_light_page"
+      ]
+    },
+    {
+      "page_number": 3,
+      "width": 4960,
+      "height": 7014,
+      "orientation": "portrait",
+      "rotation_degrees": 0,
+      "word_count": 18,
+      "text_density_per_megapixel": 0.5173983829575871,
+      "estimated_blank": false,
+      "column_count": 1,
+      "mean_luminance": 253.92668542787706,
+      "contrast_std": 13.301774976732288,
+      "ink_coverage": 0.012894941298342542,
+      "skew_degrees": null,
+      "skew_assessment": "not_implemented",
+      "image_quality_flags": [
+        "very_light_page",
+        "low_contrast"
+      ]
+    },
+    {
+      "page_number": 4,
+      "width": 4960,
+      "height": 7014,
+      "orientation": "portrait",
+      "rotation_degrees": 0,
+      "word_count": 1,
+      "text_density_per_megapixel": 0.02874435460875484,
+      "estimated_blank": false,
+      "column_count": 1,
+      "mean_luminance": 254.95911124528865,
+      "contrast_std": 0.48989562609633786,
+      "ink_coverage": 0.0,
+      "skew_degrees": null,
+      "skew_assessment": "not_implemented",
+      "image_quality_flags": [
+        "very_light_page",
+        "low_contrast"
+      ]
+    }
+  ],
+  "preprocessing_metrics": [],
+  "preprocessing_mode": "original",
+  "processing_profile": "automatic",
+  "extraction_method": "deterministic",
+  "answers": [
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q1",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": ") D\nof 2\n-2 . Challenges of\n3/30",
+      "normalized_text": ") D of 2 -2 . Challenges of 3/30",
+      "page_start": 1,
+      "page_end": 2,
+      "ocr_confidence": 0.6883008733333333,
+      "word_evidence": [
+        {
+          "text": ")",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 171,
+            "y": 1141,
+            "width": 74,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.61766714
+        },
+        {
+          "text": "D",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 582,
+            "y": 1158,
+            "width": 93,
+            "height": 84,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.88052523
+        },
+        {
+          "text": "of",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2251,
+            "y": 6843,
+            "width": 136,
+            "height": 65,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.4908284
+        },
+        {
+          "text": "2",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2534,
+            "y": 6852,
+            "width": 60,
+            "height": 56,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8497297
+        },
+        {
+          "text": "-2",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 327,
+            "y": 6,
+            "width": 65,
+            "height": 69,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6283013
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 406,
+            "y": 5,
+            "width": 52,
+            "height": 68,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.32798225
+        },
+        {
+          "text": "Challenges",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 462,
+            "y": 0,
+            "width": 453,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9528447
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 984,
+            "y": 1,
+            "width": 117,
+            "height": 42,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9026227
+        },
+        {
+          "text": "3/30",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1145,
+            "y": 136,
+            "width": 150,
+            "height": 61,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.54420644
+        }
+      ],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [
+        {
+          "observed_label": "1",
+          "pattern_name": "numbered_label",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 107,
+            "y": 1141,
+            "width": 80,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.63166803,
+          "spatial_score": 0.938,
+          "numbering_score": 0.5,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.859
+        },
+        {
+          "observed_label": "1",
+          "pattern_name": "numbered_label",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2059,
+            "y": 6858,
+            "width": 31,
+            "height": 47,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.92452693,
+          "spatial_score": 0.0,
+          "numbering_score": 0.25,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.63
+        }
+      ],
+      "segmentation_confidence": 0.63,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "answer_type_uncertain",
+        "duplicate_question_number",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q2",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q3",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": "of 3\nпень",
+      "normalized_text": "of 3 пень",
+      "page_start": 3,
+      "page_end": 4,
+      "ocr_confidence": 0.9028308633333333,
+      "word_evidence": [
+        {
+          "text": "of",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 2497,
+            "y": 6798,
+            "width": 174,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99016285
+        },
+        {
+          "text": "3",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 2759,
+            "y": 6799,
+            "width": 91,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98527294
+        },
+        {
+          "text": "пень",
+          "page_number": 4,
+          "bounding_box": {
+            "x": 3944,
+            "y": 88,
+            "width": 352,
+            "height": 76,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7330568
+        }
+      ],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [
+        {
+          "observed_label": "3",
+          "pattern_name": "numbered_label",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 2370,
+            "y": 6798,
+            "width": 85,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.9738784,
+          "spatial_score": 0.0,
+          "numbering_score": 0.25,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.64
+        }
+      ],
+      "segmentation_confidence": 0.64,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "answer_type_uncertain",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q4",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q5",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": ") C",
+      "normalized_text": ") C",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.73806775,
+      "word_evidence": [
+        {
+          "text": ")",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 226,
+            "y": 2499,
+            "width": 98,
+            "height": 116,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7048463
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 550,
+            "y": 2478,
+            "width": 86,
+            "height": 106,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7712892
+        }
+      ],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [
+        {
+          "observed_label": "5",
+          "pattern_name": "numbered_label",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 135,
+            "y": 2513,
+            "width": 112,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.7295339,
+          "spatial_score": 0.922,
+          "numbering_score": 0.25,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.849
+        }
+      ],
+      "segmentation_confidence": 0.849,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "answer_type_uncertain",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q6",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q7",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q8",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q9",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": ") C",
+      "normalized_text": ") C",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.6677462000000001,
+      "word_evidence": [
+        {
+          "text": ")",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 215,
+            "y": 3897,
+            "width": 80,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.525501
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 510,
+            "y": 3863,
+            "width": 82,
+            "height": 141,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8099914
+        }
+      ],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [
+        {
+          "observed_label": "9",
+          "pattern_name": "numbered_label",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 144,
+            "y": 3897,
+            "width": 87,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.47126386,
+          "spatial_score": 0.917,
+          "numbering_score": 0.25,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.796
+        }
+      ],
+      "segmentation_confidence": 0.796,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "answer_type_uncertain"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q10",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": ") B",
+      "normalized_text": ") B",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.709396795,
+      "word_evidence": [
+        {
+          "text": ")",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 256,
+            "y": 4166,
+            "width": 72,
+            "height": 114,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.46633914
+        },
+        {
+          "text": "B",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 479,
+            "y": 4165,
+            "width": 116,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95245445
+        }
+      ],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [
+        {
+          "observed_label": "10",
+          "pattern_name": "numbered_label",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 129,
+            "y": 4173,
+            "width": 136,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.89734316,
+          "spatial_score": 0.926,
+          "numbering_score": 1.0,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.959
+        }
+      ],
+      "segmentation_confidence": 0.959,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "answer_type_uncertain"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q11",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": ") B",
+      "normalized_text": ") B",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.86438865,
+      "word_evidence": [
+        {
+          "text": ")",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 255,
+            "y": 4545,
+            "width": 39,
+            "height": 82,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8000566
+        },
+        {
+          "text": "B",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 480,
+            "y": 4538,
+            "width": 107,
+            "height": 132,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9287207
+        }
+      ],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [
+        {
+          "observed_label": "11",
+          "pattern_name": "numbered_label",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 133,
+            "y": 4545,
+            "width": 99,
+            "height": 82,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.9397503,
+          "spatial_score": 0.923,
+          "numbering_score": 1.0,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.966
+        }
+      ],
+      "segmentation_confidence": 0.966,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "answer_type_uncertain"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q12",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": "1 C",
+      "normalized_text": "1 C",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.8641985,
+      "word_evidence": [
+        {
+          "text": "1",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 259,
+            "y": 4876,
+            "width": 71,
+            "height": 113,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7978214
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 526,
+            "y": 4871,
+            "width": 100,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9305756
+        }
+      ],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [
+        {
+          "observed_label": "12",
+          "pattern_name": "numbered_label",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 125,
+            "y": 4867,
+            "width": 119,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.89483756,
+          "spatial_score": 0.928,
+          "numbering_score": 1.0,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.959
+        }
+      ],
+      "segmentation_confidence": 0.959,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "answer_type_uncertain"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q13",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": ") B",
+      "normalized_text": ") B",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.832183825,
+      "word_evidence": [
+        {
+          "text": ")",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 231,
+            "y": 5191,
+            "width": 66,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7105864
+        },
+        {
+          "text": "B",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 503,
+            "y": 5177,
+            "width": 98,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95378125
+        }
+      ],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [
+        {
+          "observed_label": "13",
+          "pattern_name": "numbered_label",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 96,
+            "y": 5174,
+            "width": 124,
+            "height": 133,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.9276017,
+          "spatial_score": 0.945,
+          "numbering_score": 1.0,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.97
+        }
+      ],
+      "segmentation_confidence": 0.97,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "answer_type_uncertain",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q14",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q15",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q16",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q17",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q18",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": ") C",
+      "normalized_text": ") C",
+      "page_start": 3,
+      "page_end": 3,
+      "ocr_confidence": 0.727338525,
+      "word_evidence": [
+        {
+          "text": ")",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 203,
+            "y": 1041,
+            "width": 74,
+            "height": 83,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7745629
+        },
+        {
+          "text": "C",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 500,
+            "y": 1006,
+            "width": 107,
+            "height": 106,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.68011415
+        }
+      ],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [
+        {
+          "observed_label": "18",
+          "pattern_name": "numbered_label",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 34,
+            "y": 1041,
+            "width": 159,
+            "height": 84,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.9303983,
+          "spatial_score": 0.98,
+          "numbering_score": 0.25,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.906
+        }
+      ],
+      "segmentation_confidence": 0.906,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "answer_type_uncertain",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q19",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": ") B\nof ML",
+      "normalized_text": ") B of ML",
+      "page_start": 3,
+      "page_end": 3,
+      "ocr_confidence": 0.914883805,
+      "word_evidence": [
+        {
+          "text": ")",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 239,
+            "y": 1352,
+            "width": 72,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9177144
+        },
+        {
+          "text": "B",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 557,
+            "y": 1315,
+            "width": 99,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94550526
+        },
+        {
+          "text": "of",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 1597,
+            "y": 1577,
+            "width": 273,
+            "height": 132,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99175656
+        },
+        {
+          "text": "ML",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 1960,
+            "y": 1552,
+            "width": 258,
+            "height": 132,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.804559
+        }
+      ],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [
+        {
+          "observed_label": "19",
+          "pattern_name": "numbered_label",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 74,
+            "y": 1360,
+            "width": 154,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.63910735,
+          "spatial_score": 0.957,
+          "numbering_score": 1.0,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.916
+        }
+      ],
+      "segmentation_confidence": 0.916,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "answer_type_uncertain"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q20",
+      "question_type": "multiple_choice",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q21",
+      "question_type": "short_answer",
+      "answer_type": "short_answer",
+      "extracted_text": "A\n) Supervised the target per prediction dataset output , we can find predict values new\nbetween\nof previous\nBased on the relationship Finance and Health care industry .",
+      "normalized_text": "A ) Supervised the target per prediction dataset output , we can find predict values new between of previous Based on the relationship Finance and Health care industry .",
+      "page_start": 1,
+      "page_end": 2,
+      "ocr_confidence": 0.9382316182758621,
+      "word_evidence": [
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 539,
+            "y": 1511,
+            "width": 95,
+            "height": 85,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95038086
+        },
+        {
+          "text": ")",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 134,
+            "y": 1079,
+            "width": 29,
+            "height": 55,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.79978883
+        },
+        {
+          "text": "Supervised",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 271,
+            "y": 1025,
+            "width": 417,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9193427
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 614,
+            "y": 1143,
+            "width": 143,
+            "height": 110,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9926125
+        },
+        {
+          "text": "target",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 792,
+            "y": 1123,
+            "width": 290,
+            "height": 119,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91165996
+        },
+        {
+          "text": "per",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1092,
+            "y": 1123,
+            "width": 135,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96382743
+        },
+        {
+          "text": "prediction",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1218,
+            "y": 1077,
+            "width": 448,
+            "height": 145,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9668797
+        },
+        {
+          "text": "dataset",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1694,
+            "y": 1123,
+            "width": 337,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97043
+        },
+        {
+          "text": "output",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1704,
+            "y": 1041,
+            "width": 307,
+            "height": 130,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9446583
+        },
+        {
+          "text": ",",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2035,
+            "y": 1119,
+            "width": 37,
+            "height": 93,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8727418
+        },
+        {
+          "text": "we",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2094,
+            "y": 1107,
+            "width": 119,
+            "height": 100,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9685155
+        },
+        {
+          "text": "can",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2245,
+            "y": 1091,
+            "width": 134,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9937017
+        },
+        {
+          "text": "find",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2406,
+            "y": 1073,
+            "width": 174,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.88522524
+        },
+        {
+          "text": "predict",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2587,
+            "y": 1044,
+            "width": 297,
+            "height": 118,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.873785
+        },
+        {
+          "text": "values",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2764,
+            "y": 1130,
+            "width": 232,
+            "height": 74,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8229276
+        },
+        {
+          "text": "new",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2908,
+            "y": 1029,
+            "width": 139,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9880806
+        },
+        {
+          "text": "between",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 239,
+            "y": 1153,
+            "width": 344,
+            "height": 123,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99050176
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1187,
+            "y": 1191,
+            "width": 115,
+            "height": 100,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9891211
+        },
+        {
+          "text": "previous",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1329,
+            "y": 1157,
+            "width": 330,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95636654
+        },
+        {
+          "text": "Based",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 250,
+            "y": 1269,
+            "width": 198,
+            "height": 109,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9828565
+        },
+        {
+          "text": "on",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 456,
+            "y": 1259,
+            "width": 105,
+            "height": 99,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98212457
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 593,
+            "y": 1244,
+            "width": 124,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9941363
+        },
+        {
+          "text": "relationship",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 742,
+            "y": 1203,
+            "width": 431,
+            "height": 129,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95227814
+        },
+        {
+          "text": "Finance",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1427,
+            "y": 1288,
+            "width": 330,
+            "height": 128,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9603089
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1800,
+            "y": 1270,
+            "width": 202,
+            "height": 119,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9759684
+        },
+        {
+          "text": "Health",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2050,
+            "y": 1246,
+            "width": 278,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9857985
+        },
+        {
+          "text": "care",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2336,
+            "y": 1230,
+            "width": 210,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9421485
+        },
+        {
+          "text": "industry",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2573,
+            "y": 1199,
+            "width": 403,
+            "height": 134,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9343651
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2964,
+            "y": 1197,
+            "width": 45,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7381849
+        }
+      ],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [
+        {
+          "observed_label": "21",
+          "pattern_name": "numbered_label",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 116,
+            "y": 1492,
+            "width": 162,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.7250966,
+          "spatial_score": 0.933,
+          "numbering_score": 0.25,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.851
+        },
+        {
+          "observed_label": "21",
+          "pattern_name": "numbered_label",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 28,
+            "y": 1080,
+            "width": 104,
+            "height": 56,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.9773296,
+          "spatial_score": 0.974,
+          "numbering_score": 0.25,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.913
+        }
+      ],
+      "segmentation_confidence": 0.851,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "duplicate_question_number"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q22",
+      "question_type": "short_answer",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q23",
+      "question_type": "short_answer",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q24",
+      "question_type": "short_answer",
+      "answer_type": "short_answer",
+      "extracted_text": "2 challenges\ndataset\nwork with huge",
+      "normalized_text": "2 challenges dataset work with huge",
+      "page_start": 3,
+      "page_end": 3,
+      "ocr_confidence": 0.967316825,
+      "word_evidence": [
+        {
+          "text": "2",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 528,
+            "y": 1650,
+            "width": 109,
+            "height": 154,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9744818
+        },
+        {
+          "text": "challenges",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 717,
+            "y": 1637,
+            "width": 743,
+            "height": 165,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9879769
+        },
+        {
+          "text": "dataset",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 1996,
+            "y": 1733,
+            "width": 630,
+            "height": 150,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9575807
+        },
+        {
+          "text": "work",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 642,
+            "y": 1866,
+            "width": 378,
+            "height": 182,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9761146
+        },
+        {
+          "text": "with",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 1075,
+            "y": 1837,
+            "width": 351,
+            "height": 181,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9678723
+        },
+        {
+          "text": "huge",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 1540,
+            "y": 1804,
+            "width": 353,
+            "height": 181,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93987465
+        }
+      ],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [
+        {
+          "observed_label": "24",
+          "pattern_name": "numbered_label",
+          "page_number": 3,
+          "bounding_box": {
+            "x": 53,
+            "y": 1719,
+            "width": 188,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.98705375,
+          "spatial_score": 0.969,
+          "numbering_score": 0.25,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.914
+        }
+      ],
+      "segmentation_confidence": 0.914,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q25",
+      "question_type": "short_answer",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q26",
+      "question_type": "short_answer",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q27",
+      "question_type": "short_answer",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q28",
+      "question_type": "short_answer",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q29",
+      "question_type": "short_answer",
+      "answer_type": "short_answer",
+      "extracted_text": ") Because\nsimilar . to find coefficient .\nDescent is used",
+      "normalized_text": ") Because similar . to find coefficient . Descent is used",
+      "page_start": 2,
+      "page_end": 2,
+      "ocr_confidence": 0.9252220718181818,
+      "word_evidence": [
+        {
+          "text": ")",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 175,
+            "y": 2903,
+            "width": 52,
+            "height": 88,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7423429
+        },
+        {
+          "text": "Because",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 295,
+            "y": 2857,
+            "width": 378,
+            "height": 122,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9823129
+        },
+        {
+          "text": "similar",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 293,
+            "y": 3011,
+            "width": 344,
+            "height": 108,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.85404986
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 645,
+            "y": 3007,
+            "width": 37,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8060639
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1574,
+            "y": 3071,
+            "width": 111,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9855927
+        },
+        {
+          "text": "find",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1727,
+            "y": 3045,
+            "width": 215,
+            "height": 118,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98986024
+        },
+        {
+          "text": "coefficient",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1993,
+            "y": 2983,
+            "width": 542,
+            "height": 152,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9769765
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2519,
+            "y": 2980,
+            "width": 52,
+            "height": 100,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9050002
+        },
+        {
+          "text": "Descent",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 719,
+            "y": 3134,
+            "width": 363,
+            "height": 134,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9652618
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1124,
+            "y": 3120,
+            "width": 99,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98081124
+        },
+        {
+          "text": "used",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1256,
+            "y": 3090,
+            "width": 252,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98917055
+        }
+      ],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [
+        {
+          "observed_label": "29",
+          "pattern_name": "numbered_label",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 60,
+            "y": 2907,
+            "width": 123,
+            "height": 96,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.77369374,
+          "spatial_score": 0.945,
+          "numbering_score": 0.25,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.864
+        }
+      ],
+      "segmentation_confidence": 0.864,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q30",
+      "question_type": "short_answer",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q31",
+      "question_type": "short_answer",
+      "answer_type": "short_answer",
+      "extracted_text": "B",
+      "normalized_text": "B",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.93535215,
+      "word_evidence": [
+        {
+          "text": "B",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 539,
+            "y": 1860,
+            "width": 90,
+            "height": 88,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93535215
+        }
+      ],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [
+        {
+          "observed_label": "31",
+          "pattern_name": "numbered_label",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 131,
+            "y": 1846,
+            "width": 201,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "vision_marker_confidence": 0.75237787,
+          "spatial_score": 0.925,
+          "numbering_score": 0.25,
+          "metadata_match": true,
+          "section_context": null,
+          "evidence_score": 0.854
+        }
+      ],
+      "segmentation_confidence": 0.854,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q32",
+      "question_type": "short_answer",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q33",
+      "question_type": "short_answer",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q34",
+      "question_type": "short_answer",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_8",
+      "source_document_id": "Student_8",
+      "question_id": "Q35",
+      "question_type": "short_answer",
+      "answer_type": "unknown",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "source_evidence_ids": [],
+      "segmentation_evidence": [],
+      "segmentation_confidence": 0.0,
+      "assignment_confidence": null,
+      "answer_type_confidence": null,
+      "continuation_confidence": null,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    }
+  ],
+  "unmapped_segments": [
+    {
+      "observed_label": "41",
+      "page_start": 1,
+      "page_end": 1,
+      "raw_ocr_text": "C",
+      "normalized_text": "C",
+      "word_evidence": [
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 503,
+            "y": 2179,
+            "width": 72,
+            "height": 75,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8389595
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "67",
+      "page_start": 1,
+      "page_end": 1,
+      "raw_ocr_text": "@ A",
+      "normalized_text": "@ A",
+      "word_evidence": [
+        {
+          "text": "@",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 487,
+            "y": 2873,
+            "width": 117,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.39515135
+        },
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 645,
+            "y": 2832,
+            "width": 129,
+            "height": 128,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9771117
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "71",
+      "page_start": 1,
+      "page_end": 1,
+      "raw_ocr_text": "A\nจา C",
+      "normalized_text": "A จา C",
+      "word_evidence": [
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 503,
+            "y": 3175,
+            "width": 84,
+            "height": 83,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97411263
+        },
+        {
+          "text": "จา",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 162,
+            "y": 3544,
+            "width": 133,
+            "height": 108,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9100605
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 526,
+            "y": 3554,
+            "width": 85,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7702178
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "141",
+      "page_start": 1,
+      "page_end": 1,
+      "raw_ocr_text": "C",
+      "normalized_text": "C",
+      "word_evidence": [
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 484,
+            "y": 5442,
+            "width": 104,
+            "height": 119,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7970039
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "151",
+      "page_start": 1,
+      "page_end": 1,
+      "raw_ocr_text": "C",
+      "normalized_text": "C",
+      "word_evidence": [
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 495,
+            "y": 5762,
+            "width": 85,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91800576
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "161",
+      "page_start": 1,
+      "page_end": 1,
+      "raw_ocr_text": "C",
+      "normalized_text": "C",
+      "word_evidence": [
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 471,
+            "y": 6075,
+            "width": 105,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8361119
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "171",
+      "page_start": 1,
+      "page_end": 1,
+      "raw_ocr_text": "A",
+      "normalized_text": "A",
+      "word_evidence": [
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 488,
+            "y": 6424,
+            "width": 84,
+            "height": 93,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95313185
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "158",
+      "page_start": 2,
+      "page_end": 2,
+      "raw_ocr_text": "f",
+      "normalized_text": "f",
+      "word_evidence": [
+        {
+          "text": "f",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 289,
+            "y": 508,
+            "width": 44,
+            "height": 65,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.48467305
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "201",
+      "page_start": 2,
+      "page_end": 2,
+      "raw_ocr_text": "D user specified parameter .",
+      "normalized_text": "D user specified parameter .",
+      "word_evidence": [
+        {
+          "text": "D",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 302,
+            "y": 774,
+            "width": 70,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8432059
+        },
+        {
+          "text": "user",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 542,
+            "y": 845,
+            "width": 168,
+            "height": 99,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96718067
+        },
+        {
+          "text": "specified",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 736,
+            "y": 808,
+            "width": 372,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98580056
+        },
+        {
+          "text": "parameter",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1144,
+            "y": 767,
+            "width": 391,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.970999
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1526,
+            "y": 764,
+            "width": 51,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.70415276
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "317",
+      "page_start": 2,
+      "page_end": 2,
+      "raw_ocr_text": "k is is used to model relationship and dependencies features .\nlearning and input",
+      "normalized_text": "k is is used to model relationship and dependencies features . learning and input",
+      "word_evidence": [
+        {
+          "text": "k",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 302,
+            "y": 905,
+            "width": 78,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.5150068
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 407,
+            "y": 893,
+            "width": 77,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9437511
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1068,
+            "y": 977,
+            "width": 62,
+            "height": 97,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9311632
+        },
+        {
+          "text": "used",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1143,
+            "y": 963,
+            "width": 194,
+            "height": 106,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9820626
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1380,
+            "y": 954,
+            "width": 97,
+            "height": 98,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9898989
+        },
+        {
+          "text": "model",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1487,
+            "y": 934,
+            "width": 278,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93888247
+        },
+        {
+          "text": "relationship",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1785,
+            "y": 899,
+            "width": 484,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94437873
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2282,
+            "y": 888,
+            "width": 150,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9714802
+        },
+        {
+          "text": "dependencies",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2453,
+            "y": 850,
+            "width": 551,
+            "height": 129,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96733356
+        },
+        {
+          "text": "features",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2489,
+            "y": 954,
+            "width": 359,
+            "height": 135,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9435779
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2801,
+            "y": 953,
+            "width": 58,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.58855647
+        },
+        {
+          "text": "learning",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 714,
+            "y": 1010,
+            "width": 319,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9508218
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2030,
+            "y": 1022,
+            "width": 169,
+            "height": 115,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95871866
+        },
+        {
+          "text": "input",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2229,
+            "y": 992,
+            "width": 255,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8814071
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "231",
+      "page_start": 2,
+      "page_end": 2,
+      "raw_ocr_text": "Data Science is used in\noutlier in data , we can use",
+      "normalized_text": "Data Science is used in outlier in data , we can use",
+      "word_evidence": [
+        {
+          "text": "Data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 264,
+            "y": 1408,
+            "width": 204,
+            "height": 84,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9909241
+        },
+        {
+          "text": "Science",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 517,
+            "y": 1381,
+            "width": 308,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9782071
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 888,
+            "y": 1369,
+            "width": 78,
+            "height": 75,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.912972
+        },
+        {
+          "text": "used",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 994,
+            "y": 1349,
+            "width": 236,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9906773
+        },
+        {
+          "text": "in",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1255,
+            "y": 1341,
+            "width": 92,
+            "height": 75,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97147095
+        },
+        {
+          "text": "outlier",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 815,
+            "y": 1586,
+            "width": 271,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9467972
+        },
+        {
+          "text": "in",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1129,
+            "y": 1575,
+            "width": 90,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6423273
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1266,
+            "y": 1553,
+            "width": 228,
+            "height": 98,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96760976
+        },
+        {
+          "text": ",",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1499,
+            "y": 1550,
+            "width": 39,
+            "height": 83,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9138602
+        },
+        {
+          "text": "we",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1569,
+            "y": 1537,
+            "width": 129,
+            "height": 90,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93335664
+        },
+        {
+          "text": "can",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1715,
+            "y": 1522,
+            "width": 174,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9906092
+        },
+        {
+          "text": "use",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1929,
+            "y": 1508,
+            "width": 136,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98389596
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "271",
+      "page_start": 2,
+      "page_end": 2,
+      "raw_ocr_text": "To find an method ( z - score )\nstatistical based method\nDistance\n- Density based based method method\nClustering based method\nclassification based method\nNeural Network\nwhere we transform data into\nis a phase",
+      "normalized_text": "To find an method ( z - score ) statistical based method Distance - Density based based method method Clustering based method classification based method Neural Network where we transform data into is a phase",
+      "word_evidence": [
+        {
+          "text": "To",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 270,
+            "y": 1655,
+            "width": 107,
+            "height": 82,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96811104
+        },
+        {
+          "text": "find",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 392,
+            "y": 1630,
+            "width": 198,
+            "height": 93,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9721036
+        },
+        {
+          "text": "an",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 659,
+            "y": 1659,
+            "width": 82,
+            "height": 33,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.92975533
+        },
+        {
+          "text": "method",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 794,
+            "y": 1697,
+            "width": 321,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9844725
+        },
+        {
+          "text": "(",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1181,
+            "y": 1685,
+            "width": 57,
+            "height": 71,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.4891658
+        },
+        {
+          "text": "z",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1263,
+            "y": 1674,
+            "width": 71,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6080035
+        },
+        {
+          "text": "-",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1337,
+            "y": 1668,
+            "width": 53,
+            "height": 71,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8235473
+        },
+        {
+          "text": "score",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1390,
+            "y": 1639,
+            "width": 267,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8869402
+        },
+        {
+          "text": ")",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1662,
+            "y": 1632,
+            "width": 50,
+            "height": 71,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95975745
+        },
+        {
+          "text": "statistical",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 345,
+            "y": 1735,
+            "width": 422,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94730574
+        },
+        {
+          "text": "based",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 711,
+            "y": 1816,
+            "width": 263,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9859144
+        },
+        {
+          "text": "method",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 996,
+            "y": 1773,
+            "width": 363,
+            "height": 114,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96960664
+        },
+        {
+          "text": "Distance",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 344,
+            "y": 1851,
+            "width": 329,
+            "height": 110,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.947703
+        },
+        {
+          "text": "-",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 276,
+            "y": 1983,
+            "width": 55,
+            "height": 99,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8523195
+        },
+        {
+          "text": "Density",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 337,
+            "y": 1943,
+            "width": 324,
+            "height": 132,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9864854
+        },
+        {
+          "text": "based",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 703,
+            "y": 1908,
+            "width": 243,
+            "height": 123,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9822377
+        },
+        {
+          "text": "based",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 824,
+            "y": 2002,
+            "width": 242,
+            "height": 95,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98816323
+        },
+        {
+          "text": "method",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 979,
+            "y": 1860,
+            "width": 370,
+            "height": 138,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99275625
+        },
+        {
+          "text": "method",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1108,
+            "y": 1962,
+            "width": 340,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93052673
+        },
+        {
+          "text": "Clustering",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 353,
+            "y": 2051,
+            "width": 425,
+            "height": 136,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9205274
+        },
+        {
+          "text": "based",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1034,
+            "y": 2073,
+            "width": 246,
+            "height": 116,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9788593
+        },
+        {
+          "text": "method",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1325,
+            "y": 2012,
+            "width": 430,
+            "height": 139,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9254107
+        },
+        {
+          "text": "classification",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 363,
+            "y": 2111,
+            "width": 622,
+            "height": 164,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97021776
+        },
+        {
+          "text": "based",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1076,
+            "y": 2183,
+            "width": 252,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9820981
+        },
+        {
+          "text": "method",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1386,
+            "y": 2131,
+            "width": 335,
+            "height": 123,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9119701
+        },
+        {
+          "text": "Neural",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 346,
+            "y": 2275,
+            "width": 292,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9709489
+        },
+        {
+          "text": "Network",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 667,
+            "y": 2222,
+            "width": 362,
+            "height": 127,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98996335
+        },
+        {
+          "text": "where",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1635,
+            "y": 2396,
+            "width": 259,
+            "height": 118,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9926005
+        },
+        {
+          "text": "we",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1932,
+            "y": 2381,
+            "width": 120,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.83750105
+        },
+        {
+          "text": "transform",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2068,
+            "y": 2339,
+            "width": 427,
+            "height": 134,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94667053
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2537,
+            "y": 2311,
+            "width": 255,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98306334
+        },
+        {
+          "text": "into",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2832,
+            "y": 2290,
+            "width": 176,
+            "height": 110,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97205055
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1193,
+            "y": 2454,
+            "width": 105,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.42286956
+        },
+        {
+          "text": "a",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1307,
+            "y": 2448,
+            "width": 55,
+            "height": 97,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98964894
+        },
+        {
+          "text": "phase",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1370,
+            "y": 2423,
+            "width": 236,
+            "height": 116,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9725703
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "287",
+      "page_start": 2,
+      "page_end": 2,
+      "raw_ocr_text": "Data pre - processing understand by computer .\ncan be\nthat the\nformat value of variable to be\nwe want to scale the",
+      "normalized_text": "Data pre - processing understand by computer . can be that the format value of variable to be we want to scale the",
+      "word_evidence": [
+        {
+          "text": "Data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 291,
+            "y": 2507,
+            "width": 211,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9561067
+        },
+        {
+          "text": "pre",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 551,
+            "y": 2507,
+            "width": 128,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9889802
+        },
+        {
+          "text": "-",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 679,
+            "y": 2507,
+            "width": 42,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98632735
+        },
+        {
+          "text": "processing",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 726,
+            "y": 2507,
+            "width": 408,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9620356
+        },
+        {
+          "text": "understand",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1224,
+            "y": 2521,
+            "width": 537,
+            "height": 168,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9544721
+        },
+        {
+          "text": "by",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1808,
+            "y": 2506,
+            "width": 131,
+            "height": 132,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98971593
+        },
+        {
+          "text": "computer",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1969,
+            "y": 2465,
+            "width": 445,
+            "height": 159,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9661663
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2405,
+            "y": 2460,
+            "width": 62,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7000138
+        },
+        {
+          "text": "can",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 923,
+            "y": 2582,
+            "width": 152,
+            "height": 133,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98984164
+        },
+        {
+          "text": "be",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1100,
+            "y": 2572,
+            "width": 96,
+            "height": 128,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98682237
+        },
+        {
+          "text": "that",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 673,
+            "y": 2598,
+            "width": 220,
+            "height": 139,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9794025
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2197,
+            "y": 2632,
+            "width": 103,
+            "height": 51,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91559166
+        },
+        {
+          "text": "format",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 301,
+            "y": 2619,
+            "width": 337,
+            "height": 151,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9904524
+        },
+        {
+          "text": "value",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1814,
+            "y": 2721,
+            "width": 225,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9540188
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2065,
+            "y": 2707,
+            "width": 118,
+            "height": 95,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98141503
+        },
+        {
+          "text": "variable",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2173,
+            "y": 2672,
+            "width": 363,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91623265
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2586,
+            "y": 2653,
+            "width": 134,
+            "height": 97,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9911313
+        },
+        {
+          "text": "be",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2779,
+            "y": 2637,
+            "width": 109,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9921863
+        },
+        {
+          "text": "we",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 720,
+            "y": 2838,
+            "width": 145,
+            "height": 98,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.981063
+        },
+        {
+          "text": "want",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 905,
+            "y": 2809,
+            "width": 248,
+            "height": 109,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99020416
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1200,
+            "y": 2795,
+            "width": 97,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98657894
+        },
+        {
+          "text": "scale",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1344,
+            "y": 2768,
+            "width": 233,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93539065
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1623,
+            "y": 2748,
+            "width": 150,
+            "height": 99,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99445295
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "331",
+      "page_start": 2,
+      "page_end": 2,
+      "raw_ocr_text": "Gradient tree and can be used for analysis data .\nmin depth",
+      "normalized_text": "Gradient tree and can be used for analysis data . min depth",
+      "word_evidence": [
+        {
+          "text": "Gradient",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 292,
+            "y": 3174,
+            "width": 400,
+            "height": 138,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.989653
+        },
+        {
+          "text": "tree",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1610,
+            "y": 3292,
+            "width": 167,
+            "height": 131,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99084675
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2024,
+            "y": 3306,
+            "width": 146,
+            "height": 109,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9652264
+        },
+        {
+          "text": "can",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2184,
+            "y": 3282,
+            "width": 141,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.85542035
+        },
+        {
+          "text": "be",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2330,
+            "y": 3262,
+            "width": 123,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8909787
+        },
+        {
+          "text": "used",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2421,
+            "y": 3236,
+            "width": 192,
+            "height": 116,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96047217
+        },
+        {
+          "text": "for",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2639,
+            "y": 3209,
+            "width": 145,
+            "height": 108,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98618656
+        },
+        {
+          "text": "analysis",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2667,
+            "y": 3292,
+            "width": 326,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.92486554
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2802,
+            "y": 3173,
+            "width": 208,
+            "height": 118,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9838171
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2992,
+            "y": 3289,
+            "width": 37,
+            "height": 76,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9100864
+        },
+        {
+          "text": "min",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1126,
+            "y": 3352,
+            "width": 185,
+            "height": 133,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97408307
+        },
+        {
+          "text": "depth",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1331,
+            "y": 3316,
+            "width": 263,
+            "height": 143,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9922262
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "321",
+      "page_start": 2,
+      "page_end": 2,
+      "raw_ocr_text": "· depth tree i structured and can understand\ndata is well",
+      "normalized_text": "· depth tree i structured and can understand data is well",
+      "word_evidence": [
+        {
+          "text": "·",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 528,
+            "y": 3470,
+            "width": 32,
+            "height": 46,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.31567594
+        },
+        {
+          "text": "depth",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 552,
+            "y": 3426,
+            "width": 272,
+            "height": 98,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96835095
+        },
+        {
+          "text": "tree",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 851,
+            "y": 3411,
+            "width": 171,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98163486
+        },
+        {
+          "text": "i",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1019,
+            "y": 3448,
+            "width": 67,
+            "height": 58,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.69933385
+        },
+        {
+          "text": "structured",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1518,
+            "y": 3468,
+            "width": 487,
+            "height": 153,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9192475
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2047,
+            "y": 3439,
+            "width": 187,
+            "height": 116,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8841965
+        },
+        {
+          "text": "can",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2254,
+            "y": 3418,
+            "width": 156,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7033054
+        },
+        {
+          "text": "understand",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2425,
+            "y": 3357,
+            "width": 474,
+            "height": 151,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.81456447
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 882,
+            "y": 3576,
+            "width": 256,
+            "height": 123,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9887376
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1191,
+            "y": 3558,
+            "width": 93,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.5983408
+        },
+        {
+          "text": "well",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1316,
+            "y": 3531,
+            "width": 181,
+            "height": 114,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9789263
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "261",
+      "page_start": 2,
+      "page_end": 2,
+      "raw_ocr_text": "Structured Csv files / db ... • to structured data .\nincludes\nIt need to\nSemi - structured\nincludes Json file , XML\nIt",
+      "normalized_text": "Structured Csv files / db ... • to structured data . includes It need to Semi - structured includes Json file , XML It",
+      "word_evidence": [
+        {
+          "text": "Structured",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 328,
+            "y": 3612,
+            "width": 513,
+            "height": 156,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96620893
+        },
+        {
+          "text": "Csv",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 946,
+            "y": 3737,
+            "width": 175,
+            "height": 81,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7347978
+        },
+        {
+          "text": "files",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1150,
+            "y": 3710,
+            "width": 209,
+            "height": 84,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99229634
+        },
+        {
+          "text": "/",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1410,
+            "y": 3756,
+            "width": 25,
+            "height": 27,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.5547884
+        },
+        {
+          "text": "db",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1481,
+            "y": 3669,
+            "width": 176,
+            "height": 80,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9231619
+        },
+        {
+          "text": "...",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1655,
+            "y": 3661,
+            "width": 159,
+            "height": 78,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.84351355
+        },
+        {
+          "text": "•",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1901,
+            "y": 3763,
+            "width": 41,
+            "height": 54,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.27166674
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1943,
+            "y": 3716,
+            "width": 128,
+            "height": 99,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9690802
+        },
+        {
+          "text": "structured",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2087,
+            "y": 3633,
+            "width": 482,
+            "height": 163,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9411591
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2634,
+            "y": 3637,
+            "width": 230,
+            "height": 80,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98795056
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2872,
+            "y": 3663,
+            "width": 61,
+            "height": 53,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.62094456
+        },
+        {
+          "text": "includes",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 454,
+            "y": 3765,
+            "width": 361,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97640324
+        },
+        {
+          "text": "It",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 326,
+            "y": 3821,
+            "width": 116,
+            "height": 75,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.90711105
+        },
+        {
+          "text": "need",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1189,
+            "y": 3802,
+            "width": 217,
+            "height": 144,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9893068
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1434,
+            "y": 3782,
+            "width": 111,
+            "height": 127,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9926854
+        },
+        {
+          "text": "Semi",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 322,
+            "y": 3930,
+            "width": 228,
+            "height": 145,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9698107
+        },
+        {
+          "text": "-",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 559,
+            "y": 3919,
+            "width": 65,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7863098
+        },
+        {
+          "text": "structured",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 625,
+            "y": 3839,
+            "width": 536,
+            "height": 191,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9751451
+        },
+        {
+          "text": "includes",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 505,
+            "y": 4045,
+            "width": 360,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9427698
+        },
+        {
+          "text": "Json",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 922,
+            "y": 4021,
+            "width": 231,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8002508
+        },
+        {
+          "text": "file",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1175,
+            "y": 4000,
+            "width": 213,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9734837
+        },
+        {
+          "text": ",",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1384,
+            "y": 3997,
+            "width": 47,
+            "height": 95,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9254618
+        },
+        {
+          "text": "XML",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1447,
+            "y": 3977,
+            "width": 210,
+            "height": 110,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9151481
+        },
+        {
+          "text": "It",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 347,
+            "y": 4080,
+            "width": 136,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9715221
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    },
+    {
+      "observed_label": "03",
+      "page_start": 2,
+      "page_end": 2,
+      "raw_ocr_text": "P Ря",
+      "normalized_text": "P Ря",
+      "word_evidence": [
+        {
+          "text": "P",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1697,
+            "y": 4277,
+            "width": 41,
+            "height": 42,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.69417495
+        },
+        {
+          "text": "Ря",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1709,
+            "y": 4270,
+            "width": 147,
+            "height": 51,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.53757966
+        }
+      ],
+      "source_evidence_ids": [],
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ]
+    }
+  ],
+  "processing_status": "needs_review",
+  "error_codes": []
+}

@@ -1,0 +1,35 @@
+Q1 - [MISSING — REVIEW REQUIRED]
+Q2 - C - sms to suburtssted app a
+Q3 - 9 حماد
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - C
+Q6 - OB
+Q7 - B.
+Q8 - C
+Q9 - A
+Q10 - B
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - C
+Q13 - B
+Q14 - C d
+Q15 - B. B.
+Q16 - B. C
+Q17 - A page 1 of 5
+Q18 - C ویر همان
+Q19 - C. 10003/302
+Q20 - C. xaluan A Answer all question . Continuous attributes are discretized because the attributes and are the data that use can sub devided it
+Q21 - Supervised learning a type of laorning of Machine learning with the model learn with the label data and the goal is to find the prediction or an outpat . a
+Q22 - I think the model MI will face the issue issue or or error or foult the evaluation . The Model train very accurate but when we test are will see that the Mudel is not accurate because of the data set we use to test . Dage 2 of 59
+Q23 - Regression analysis Is the analysis that are use on Regression problem to find the relationship between valie and the Varriable .
+Q24 - Two challenges of Machine learning : The accurate of Data set The model ove choose . Jon jo paus bokong 8 of Ngayouse MV goog
+Q25 - Major application of ML .
+Q26 - Distinguish between structure and Semi- Structured data . f structure data . the data in a fomat Ex . SQL data & proper row calumn or table . f + Seine . a structure data • the data with a structure and format but not in a row or column . Ex . XMI , 8
+Q27 - • We find out the outher in dator by using the lising the chart or algorithm to show the relationship betwren data . Excumpla . Scatter plot . If it 18 defferent from other It is a outlier .
+Q28 - Data pre - processing is a state that we use to clean the data and from form the data to the accurate and usable data . We do do handling handling the the missing m data or nomalization . Dage 2 of 5 m
+Q29 - we need data normalization in K - NN since KAN we use to point data tento group with the closet data . If the data set is big the accurate of grouping or classification is low . So We use use data normalization , It will help the modal твоя accurate .
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - Seff driving car prediction application Estee weather k in k - means algorithion is the number of cluster which we divided .
+Q32 - hyperparameters of machance learning . W rode of
+Q33 - what is gradient descent ? gradient descent is a outhier point which is the data that is out of group .
+Q34 - Based on the Given linear boundaries , the classification is more accurate when the distance of 2 line is a but four . In SUM we can extense the distance of 2 pararel line to see if we really classifye it accurately or not . So the performance of frist and third boundaries is accurate .
+Q35 - Radral Basis function Kernel work in SVM . page 5 of . 5 .

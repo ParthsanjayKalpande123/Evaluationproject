@@ -1,0 +1,6880 @@
+{
+  "schema_version": "1.0",
+  "student_id": "Student_26",
+  "source_document_id": "Student_26",
+  "input_sha256": "d92dfd9886e1363f99f2ce282ff86fc5796cf9e71c9a830367b52caad686bd96",
+  "provider": "google_vision",
+  "page_count": 2,
+  "pages": [
+    {
+      "page_number": 1,
+      "render_dpi": 200,
+      "width": 4960,
+      "height": 7014,
+      "raw_text": "QCM\n1. 9\n2. A\n3. DA\n4. A\n5. A\n6. B\n7. В\n-\n18.C\n9.c\n10. C\n11-8\n12 C\nB. D\n14-C\n15. B\n16. C\n17-A\n18. C\n19 B\n20. जे C\n27. Dal·lier detection is the process of separating. odd thidata in order to\nI Drove the\naccuvacu\nof model and decrease the\n14merand\nscale of later",
+      "words": [
+        {
+          "text": "QCM",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 289,
+            "y": 805,
+            "width": 311,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9629846
+        },
+        {
+          "text": "1.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 157,
+            "y": 1068,
+            "width": 144,
+            "height": 151,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8923953
+        },
+        {
+          "text": "9",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 335,
+            "y": 1064,
+            "width": 115,
+            "height": 151,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7645278
+        },
+        {
+          "text": "2.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 152,
+            "y": 1362,
+            "width": 158,
+            "height": 106,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8964675
+        },
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 334,
+            "y": 1349,
+            "width": 103,
+            "height": 99,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98869383
+        },
+        {
+          "text": "3.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 171,
+            "y": 1672,
+            "width": 130,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.55422914
+        },
+        {
+          "text": "DA",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 323,
+            "y": 1674,
+            "width": 280,
+            "height": 113,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.76194954
+        },
+        {
+          "text": "4.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 137,
+            "y": 1940,
+            "width": 156,
+            "height": 127,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9439379
+        },
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 376,
+            "y": 1941,
+            "width": 115,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98325473
+        },
+        {
+          "text": "5.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 185,
+            "y": 2270,
+            "width": 137,
+            "height": 97,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8794783
+        },
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 459,
+            "y": 2270,
+            "width": 91,
+            "height": 97,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9678627
+        },
+        {
+          "text": "6.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 175,
+            "y": 2464,
+            "width": 182,
+            "height": 143,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8525493
+        },
+        {
+          "text": "B",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 360,
+            "y": 2497,
+            "width": 102,
+            "height": 130,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9807198
+        },
+        {
+          "text": "7.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 164,
+            "y": 2693,
+            "width": 150,
+            "height": 127,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6857872
+        },
+        {
+          "text": "В",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 386,
+            "y": 2697,
+            "width": 82,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.65566844
+        },
+        {
+          "text": "-",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 278,
+            "y": 2782,
+            "width": 20,
+            "height": 13,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91756
+        },
+        {
+          "text": "18.C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 120,
+            "y": 2975,
+            "width": 284,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.83130354
+        },
+        {
+          "text": "9.c",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 142,
+            "y": 3296,
+            "width": 333,
+            "height": 177,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7118071
+        },
+        {
+          "text": "10.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 181,
+            "y": 3644,
+            "width": 137,
+            "height": 90,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.945195
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 365,
+            "y": 3644,
+            "width": 74,
+            "height": 90,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.63816935
+        },
+        {
+          "text": "11-8",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 186,
+            "y": 3901,
+            "width": 251,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.89364487
+        },
+        {
+          "text": "12",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 150,
+            "y": 4116,
+            "width": 147,
+            "height": 98,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9316852
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 372,
+            "y": 4118,
+            "width": 91,
+            "height": 96,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8262854
+        },
+        {
+          "text": "B.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 165,
+            "y": 4442,
+            "width": 152,
+            "height": 129,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.79175377
+        },
+        {
+          "text": "D",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 367,
+            "y": 4438,
+            "width": 100,
+            "height": 128,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97600794
+        },
+        {
+          "text": "14",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 171,
+            "y": 4726,
+            "width": 124,
+            "height": 110,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9138632
+        },
+        {
+          "text": "-",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 280,
+            "y": 4724,
+            "width": 85,
+            "height": 109,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6287584
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 410,
+            "y": 4718,
+            "width": 106,
+            "height": 109,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.5318424
+        },
+        {
+          "text": "15.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 222,
+            "y": 4947,
+            "width": 175,
+            "height": 131,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8599898
+        },
+        {
+          "text": "B",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 450,
+            "y": 4939,
+            "width": 87,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6553325
+        },
+        {
+          "text": "16.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 198,
+            "y": 5222,
+            "width": 177,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.73902357
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 426,
+            "y": 5230,
+            "width": 91,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7116556
+        },
+        {
+          "text": "17",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 198,
+            "y": 5434,
+            "width": 142,
+            "height": 141,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91017735
+        },
+        {
+          "text": "-",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 313,
+            "y": 5438,
+            "width": 97,
+            "height": 138,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.71990365
+        },
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 426,
+            "y": 5441,
+            "width": 106,
+            "height": 138,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.929128
+        },
+        {
+          "text": "18.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 203,
+            "y": 5761,
+            "width": 158,
+            "height": 100,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9199115
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 409,
+            "y": 5754,
+            "width": 92,
+            "height": 98,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.75869304
+        },
+        {
+          "text": "19",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 202,
+            "y": 6055,
+            "width": 97,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.73317564
+        },
+        {
+          "text": "B",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 417,
+            "y": 6055,
+            "width": 67,
+            "height": 92,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95743203
+        },
+        {
+          "text": "20.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 170,
+            "y": 6306,
+            "width": 173,
+            "height": 122,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.78193307
+        },
+        {
+          "text": "जे",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 408,
+            "y": 6328,
+            "width": 139,
+            "height": 118,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.66063803
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 587,
+            "y": 6344,
+            "width": 88,
+            "height": 113,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.67139417
+        },
+        {
+          "text": "27.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 160,
+            "y": 6630,
+            "width": 249,
+            "height": 165,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96037626
+        },
+        {
+          "text": "Dal·lier",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 404,
+            "y": 6628,
+            "width": 397,
+            "height": 164,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7828962
+        },
+        {
+          "text": "detection",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 838,
+            "y": 6624,
+            "width": 407,
+            "height": 166,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96482325
+        },
+        {
+          "text": "is",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 1329,
+            "y": 6622,
+            "width": 114,
+            "height": 164,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6862091
+        },
+        {
+          "text": "the",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 1494,
+            "y": 6621,
+            "width": 185,
+            "height": 165,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9818704
+        },
+        {
+          "text": "process",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 1682,
+            "y": 6618,
+            "width": 344,
+            "height": 167,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9759598
+        },
+        {
+          "text": "of",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2067,
+            "y": 6617,
+            "width": 149,
+            "height": 164,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9751656
+        },
+        {
+          "text": "separating",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2241,
+            "y": 6614,
+            "width": 464,
+            "height": 167,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.90957105
+        },
+        {
+          "text": ".",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2689,
+            "y": 6614,
+            "width": 66,
+            "height": 163,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.4558839
+        },
+        {
+          "text": "odd",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2844,
+            "y": 6612,
+            "width": 187,
+            "height": 163,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.83119583
+        },
+        {
+          "text": "thidata",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 3106,
+            "y": 6608,
+            "width": 401,
+            "height": 166,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.89690965
+        },
+        {
+          "text": "in",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 3631,
+            "y": 6606,
+            "width": 133,
+            "height": 164,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95606875
+        },
+        {
+          "text": "order",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 3812,
+            "y": 6604,
+            "width": 332,
+            "height": 165,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.92955077
+        },
+        {
+          "text": "to",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 4239,
+            "y": 6601,
+            "width": 146,
+            "height": 165,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99203897
+        },
+        {
+          "text": "I",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 405,
+            "y": 6865,
+            "width": 50,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.38231525
+        },
+        {
+          "text": "Drove",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 563,
+            "y": 6846,
+            "width": 238,
+            "height": 84,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6355167
+        },
+        {
+          "text": "the",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 893,
+            "y": 6835,
+            "width": 148,
+            "height": 77,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9812607
+        },
+        {
+          "text": "accuvacu",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 1155,
+            "y": 6854,
+            "width": 391,
+            "height": 62,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6530705
+        },
+        {
+          "text": "of",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 1701,
+            "y": 6821,
+            "width": 134,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9868542
+        },
+        {
+          "text": "model",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 1895,
+            "y": 6820,
+            "width": 284,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95013595
+        },
+        {
+          "text": "and",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2266,
+            "y": 6817,
+            "width": 179,
+            "height": 95,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97738117
+        },
+        {
+          "text": "decrease",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2485,
+            "y": 6817,
+            "width": 434,
+            "height": 95,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.77903956
+        },
+        {
+          "text": "the",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 3001,
+            "y": 6816,
+            "width": 127,
+            "height": 92,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99019516
+        },
+        {
+          "text": "14merand",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 3197,
+            "y": 6882,
+            "width": 509,
+            "height": 32,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.38719466
+        },
+        {
+          "text": "scale",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 3809,
+            "y": 6835,
+            "width": 259,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7998776
+        },
+        {
+          "text": "of",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 4112,
+            "y": 6835,
+            "width": 132,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8309369
+        },
+        {
+          "text": "later",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 4296,
+            "y": 6835,
+            "width": 186,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.49539468
+        }
+      ],
+      "ocr_confidence": 0.8183255472463768,
+      "review_flags": [],
+      "error_code": null
+    },
+    {
+      "page_number": 2,
+      "render_dpi": 125,
+      "width": 3100,
+      "height": 4384,
+      "raw_text": "21. Supervised learning\nis\nwhen\nmodel data\nd\n· given\nare labeled.\nIt's being used to\nimprove\nthe\naccurrag\nof the ML based\non\nthe\nexisting imput. EX: Image, Text.\n25. Two\nmajor\napplications of Data Science\nWeather forcasting: by analysing\nthe\nprevious weather data\nWe\ncan predict and\npee pare for the\nup comming weather. A\n•Stark price prediction: by learning about the stock\nover frame\nCan\nprice patter\npredict the stock price in the future\nwe\nand\nJion\ninto the market\n26 Structured Data\nall the data is labeled\non the right time.\nall data have its corresponding data type\nready to used\n98\nML model\nSemr structured Data\nall the data is not categorized yet\nstill have null\nor missing\nvalue\nnot effrent for training yet.\n28. Data pre processing is the process of getting rid of unusable\ndata such null valere, cleansing- and normalizing the data in other\nto make the model much more efficient of for training.\nK-means represent the number of data point.\n24. challenges of ML: Data Collection and training the model.\n31 K in K-means",
+      "words": [
+        {
+          "text": "21.",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 95,
+            "y": 208,
+            "width": 133,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93806607
+        },
+        {
+          "text": "Supervised",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 252,
+            "y": 213,
+            "width": 362,
+            "height": 113,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9678884
+        },
+        {
+          "text": "learning",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 688,
+            "y": 228,
+            "width": 272,
+            "height": 110,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9745099
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1068,
+            "y": 221,
+            "width": 50,
+            "height": 52,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6034484
+        },
+        {
+          "text": "when",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1209,
+            "y": 205,
+            "width": 155,
+            "height": 64,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96474797
+        },
+        {
+          "text": "model",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1815,
+            "y": 192,
+            "width": 204,
+            "height": 63,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97936696
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2101,
+            "y": 189,
+            "width": 139,
+            "height": 63,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99418855
+        },
+        {
+          "text": "d",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1464,
+            "y": 237,
+            "width": 41,
+            "height": 23,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.49446383
+        },
+        {
+          "text": "·",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1503,
+            "y": 232,
+            "width": 39,
+            "height": 66,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.25466567
+        },
+        {
+          "text": "given",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1533,
+            "y": 225,
+            "width": 201,
+            "height": 72,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9670697
+        },
+        {
+          "text": "are",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2370,
+            "y": 196,
+            "width": 105,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9714087
+        },
+        {
+          "text": "labeled",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2525,
+            "y": 191,
+            "width": 233,
+            "height": 75,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99004674
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2771,
+            "y": 190,
+            "width": 30,
+            "height": 71,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9035616
+        },
+        {
+          "text": "It's",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 136,
+            "y": 411,
+            "width": 193,
+            "height": 108,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9669326
+        },
+        {
+          "text": "being",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 403,
+            "y": 421,
+            "width": 175,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91728485
+        },
+        {
+          "text": "used",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 620,
+            "y": 428,
+            "width": 167,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99181926
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 857,
+            "y": 436,
+            "width": 75,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97146404
+        },
+        {
+          "text": "improve",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1005,
+            "y": 462,
+            "width": 234,
+            "height": 66,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.67218494
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1304,
+            "y": 441,
+            "width": 100,
+            "height": 75,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8341985
+        },
+        {
+          "text": "accurrag",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1481,
+            "y": 481,
+            "width": 279,
+            "height": 79,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.79264647
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1848,
+            "y": 444,
+            "width": 86,
+            "height": 72,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9781847
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2001,
+            "y": 440,
+            "width": 105,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9920576
+        },
+        {
+          "text": "ML",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2172,
+            "y": 437,
+            "width": 113,
+            "height": 72,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9798178
+        },
+        {
+          "text": "based",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2373,
+            "y": 432,
+            "width": 144,
+            "height": 74,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8933381
+        },
+        {
+          "text": "on",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2613,
+            "y": 480,
+            "width": 75,
+            "height": 31,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.74448496
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2745,
+            "y": 434,
+            "width": 113,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9813712
+        },
+        {
+          "text": "existing",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 127,
+            "y": 567,
+            "width": 329,
+            "height": 138,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8822021
+        },
+        {
+          "text": "imput",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 518,
+            "y": 585,
+            "width": 200,
+            "height": 132,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.74975467
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 696,
+            "y": 593,
+            "width": 67,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.35591793
+        },
+        {
+          "text": "EX",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 825,
+            "y": 599,
+            "width": 146,
+            "height": 129,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8617056
+        },
+        {
+          "text": ":",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 943,
+            "y": 604,
+            "width": 62,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8639479
+        },
+        {
+          "text": "Image",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1049,
+            "y": 608,
+            "width": 243,
+            "height": 134,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97363085
+        },
+        {
+          "text": ",",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1316,
+            "y": 620,
+            "width": 53,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8087416
+        },
+        {
+          "text": "Text",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1402,
+            "y": 624,
+            "width": 173,
+            "height": 130,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9528467
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1569,
+            "y": 632,
+            "width": 42,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.83464056
+        },
+        {
+          "text": "25.",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 111,
+            "y": 833,
+            "width": 159,
+            "height": 70,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7754915
+        },
+        {
+          "text": "Two",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 298,
+            "y": 828,
+            "width": 150,
+            "height": 68,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96315396
+        },
+        {
+          "text": "major",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 514,
+            "y": 849,
+            "width": 205,
+            "height": 82,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9103408
+        },
+        {
+          "text": "applications",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 758,
+            "y": 813,
+            "width": 441,
+            "height": 115,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.942176
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1295,
+            "y": 826,
+            "width": 110,
+            "height": 106,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.916868
+        },
+        {
+          "text": "Data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1475,
+            "y": 830,
+            "width": 161,
+            "height": 108,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.89801836
+        },
+        {
+          "text": "Science",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1684,
+            "y": 835,
+            "width": 260,
+            "height": 110,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95297486
+        },
+        {
+          "text": "Weather",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 226,
+            "y": 994,
+            "width": 344,
+            "height": 130,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9351569
+        },
+        {
+          "text": "forcasting",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 595,
+            "y": 1002,
+            "width": 364,
+            "height": 131,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9181497
+        },
+        {
+          "text": ":",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 986,
+            "y": 1011,
+            "width": 64,
+            "height": 123,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.55036604
+        },
+        {
+          "text": "by",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1069,
+            "y": 1013,
+            "width": 144,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99001926
+        },
+        {
+          "text": "analysing",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1253,
+            "y": 1016,
+            "width": 364,
+            "height": 131,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93296903
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1707,
+            "y": 1034,
+            "width": 112,
+            "height": 77,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9896684
+        },
+        {
+          "text": "previous",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1907,
+            "y": 1049,
+            "width": 296,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95752776
+        },
+        {
+          "text": "weather",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2287,
+            "y": 1036,
+            "width": 303,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98276436
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2634,
+            "y": 1029,
+            "width": 179,
+            "height": 108,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96792704
+        },
+        {
+          "text": "We",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 159,
+            "y": 1216,
+            "width": 85,
+            "height": 40,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.76219404
+        },
+        {
+          "text": "can",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 306,
+            "y": 1190,
+            "width": 119,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.78202504
+        },
+        {
+          "text": "predict",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 530,
+            "y": 1181,
+            "width": 244,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.819248
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 876,
+            "y": 1176,
+            "width": 119,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9216294
+        },
+        {
+          "text": "pee",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1083,
+            "y": 1201,
+            "width": 107,
+            "height": 97,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7035277
+        },
+        {
+          "text": "pare",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1187,
+            "y": 1193,
+            "width": 144,
+            "height": 99,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94790053
+        },
+        {
+          "text": "for",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1420,
+            "y": 1180,
+            "width": 150,
+            "height": 98,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9868649
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1606,
+            "y": 1172,
+            "width": 117,
+            "height": 96,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98826563
+        },
+        {
+          "text": "up",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1804,
+            "y": 1233,
+            "width": 89,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93826157
+        },
+        {
+          "text": "comming",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1901,
+            "y": 1216,
+            "width": 354,
+            "height": 106,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97286123
+        },
+        {
+          "text": "weather",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2319,
+            "y": 1198,
+            "width": 311,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9742418
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2611,
+            "y": 1198,
+            "width": 56,
+            "height": 92,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.88618153
+        },
+        {
+          "text": "A",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2729,
+            "y": 1191,
+            "width": 68,
+            "height": 93,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9884933
+        },
+        {
+          "text": "•",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 141,
+            "y": 1365,
+            "width": 55,
+            "height": 138,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.34193024
+        },
+        {
+          "text": "Stark",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 176,
+            "y": 1365,
+            "width": 238,
+            "height": 140,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8160823
+        },
+        {
+          "text": "price",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 436,
+            "y": 1367,
+            "width": 217,
+            "height": 140,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94668734
+        },
+        {
+          "text": "prediction",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 738,
+            "y": 1371,
+            "width": 381,
+            "height": 142,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.89799577
+        },
+        {
+          "text": ":",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1172,
+            "y": 1376,
+            "width": 48,
+            "height": 138,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.62120324
+        },
+        {
+          "text": "by",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1277,
+            "y": 1377,
+            "width": 139,
+            "height": 139,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.987602
+        },
+        {
+          "text": "learning",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1481,
+            "y": 1379,
+            "width": 261,
+            "height": 141,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8684043
+        },
+        {
+          "text": "about",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1792,
+            "y": 1382,
+            "width": 235,
+            "height": 141,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9818799
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2094,
+            "y": 1386,
+            "width": 135,
+            "height": 139,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99120736
+        },
+        {
+          "text": "stock",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2296,
+            "y": 1388,
+            "width": 208,
+            "height": 140,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91509897
+        },
+        {
+          "text": "over",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 98,
+            "y": 1559,
+            "width": 187,
+            "height": 83,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.92381704
+        },
+        {
+          "text": "frame",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 284,
+            "y": 1549,
+            "width": 249,
+            "height": 85,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6037562
+        },
+        {
+          "text": "Can",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 872,
+            "y": 1603,
+            "width": 102,
+            "height": 31,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6377873
+        },
+        {
+          "text": "price",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2575,
+            "y": 1456,
+            "width": 200,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8744355
+        },
+        {
+          "text": "patter",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2806,
+            "y": 1435,
+            "width": 201,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98096234
+        },
+        {
+          "text": "predict",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1071,
+            "y": 1573,
+            "width": 275,
+            "height": 106,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.82943577
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1444,
+            "y": 1580,
+            "width": 162,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9916481
+        },
+        {
+          "text": "stock",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1701,
+            "y": 1584,
+            "width": 207,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91751933
+        },
+        {
+          "text": "price",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1998,
+            "y": 1589,
+            "width": 197,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9463164
+        },
+        {
+          "text": "in",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2287,
+            "y": 1594,
+            "width": 93,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9700222
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2427,
+            "y": 1596,
+            "width": 144,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9919691
+        },
+        {
+          "text": "future",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2589,
+            "y": 1599,
+            "width": 270,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98712677
+        },
+        {
+          "text": "we",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 683,
+            "y": 1590,
+            "width": 99,
+            "height": 41,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8122523
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 100,
+            "y": 1738,
+            "width": 172,
+            "height": 85,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9631164
+        },
+        {
+          "text": "Jion",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 386,
+            "y": 1765,
+            "width": 155,
+            "height": 74,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.44806418
+        },
+        {
+          "text": "into",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 633,
+            "y": 1718,
+            "width": 167,
+            "height": 96,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94007427
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 876,
+            "y": 1733,
+            "width": 147,
+            "height": 93,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99375373
+        },
+        {
+          "text": "market",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1065,
+            "y": 1744,
+            "width": 282,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9591139
+        },
+        {
+          "text": "26",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 81,
+            "y": 1952,
+            "width": 114,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.82436967
+        },
+        {
+          "text": "Structured",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 293,
+            "y": 1952,
+            "width": 431,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.90057826
+        },
+        {
+          "text": "Data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 834,
+            "y": 1952,
+            "width": 178,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96449935
+        },
+        {
+          "text": "all",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 280,
+            "y": 2113,
+            "width": 118,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98283434
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 439,
+            "y": 2115,
+            "width": 147,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99155617
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 668,
+            "y": 2117,
+            "width": 191,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94610256
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 931,
+            "y": 2120,
+            "width": 97,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6578313
+        },
+        {
+          "text": "labeled",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1065,
+            "y": 2121,
+            "width": 235,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9292578
+        },
+        {
+          "text": "on",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1460,
+            "y": 1770,
+            "width": 95,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9535654
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1617,
+            "y": 1770,
+            "width": 152,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98251605
+        },
+        {
+          "text": "right",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1792,
+            "y": 1770,
+            "width": 278,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9412916
+        },
+        {
+          "text": "time",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2168,
+            "y": 1770,
+            "width": 235,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8133735
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2398,
+            "y": 1770,
+            "width": 52,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97350675
+        },
+        {
+          "text": "all",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 266,
+            "y": 2244,
+            "width": 133,
+            "height": 140,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98806673
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 426,
+            "y": 2252,
+            "width": 174,
+            "height": 141,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97391075
+        },
+        {
+          "text": "have",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 673,
+            "y": 2263,
+            "width": 161,
+            "height": 141,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9898156
+        },
+        {
+          "text": "its",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 882,
+            "y": 2273,
+            "width": 139,
+            "height": 139,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96449673
+        },
+        {
+          "text": "corresponding",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1058,
+            "y": 2281,
+            "width": 505,
+            "height": 157,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9499617
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1601,
+            "y": 2306,
+            "width": 173,
+            "height": 142,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9414382
+        },
+        {
+          "text": "type",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1820,
+            "y": 2317,
+            "width": 200,
+            "height": 142,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99180216
+        },
+        {
+          "text": "ready",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 256,
+            "y": 2477,
+            "width": 241,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9759827
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 602,
+            "y": 2477,
+            "width": 103,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9923982
+        },
+        {
+          "text": "used",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 753,
+            "y": 2477,
+            "width": 184,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98369336
+        },
+        {
+          "text": "98",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1029,
+            "y": 2551,
+            "width": 91,
+            "height": 45,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.59452116
+        },
+        {
+          "text": "ML",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1217,
+            "y": 2512,
+            "width": 142,
+            "height": 76,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.89183474
+        },
+        {
+          "text": "model",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1419,
+            "y": 2521,
+            "width": 213,
+            "height": 80,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9288295
+        },
+        {
+          "text": "Semr",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 259,
+            "y": 2681,
+            "width": 224,
+            "height": 82,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.80786186
+        },
+        {
+          "text": "structured",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 535,
+            "y": 2677,
+            "width": 393,
+            "height": 83,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93581337
+        },
+        {
+          "text": "Data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1013,
+            "y": 2674,
+            "width": 176,
+            "height": 82,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.941771
+        },
+        {
+          "text": "all",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 254,
+            "y": 2823,
+            "width": 114,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99177265
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 399,
+            "y": 2829,
+            "width": 140,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9940451
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 604,
+            "y": 2837,
+            "width": 171,
+            "height": 123,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9253794
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 850,
+            "y": 2848,
+            "width": 99,
+            "height": 119,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.72658616
+        },
+        {
+          "text": "not",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 994,
+            "y": 2853,
+            "width": 150,
+            "height": 122,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97649556
+        },
+        {
+          "text": "categorized",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1197,
+            "y": 2861,
+            "width": 489,
+            "height": 135,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9360377
+        },
+        {
+          "text": "yet",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1720,
+            "y": 2883,
+            "width": 148,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99204284
+        },
+        {
+          "text": "still",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 233,
+            "y": 3061,
+            "width": 171,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8559998
+        },
+        {
+          "text": "have",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 473,
+            "y": 3055,
+            "width": 177,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9894968
+        },
+        {
+          "text": "null",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 686,
+            "y": 3051,
+            "width": 130,
+            "height": 86,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9441272
+        },
+        {
+          "text": "or",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 870,
+            "y": 3071,
+            "width": 109,
+            "height": 95,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9411721
+        },
+        {
+          "text": "missing",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 991,
+            "y": 3078,
+            "width": 240,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8899186
+        },
+        {
+          "text": "value",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1265,
+            "y": 3057,
+            "width": 189,
+            "height": 88,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8926313
+        },
+        {
+          "text": "not",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 250,
+            "y": 3176,
+            "width": 156,
+            "height": 160,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9548226
+        },
+        {
+          "text": "effrent",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 425,
+            "y": 3192,
+            "width": 382,
+            "height": 181,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9175531
+        },
+        {
+          "text": "for",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 826,
+            "y": 3228,
+            "width": 156,
+            "height": 160,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9922979
+        },
+        {
+          "text": "training",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1020,
+            "y": 3246,
+            "width": 376,
+            "height": 180,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7559023
+        },
+        {
+          "text": "yet",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1424,
+            "y": 3282,
+            "width": 179,
+            "height": 161,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.92936575
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1563,
+            "y": 3295,
+            "width": 67,
+            "height": 151,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.63006914
+        },
+        {
+          "text": "28.",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 59,
+            "y": 3491,
+            "width": 144,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8385888
+        },
+        {
+          "text": "Data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 229,
+            "y": 3494,
+            "width": 161,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.87130976
+        },
+        {
+          "text": "pre",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 431,
+            "y": 3498,
+            "width": 134,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98298997
+        },
+        {
+          "text": "processing",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 621,
+            "y": 3501,
+            "width": 369,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9693134
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1069,
+            "y": 3509,
+            "width": 58,
+            "height": 100,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.45121205
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1145,
+            "y": 3509,
+            "width": 131,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9285656
+        },
+        {
+          "text": "process",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1328,
+            "y": 3513,
+            "width": 238,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96932584
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1618,
+            "y": 3517,
+            "width": 103,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95045364
+        },
+        {
+          "text": "getting",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1765,
+            "y": 3520,
+            "width": 276,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9709106
+        },
+        {
+          "text": "rid",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2103,
+            "y": 3526,
+            "width": 109,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9748463
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2304,
+            "y": 3529,
+            "width": 100,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9869114
+        },
+        {
+          "text": "unusable",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2466,
+            "y": 3532,
+            "width": 324,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8636369
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 79,
+            "y": 3635,
+            "width": 163,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9679626
+        },
+        {
+          "text": "such",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 304,
+            "y": 3641,
+            "width": 158,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9804286
+        },
+        {
+          "text": "null",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 551,
+            "y": 3647,
+            "width": 133,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9566555
+        },
+        {
+          "text": "valere",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 714,
+            "y": 3650,
+            "width": 196,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.89070344
+        },
+        {
+          "text": ",",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 925,
+            "y": 3655,
+            "width": 45,
+            "height": 122,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.86824423
+        },
+        {
+          "text": "cleansing-",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1015,
+            "y": 3657,
+            "width": 382,
+            "height": 131,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.92100227
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1405,
+            "y": 3666,
+            "width": 135,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97021335
+        },
+        {
+          "text": "normalizing",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1606,
+            "y": 3671,
+            "width": 372,
+            "height": 131,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8561537
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2012,
+            "y": 3681,
+            "width": 138,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.984872
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2179,
+            "y": 3684,
+            "width": 168,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98513776
+        },
+        {
+          "text": "in",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2397,
+            "y": 3689,
+            "width": 86,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9937819
+        },
+        {
+          "text": "other",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2525,
+            "y": 3693,
+            "width": 188,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9896629
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 102,
+            "y": 3783,
+            "width": 121,
+            "height": 148,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9822282
+        },
+        {
+          "text": "make",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 265,
+            "y": 3790,
+            "width": 213,
+            "height": 153,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98935527
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 497,
+            "y": 3802,
+            "width": 173,
+            "height": 151,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.993375
+        },
+        {
+          "text": "model",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 706,
+            "y": 3813,
+            "width": 218,
+            "height": 152,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96598965
+        },
+        {
+          "text": "much",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 978,
+            "y": 3826,
+            "width": 207,
+            "height": 153,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.971282
+        },
+        {
+          "text": "more",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1227,
+            "y": 3839,
+            "width": 168,
+            "height": 151,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.85820556
+        },
+        {
+          "text": "efficient",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1420,
+            "y": 3849,
+            "width": 341,
+            "height": 159,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9868617
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1808,
+            "y": 3868,
+            "width": 144,
+            "height": 150,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9563401
+        },
+        {
+          "text": "for",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1943,
+            "y": 3876,
+            "width": 137,
+            "height": 148,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9923576
+        },
+        {
+          "text": "training",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2137,
+            "y": 3885,
+            "width": 400,
+            "height": 163,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91872483
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2531,
+            "y": 3905,
+            "width": 67,
+            "height": 145,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9193448
+        },
+        {
+          "text": "K",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 486,
+            "y": 4008,
+            "width": 84,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.64244545
+        },
+        {
+          "text": "-",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 558,
+            "y": 4010,
+            "width": 66,
+            "height": 119,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96365225
+        },
+        {
+          "text": "means",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 595,
+            "y": 4011,
+            "width": 224,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9576719
+        },
+        {
+          "text": "represent",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 903,
+            "y": 4022,
+            "width": 350,
+            "height": 130,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96754646
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1359,
+            "y": 4038,
+            "width": 131,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99378663
+        },
+        {
+          "text": "number",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1510,
+            "y": 4044,
+            "width": 271,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94678205
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1848,
+            "y": 4055,
+            "width": 120,
+            "height": 122,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9861208
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1980,
+            "y": 4060,
+            "width": 175,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99279046
+        },
+        {
+          "text": "point",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2231,
+            "y": 4069,
+            "width": 207,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96352607
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2437,
+            "y": 4076,
+            "width": 44,
+            "height": 118,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.918267
+        },
+        {
+          "text": "24.",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 71,
+            "y": 4203,
+            "width": 129,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7074275
+        },
+        {
+          "text": "challenges",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 217,
+            "y": 4204,
+            "width": 276,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96124005
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 547,
+            "y": 4208,
+            "width": 93,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96408653
+        },
+        {
+          "text": "ML",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 669,
+            "y": 4210,
+            "width": 144,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97295624
+        },
+        {
+          "text": ":",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 790,
+            "y": 4211,
+            "width": 51,
+            "height": 100,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7572057
+        },
+        {
+          "text": "Data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 890,
+            "y": 4212,
+            "width": 142,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.81960803
+        },
+        {
+          "text": "Collection",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1063,
+            "y": 4214,
+            "width": 304,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93769795
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1445,
+            "y": 4219,
+            "width": 139,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94980896
+        },
+        {
+          "text": "training",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1633,
+            "y": 4222,
+            "width": 348,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97688204
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2006,
+            "y": 4226,
+            "width": 179,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9739126
+        },
+        {
+          "text": "model",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2234,
+            "y": 4229,
+            "width": 212,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9293579
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2436,
+            "y": 4232,
+            "width": 42,
+            "height": 100,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.71429974
+        },
+        {
+          "text": "31",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 91,
+            "y": 4040,
+            "width": 98,
+            "height": 67,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.5449683
+        },
+        {
+          "text": "K",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 222,
+            "y": 4038,
+            "width": 76,
+            "height": 66,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.43137175
+        },
+        {
+          "text": "in",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 349,
+            "y": 4036,
+            "width": 97,
+            "height": 67,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9632013
+        },
+        {
+          "text": "K",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 490,
+            "y": 4034,
+            "width": 87,
+            "height": 66,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.5544214
+        },
+        {
+          "text": "-",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 555,
+            "y": 4033,
+            "width": 62,
+            "height": 66,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96247953
+        },
+        {
+          "text": "means",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 596,
+            "y": 4030,
+            "width": 217,
+            "height": 69,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98994005
+        }
+      ],
+      "ocr_confidence": 0.893826269359606,
+      "review_flags": [],
+      "error_code": null
+    }
+  ],
+  "answers": [
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q1",
+      "question_type": "multiple_choice",
+      "extracted_text": "9",
+      "normalized_text": "9",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.7645278,
+      "word_evidence": [
+        {
+          "text": "9",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 335,
+            "y": 1064,
+            "width": 115,
+            "height": 151,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7645278
+        }
+      ],
+      "segmentation_confidence": 0.75,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q2",
+      "question_type": "multiple_choice",
+      "extracted_text": "A",
+      "normalized_text": "A",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.98869383,
+      "word_evidence": [
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 334,
+            "y": 1349,
+            "width": 103,
+            "height": 99,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98869383
+        }
+      ],
+      "segmentation_confidence": 0.75,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q3",
+      "question_type": "multiple_choice",
+      "extracted_text": "DA",
+      "normalized_text": "DA",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.76194954,
+      "word_evidence": [
+        {
+          "text": "DA",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 323,
+            "y": 1674,
+            "width": 280,
+            "height": 113,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.76194954
+        }
+      ],
+      "segmentation_confidence": 0.554,
+      "review_flags": [
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q4",
+      "question_type": "multiple_choice",
+      "extracted_text": "A",
+      "normalized_text": "A",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.98325473,
+      "word_evidence": [
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 376,
+            "y": 1941,
+            "width": 115,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98325473
+        }
+      ],
+      "segmentation_confidence": 0.75,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q5",
+      "question_type": "multiple_choice",
+      "extracted_text": "A",
+      "normalized_text": "A",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.9678627,
+      "word_evidence": [
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 459,
+            "y": 2270,
+            "width": 91,
+            "height": 97,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9678627
+        }
+      ],
+      "segmentation_confidence": 0.75,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q6",
+      "question_type": "multiple_choice",
+      "extracted_text": "B",
+      "normalized_text": "B",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.9807198,
+      "word_evidence": [
+        {
+          "text": "B",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 360,
+            "y": 2497,
+            "width": 102,
+            "height": 130,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9807198
+        }
+      ],
+      "segmentation_confidence": 0.75,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q7",
+      "question_type": "multiple_choice",
+      "extracted_text": "- В",
+      "normalized_text": "- В",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.78661422,
+      "word_evidence": [
+        {
+          "text": "-",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 278,
+            "y": 2782,
+            "width": 20,
+            "height": 13,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91756
+        },
+        {
+          "text": "В",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 386,
+            "y": 2697,
+            "width": 82,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.65566844
+        }
+      ],
+      "segmentation_confidence": 0.686,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q8",
+      "question_type": "multiple_choice",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "segmentation_confidence": 0.0,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q9",
+      "question_type": "multiple_choice",
+      "extracted_text": "c",
+      "normalized_text": "c",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.7118071,
+      "word_evidence": [
+        {
+          "text": "9.c",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 142,
+            "y": 3296,
+            "width": 333,
+            "height": 177,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7118071
+        }
+      ],
+      "segmentation_confidence": 0.5,
+      "review_flags": [
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q10",
+      "question_type": "multiple_choice",
+      "extracted_text": "C\n11-8",
+      "normalized_text": "C 11-8",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.76590711,
+      "word_evidence": [
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 365,
+            "y": 3644,
+            "width": 74,
+            "height": 90,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.63816935
+        },
+        {
+          "text": "11-8",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 186,
+            "y": 3901,
+            "width": 251,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.89364487
+        }
+      ],
+      "segmentation_confidence": 0.75,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q11",
+      "question_type": "multiple_choice",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "segmentation_confidence": 0.0,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q12",
+      "question_type": "multiple_choice",
+      "extracted_text": "C\nB. D",
+      "normalized_text": "C B. D",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.86468237,
+      "word_evidence": [
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 372,
+            "y": 4118,
+            "width": 91,
+            "height": 96,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8262854
+        },
+        {
+          "text": "B.",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 165,
+            "y": 4442,
+            "width": 152,
+            "height": 129,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.79175377
+        },
+        {
+          "text": "D",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 367,
+            "y": 4438,
+            "width": 100,
+            "height": 128,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97600794
+        }
+      ],
+      "segmentation_confidence": 0.5,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q13",
+      "question_type": "multiple_choice",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "segmentation_confidence": 0.0,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q14",
+      "question_type": "multiple_choice",
+      "extracted_text": "- C",
+      "normalized_text": "- C",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.5803004,
+      "word_evidence": [
+        {
+          "text": "-",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 280,
+            "y": 4724,
+            "width": 85,
+            "height": 109,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6287584
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 410,
+            "y": 4718,
+            "width": 106,
+            "height": 109,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.5318424
+        }
+      ],
+      "segmentation_confidence": 0.5,
+      "review_flags": [
+        "low_ocr_confidence"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q15",
+      "question_type": "multiple_choice",
+      "extracted_text": "B",
+      "normalized_text": "B",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.6553325,
+      "word_evidence": [
+        {
+          "text": "B",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 450,
+            "y": 4939,
+            "width": 87,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6553325
+        }
+      ],
+      "segmentation_confidence": 0.75,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q16",
+      "question_type": "multiple_choice",
+      "extracted_text": "C",
+      "normalized_text": "C",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.7116556,
+      "word_evidence": [
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 426,
+            "y": 5230,
+            "width": 91,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7116556
+        }
+      ],
+      "segmentation_confidence": 0.739,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q17",
+      "question_type": "multiple_choice",
+      "extracted_text": "- A",
+      "normalized_text": "- A",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.824515825,
+      "word_evidence": [
+        {
+          "text": "-",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 313,
+            "y": 5438,
+            "width": 97,
+            "height": 138,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.71990365
+        },
+        {
+          "text": "A",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 426,
+            "y": 5441,
+            "width": 106,
+            "height": 138,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.929128
+        }
+      ],
+      "segmentation_confidence": 0.75,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q18",
+      "question_type": "multiple_choice",
+      "extracted_text": "C\nC",
+      "normalized_text": "C C",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.79499829,
+      "word_evidence": [
+        {
+          "text": "18.C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 120,
+            "y": 2975,
+            "width": 284,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.83130354
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 409,
+            "y": 5754,
+            "width": 92,
+            "height": 98,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.75869304
+        }
+      ],
+      "segmentation_confidence": 0.75,
+      "review_flags": [
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q19",
+      "question_type": "multiple_choice",
+      "extracted_text": "B",
+      "normalized_text": "B",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.95743203,
+      "word_evidence": [
+        {
+          "text": "B",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 417,
+            "y": 6055,
+            "width": 67,
+            "height": 92,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95743203
+        }
+      ],
+      "segmentation_confidence": 0.733,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q20",
+      "question_type": "multiple_choice",
+      "extracted_text": "जे C",
+      "normalized_text": "जे C",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.6660161,
+      "word_evidence": [
+        {
+          "text": "जे",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 408,
+            "y": 6328,
+            "width": 139,
+            "height": 118,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.66063803
+        },
+        {
+          "text": "C",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 587,
+            "y": 6344,
+            "width": 88,
+            "height": 113,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.67139417
+        }
+      ],
+      "segmentation_confidence": 0.75,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q21",
+      "question_type": "short_answer",
+      "extracted_text": "Supervised learning is when d · given model data are labeled .\nIt's being used to improve the accurrag of the ML based on the\nexisting imput . EX : Image , Text .",
+      "normalized_text": "Supervised learning is when d · given model data are labeled . It's being used to improve the accurrag of the ML based on the existing imput . EX : Image , Text .",
+      "page_start": 2,
+      "page_end": 2,
+      "ocr_confidence": 0.8548393926470588,
+      "word_evidence": [
+        {
+          "text": "Supervised",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 252,
+            "y": 213,
+            "width": 362,
+            "height": 113,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9678884
+        },
+        {
+          "text": "learning",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 688,
+            "y": 228,
+            "width": 272,
+            "height": 110,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9745099
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1068,
+            "y": 221,
+            "width": 50,
+            "height": 52,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6034484
+        },
+        {
+          "text": "when",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1209,
+            "y": 205,
+            "width": 155,
+            "height": 64,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96474797
+        },
+        {
+          "text": "d",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1464,
+            "y": 237,
+            "width": 41,
+            "height": 23,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.49446383
+        },
+        {
+          "text": "·",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1503,
+            "y": 232,
+            "width": 39,
+            "height": 66,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.25466567
+        },
+        {
+          "text": "given",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1533,
+            "y": 225,
+            "width": 201,
+            "height": 72,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9670697
+        },
+        {
+          "text": "model",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1815,
+            "y": 192,
+            "width": 204,
+            "height": 63,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97936696
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2101,
+            "y": 189,
+            "width": 139,
+            "height": 63,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99418855
+        },
+        {
+          "text": "are",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2370,
+            "y": 196,
+            "width": 105,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9714087
+        },
+        {
+          "text": "labeled",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2525,
+            "y": 191,
+            "width": 233,
+            "height": 75,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99004674
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2771,
+            "y": 190,
+            "width": 30,
+            "height": 71,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9035616
+        },
+        {
+          "text": "It's",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 136,
+            "y": 411,
+            "width": 193,
+            "height": 108,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9669326
+        },
+        {
+          "text": "being",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 403,
+            "y": 421,
+            "width": 175,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91728485
+        },
+        {
+          "text": "used",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 620,
+            "y": 428,
+            "width": 167,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99181926
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 857,
+            "y": 436,
+            "width": 75,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97146404
+        },
+        {
+          "text": "improve",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1005,
+            "y": 462,
+            "width": 234,
+            "height": 66,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.67218494
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1304,
+            "y": 441,
+            "width": 100,
+            "height": 75,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8341985
+        },
+        {
+          "text": "accurrag",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1481,
+            "y": 481,
+            "width": 279,
+            "height": 79,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.79264647
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1848,
+            "y": 444,
+            "width": 86,
+            "height": 72,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9781847
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2001,
+            "y": 440,
+            "width": 105,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9920576
+        },
+        {
+          "text": "ML",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2172,
+            "y": 437,
+            "width": 113,
+            "height": 72,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9798178
+        },
+        {
+          "text": "based",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2373,
+            "y": 432,
+            "width": 144,
+            "height": 74,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8933381
+        },
+        {
+          "text": "on",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2613,
+            "y": 480,
+            "width": 75,
+            "height": 31,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.74448496
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2745,
+            "y": 434,
+            "width": 113,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9813712
+        },
+        {
+          "text": "existing",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 127,
+            "y": 567,
+            "width": 329,
+            "height": 138,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8822021
+        },
+        {
+          "text": "imput",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 518,
+            "y": 585,
+            "width": 200,
+            "height": 132,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.74975467
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 696,
+            "y": 593,
+            "width": 67,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.35591793
+        },
+        {
+          "text": "EX",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 825,
+            "y": 599,
+            "width": 146,
+            "height": 129,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8617056
+        },
+        {
+          "text": ":",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 943,
+            "y": 604,
+            "width": 62,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8639479
+        },
+        {
+          "text": "Image",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1049,
+            "y": 608,
+            "width": 243,
+            "height": 134,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97363085
+        },
+        {
+          "text": ",",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1316,
+            "y": 620,
+            "width": 53,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8087416
+        },
+        {
+          "text": "Text",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1402,
+            "y": 624,
+            "width": 173,
+            "height": 130,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9528467
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1569,
+            "y": 632,
+            "width": 42,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.83464056
+        }
+      ],
+      "segmentation_confidence": 0.5,
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q22",
+      "question_type": "short_answer",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "segmentation_confidence": 0.0,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q23",
+      "question_type": "short_answer",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "segmentation_confidence": 0.0,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q24",
+      "question_type": "short_answer",
+      "extracted_text": "challenges of ML : Data Collection and training the model .",
+      "normalized_text": "challenges of ML : Data Collection and training the model .",
+      "page_start": 2,
+      "page_end": 2,
+      "ocr_confidence": 0.9051868854545455,
+      "word_evidence": [
+        {
+          "text": "challenges",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 217,
+            "y": 4204,
+            "width": 276,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96124005
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 547,
+            "y": 4208,
+            "width": 93,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96408653
+        },
+        {
+          "text": "ML",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 669,
+            "y": 4210,
+            "width": 144,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97295624
+        },
+        {
+          "text": ":",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 790,
+            "y": 4211,
+            "width": 51,
+            "height": 100,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7572057
+        },
+        {
+          "text": "Data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 890,
+            "y": 4212,
+            "width": 142,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.81960803
+        },
+        {
+          "text": "Collection",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1063,
+            "y": 4214,
+            "width": 304,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93769795
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1445,
+            "y": 4219,
+            "width": 139,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94980896
+        },
+        {
+          "text": "training",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1633,
+            "y": 4222,
+            "width": 348,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97688204
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2006,
+            "y": 4226,
+            "width": 179,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9739126
+        },
+        {
+          "text": "model",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2234,
+            "y": 4229,
+            "width": 212,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9293579
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2436,
+            "y": 4232,
+            "width": 42,
+            "height": 100,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.71429974
+        }
+      ],
+      "segmentation_confidence": 0.5,
+      "review_flags": [
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q25",
+      "question_type": "short_answer",
+      "extracted_text": "Two major applications of Data Science\nWeather forcasting : by analysing the previous weather data\nWe can predict and pee pare for the up comming weather . A\n• Stark price prediction : by learning about the stock price patter\nover frame we Can predict the stock price in the future\nand Jion into the market on the right time .",
+      "normalized_text": "Two major applications of Data Science Weather forcasting : by analysing the previous weather data We can predict and pee pare for the up comming weather . A • Stark price prediction : by learning about the stock price patter over frame we Can predict the stock price in the future and Jion into the market on the right time .",
+      "page_start": 2,
+      "page_end": 2,
+      "ocr_confidence": 0.8898900113114754,
+      "word_evidence": [
+        {
+          "text": "Two",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 298,
+            "y": 828,
+            "width": 150,
+            "height": 68,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96315396
+        },
+        {
+          "text": "major",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 514,
+            "y": 849,
+            "width": 205,
+            "height": 82,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9103408
+        },
+        {
+          "text": "applications",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 758,
+            "y": 813,
+            "width": 441,
+            "height": 115,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.942176
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1295,
+            "y": 826,
+            "width": 110,
+            "height": 106,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.916868
+        },
+        {
+          "text": "Data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1475,
+            "y": 830,
+            "width": 161,
+            "height": 108,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.89801836
+        },
+        {
+          "text": "Science",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1684,
+            "y": 835,
+            "width": 260,
+            "height": 110,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95297486
+        },
+        {
+          "text": "Weather",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 226,
+            "y": 994,
+            "width": 344,
+            "height": 130,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9351569
+        },
+        {
+          "text": "forcasting",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 595,
+            "y": 1002,
+            "width": 364,
+            "height": 131,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9181497
+        },
+        {
+          "text": ":",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 986,
+            "y": 1011,
+            "width": 64,
+            "height": 123,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.55036604
+        },
+        {
+          "text": "by",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1069,
+            "y": 1013,
+            "width": 144,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99001926
+        },
+        {
+          "text": "analysing",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1253,
+            "y": 1016,
+            "width": 364,
+            "height": 131,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93296903
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1707,
+            "y": 1034,
+            "width": 112,
+            "height": 77,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9896684
+        },
+        {
+          "text": "previous",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1907,
+            "y": 1049,
+            "width": 296,
+            "height": 111,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95752776
+        },
+        {
+          "text": "weather",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2287,
+            "y": 1036,
+            "width": 303,
+            "height": 112,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98276436
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2634,
+            "y": 1029,
+            "width": 179,
+            "height": 108,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96792704
+        },
+        {
+          "text": "We",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 159,
+            "y": 1216,
+            "width": 85,
+            "height": 40,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.76219404
+        },
+        {
+          "text": "can",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 306,
+            "y": 1190,
+            "width": 119,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.78202504
+        },
+        {
+          "text": "predict",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 530,
+            "y": 1181,
+            "width": 244,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.819248
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 876,
+            "y": 1176,
+            "width": 119,
+            "height": 91,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9216294
+        },
+        {
+          "text": "pee",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1083,
+            "y": 1201,
+            "width": 107,
+            "height": 97,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7035277
+        },
+        {
+          "text": "pare",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1187,
+            "y": 1193,
+            "width": 144,
+            "height": 99,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94790053
+        },
+        {
+          "text": "for",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1420,
+            "y": 1180,
+            "width": 150,
+            "height": 98,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9868649
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1606,
+            "y": 1172,
+            "width": 117,
+            "height": 96,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98826563
+        },
+        {
+          "text": "up",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1804,
+            "y": 1233,
+            "width": 89,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93826157
+        },
+        {
+          "text": "comming",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1901,
+            "y": 1216,
+            "width": 354,
+            "height": 106,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97286123
+        },
+        {
+          "text": "weather",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2319,
+            "y": 1198,
+            "width": 311,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9742418
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2611,
+            "y": 1198,
+            "width": 56,
+            "height": 92,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.88618153
+        },
+        {
+          "text": "A",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2729,
+            "y": 1191,
+            "width": 68,
+            "height": 93,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9884933
+        },
+        {
+          "text": "•",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 141,
+            "y": 1365,
+            "width": 55,
+            "height": 138,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.34193024
+        },
+        {
+          "text": "Stark",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 176,
+            "y": 1365,
+            "width": 238,
+            "height": 140,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8160823
+        },
+        {
+          "text": "price",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 436,
+            "y": 1367,
+            "width": 217,
+            "height": 140,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94668734
+        },
+        {
+          "text": "prediction",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 738,
+            "y": 1371,
+            "width": 381,
+            "height": 142,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.89799577
+        },
+        {
+          "text": ":",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1172,
+            "y": 1376,
+            "width": 48,
+            "height": 138,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.62120324
+        },
+        {
+          "text": "by",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1277,
+            "y": 1377,
+            "width": 139,
+            "height": 139,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.987602
+        },
+        {
+          "text": "learning",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1481,
+            "y": 1379,
+            "width": 261,
+            "height": 141,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8684043
+        },
+        {
+          "text": "about",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1792,
+            "y": 1382,
+            "width": 235,
+            "height": 141,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9818799
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2094,
+            "y": 1386,
+            "width": 135,
+            "height": 139,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99120736
+        },
+        {
+          "text": "stock",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2296,
+            "y": 1388,
+            "width": 208,
+            "height": 140,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91509897
+        },
+        {
+          "text": "price",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2575,
+            "y": 1456,
+            "width": 200,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8744355
+        },
+        {
+          "text": "patter",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2806,
+            "y": 1435,
+            "width": 201,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98096234
+        },
+        {
+          "text": "over",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 98,
+            "y": 1559,
+            "width": 187,
+            "height": 83,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.92381704
+        },
+        {
+          "text": "frame",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 284,
+            "y": 1549,
+            "width": 249,
+            "height": 85,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6037562
+        },
+        {
+          "text": "we",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 683,
+            "y": 1590,
+            "width": 99,
+            "height": 41,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8122523
+        },
+        {
+          "text": "Can",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 872,
+            "y": 1603,
+            "width": 102,
+            "height": 31,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6377873
+        },
+        {
+          "text": "predict",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1071,
+            "y": 1573,
+            "width": 275,
+            "height": 106,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.82943577
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1444,
+            "y": 1580,
+            "width": 162,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9916481
+        },
+        {
+          "text": "stock",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1701,
+            "y": 1584,
+            "width": 207,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91751933
+        },
+        {
+          "text": "price",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1998,
+            "y": 1589,
+            "width": 197,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9463164
+        },
+        {
+          "text": "in",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2287,
+            "y": 1594,
+            "width": 93,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9700222
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2427,
+            "y": 1596,
+            "width": 144,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9919691
+        },
+        {
+          "text": "future",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2589,
+            "y": 1599,
+            "width": 270,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98712677
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 100,
+            "y": 1738,
+            "width": 172,
+            "height": 85,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9631164
+        },
+        {
+          "text": "Jion",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 386,
+            "y": 1765,
+            "width": 155,
+            "height": 74,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.44806418
+        },
+        {
+          "text": "into",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 633,
+            "y": 1718,
+            "width": 167,
+            "height": 96,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94007427
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 876,
+            "y": 1733,
+            "width": 147,
+            "height": 93,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99375373
+        },
+        {
+          "text": "market",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1065,
+            "y": 1744,
+            "width": 282,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9591139
+        },
+        {
+          "text": "on",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1460,
+            "y": 1770,
+            "width": 95,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9535654
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1617,
+            "y": 1770,
+            "width": 152,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98251605
+        },
+        {
+          "text": "right",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1792,
+            "y": 1770,
+            "width": 278,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9412916
+        },
+        {
+          "text": "time",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2168,
+            "y": 1770,
+            "width": 235,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8133735
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2398,
+            "y": 1770,
+            "width": 52,
+            "height": 117,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97350675
+        }
+      ],
+      "segmentation_confidence": 0.5,
+      "review_flags": [
+        "possible_ocr_error"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q26",
+      "question_type": "short_answer",
+      "extracted_text": "Structured Data\nall the data is labeled\nall data have its corresponding data type\nready to used 98 ML model\nSemr structured Data\nall the data is not categorized yet\nstill have null or missing value\nnot effrent for training yet .",
+      "normalized_text": "Structured Data all the data is labeled all data have its corresponding data type ready to used 98 ML model Semr structured Data all the data is not categorized yet still have null or missing value not effrent for training yet .",
+      "page_start": 2,
+      "page_end": 2,
+      "ocr_confidence": 0.9157279414285714,
+      "word_evidence": [
+        {
+          "text": "Structured",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 293,
+            "y": 1952,
+            "width": 431,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.90057826
+        },
+        {
+          "text": "Data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 834,
+            "y": 1952,
+            "width": 178,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96449935
+        },
+        {
+          "text": "all",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 280,
+            "y": 2113,
+            "width": 118,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98283434
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 439,
+            "y": 2115,
+            "width": 147,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99155617
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 668,
+            "y": 2117,
+            "width": 191,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94610256
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 931,
+            "y": 2120,
+            "width": 97,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6578313
+        },
+        {
+          "text": "labeled",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1065,
+            "y": 2121,
+            "width": 235,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9292578
+        },
+        {
+          "text": "all",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 266,
+            "y": 2244,
+            "width": 133,
+            "height": 140,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98806673
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 426,
+            "y": 2252,
+            "width": 174,
+            "height": 141,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97391075
+        },
+        {
+          "text": "have",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 673,
+            "y": 2263,
+            "width": 161,
+            "height": 141,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9898156
+        },
+        {
+          "text": "its",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 882,
+            "y": 2273,
+            "width": 139,
+            "height": 139,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96449673
+        },
+        {
+          "text": "corresponding",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1058,
+            "y": 2281,
+            "width": 505,
+            "height": 157,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9499617
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1601,
+            "y": 2306,
+            "width": 173,
+            "height": 142,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9414382
+        },
+        {
+          "text": "type",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1820,
+            "y": 2317,
+            "width": 200,
+            "height": 142,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99180216
+        },
+        {
+          "text": "ready",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 256,
+            "y": 2477,
+            "width": 241,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9759827
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 602,
+            "y": 2477,
+            "width": 103,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9923982
+        },
+        {
+          "text": "used",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 753,
+            "y": 2477,
+            "width": 184,
+            "height": 107,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98369336
+        },
+        {
+          "text": "98",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1029,
+            "y": 2551,
+            "width": 91,
+            "height": 45,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.59452116
+        },
+        {
+          "text": "ML",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1217,
+            "y": 2512,
+            "width": 142,
+            "height": 76,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.89183474
+        },
+        {
+          "text": "model",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1419,
+            "y": 2521,
+            "width": 213,
+            "height": 80,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9288295
+        },
+        {
+          "text": "Semr",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 259,
+            "y": 2681,
+            "width": 224,
+            "height": 82,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.80786186
+        },
+        {
+          "text": "structured",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 535,
+            "y": 2677,
+            "width": 393,
+            "height": 83,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.93581337
+        },
+        {
+          "text": "Data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1013,
+            "y": 2674,
+            "width": 176,
+            "height": 82,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.941771
+        },
+        {
+          "text": "all",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 254,
+            "y": 2823,
+            "width": 114,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99177265
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 399,
+            "y": 2829,
+            "width": 140,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9940451
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 604,
+            "y": 2837,
+            "width": 171,
+            "height": 123,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9253794
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 850,
+            "y": 2848,
+            "width": 99,
+            "height": 119,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.72658616
+        },
+        {
+          "text": "not",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 994,
+            "y": 2853,
+            "width": 150,
+            "height": 122,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97649556
+        },
+        {
+          "text": "categorized",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1197,
+            "y": 2861,
+            "width": 489,
+            "height": 135,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9360377
+        },
+        {
+          "text": "yet",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1720,
+            "y": 2883,
+            "width": 148,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99204284
+        },
+        {
+          "text": "still",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 233,
+            "y": 3061,
+            "width": 171,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8559998
+        },
+        {
+          "text": "have",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 473,
+            "y": 3055,
+            "width": 177,
+            "height": 87,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9894968
+        },
+        {
+          "text": "null",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 686,
+            "y": 3051,
+            "width": 130,
+            "height": 86,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9441272
+        },
+        {
+          "text": "or",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 870,
+            "y": 3071,
+            "width": 109,
+            "height": 95,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9411721
+        },
+        {
+          "text": "missing",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 991,
+            "y": 3078,
+            "width": 240,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8899186
+        },
+        {
+          "text": "value",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1265,
+            "y": 3057,
+            "width": 189,
+            "height": 88,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8926313
+        },
+        {
+          "text": "not",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 250,
+            "y": 3176,
+            "width": 156,
+            "height": 160,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9548226
+        },
+        {
+          "text": "effrent",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 425,
+            "y": 3192,
+            "width": 382,
+            "height": 181,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9175531
+        },
+        {
+          "text": "for",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 826,
+            "y": 3228,
+            "width": 156,
+            "height": 160,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9922979
+        },
+        {
+          "text": "training",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1020,
+            "y": 3246,
+            "width": 376,
+            "height": 180,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7559023
+        },
+        {
+          "text": "yet",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1424,
+            "y": 3282,
+            "width": 179,
+            "height": 161,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.92936575
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1563,
+            "y": 3295,
+            "width": 67,
+            "height": 151,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.63006914
+        }
+      ],
+      "segmentation_confidence": 0.75,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q27",
+      "question_type": "short_answer",
+      "extracted_text": "Dal·lier detection is the process of separating . odd thidata in order to\nI Drove the accuvacu of model and decrease the 14merand scale of later",
+      "normalized_text": "Dal·lier detection is the process of separating . odd thidata in order to I Drove the accuvacu of model and decrease the 14merand scale of later",
+      "page_start": 1,
+      "page_end": 1,
+      "ocr_confidence": 0.8148967807692308,
+      "word_evidence": [
+        {
+          "text": "Dal·lier",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 404,
+            "y": 6628,
+            "width": 397,
+            "height": 164,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7828962
+        },
+        {
+          "text": "detection",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 838,
+            "y": 6624,
+            "width": 407,
+            "height": 166,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96482325
+        },
+        {
+          "text": "is",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 1329,
+            "y": 6622,
+            "width": 114,
+            "height": 164,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6862091
+        },
+        {
+          "text": "the",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 1494,
+            "y": 6621,
+            "width": 185,
+            "height": 165,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9818704
+        },
+        {
+          "text": "process",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 1682,
+            "y": 6618,
+            "width": 344,
+            "height": 167,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9759598
+        },
+        {
+          "text": "of",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2067,
+            "y": 6617,
+            "width": 149,
+            "height": 164,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9751656
+        },
+        {
+          "text": "separating",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2241,
+            "y": 6614,
+            "width": 464,
+            "height": 167,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.90957105
+        },
+        {
+          "text": ".",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2689,
+            "y": 6614,
+            "width": 66,
+            "height": 163,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.4558839
+        },
+        {
+          "text": "odd",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2844,
+            "y": 6612,
+            "width": 187,
+            "height": 163,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.83119583
+        },
+        {
+          "text": "thidata",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 3106,
+            "y": 6608,
+            "width": 401,
+            "height": 166,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.89690965
+        },
+        {
+          "text": "in",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 3631,
+            "y": 6606,
+            "width": 133,
+            "height": 164,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95606875
+        },
+        {
+          "text": "order",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 3812,
+            "y": 6604,
+            "width": 332,
+            "height": 165,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.92955077
+        },
+        {
+          "text": "to",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 4239,
+            "y": 6601,
+            "width": 146,
+            "height": 165,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99203897
+        },
+        {
+          "text": "I",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 405,
+            "y": 6865,
+            "width": 50,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.38231525
+        },
+        {
+          "text": "Drove",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 563,
+            "y": 6846,
+            "width": 238,
+            "height": 84,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6355167
+        },
+        {
+          "text": "the",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 893,
+            "y": 6835,
+            "width": 148,
+            "height": 77,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9812607
+        },
+        {
+          "text": "accuvacu",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 1155,
+            "y": 6854,
+            "width": 391,
+            "height": 62,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.6530705
+        },
+        {
+          "text": "of",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 1701,
+            "y": 6821,
+            "width": 134,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9868542
+        },
+        {
+          "text": "model",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 1895,
+            "y": 6820,
+            "width": 284,
+            "height": 94,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95013595
+        },
+        {
+          "text": "and",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2266,
+            "y": 6817,
+            "width": 179,
+            "height": 95,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97738117
+        },
+        {
+          "text": "decrease",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 2485,
+            "y": 6817,
+            "width": 434,
+            "height": 95,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.77903956
+        },
+        {
+          "text": "the",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 3001,
+            "y": 6816,
+            "width": 127,
+            "height": 92,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99019516
+        },
+        {
+          "text": "14merand",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 3197,
+            "y": 6882,
+            "width": 509,
+            "height": 32,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.38719466
+        },
+        {
+          "text": "scale",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 3809,
+            "y": 6835,
+            "width": 259,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.7998776
+        },
+        {
+          "text": "of",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 4112,
+            "y": 6835,
+            "width": 132,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8309369
+        },
+        {
+          "text": "later",
+          "page_number": 1,
+          "bounding_box": {
+            "x": 4296,
+            "y": 6835,
+            "width": 186,
+            "height": 73,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.49539468
+        }
+      ],
+      "segmentation_confidence": 0.5,
+      "review_flags": [
+        "possible_ocr_error",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q28",
+      "question_type": "short_answer",
+      "extracted_text": "Data pre processing is the process of getting rid of unusable\ndata such null valere , cleansing- and normalizing the data in other\nto make the model much more efficient of for training .",
+      "normalized_text": "Data pre processing is the process of getting rid of unusable data such null valere , cleansing- and normalizing the data in other to make the model much more efficient of for training .",
+      "page_start": 2,
+      "page_end": 2,
+      "ocr_confidence": 0.9358340711764705,
+      "word_evidence": [
+        {
+          "text": "Data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 229,
+            "y": 3494,
+            "width": 161,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.87130976
+        },
+        {
+          "text": "pre",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 431,
+            "y": 3498,
+            "width": 134,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98298997
+        },
+        {
+          "text": "processing",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 621,
+            "y": 3501,
+            "width": 369,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9693134
+        },
+        {
+          "text": "is",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1069,
+            "y": 3509,
+            "width": 58,
+            "height": 100,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.45121205
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1145,
+            "y": 3509,
+            "width": 131,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9285656
+        },
+        {
+          "text": "process",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1328,
+            "y": 3513,
+            "width": 238,
+            "height": 103,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96932584
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1618,
+            "y": 3517,
+            "width": 103,
+            "height": 102,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.95045364
+        },
+        {
+          "text": "getting",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1765,
+            "y": 3520,
+            "width": 276,
+            "height": 105,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9709106
+        },
+        {
+          "text": "rid",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2103,
+            "y": 3526,
+            "width": 109,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9748463
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2304,
+            "y": 3529,
+            "width": 100,
+            "height": 101,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9869114
+        },
+        {
+          "text": "unusable",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2466,
+            "y": 3532,
+            "width": 324,
+            "height": 104,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8636369
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 79,
+            "y": 3635,
+            "width": 163,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9679626
+        },
+        {
+          "text": "such",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 304,
+            "y": 3641,
+            "width": 158,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9804286
+        },
+        {
+          "text": "null",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 551,
+            "y": 3647,
+            "width": 133,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9566555
+        },
+        {
+          "text": "valere",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 714,
+            "y": 3650,
+            "width": 196,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.89070344
+        },
+        {
+          "text": ",",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 925,
+            "y": 3655,
+            "width": 45,
+            "height": 122,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.86824423
+        },
+        {
+          "text": "cleansing-",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1015,
+            "y": 3657,
+            "width": 382,
+            "height": 131,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.92100227
+        },
+        {
+          "text": "and",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1405,
+            "y": 3666,
+            "width": 135,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.97021335
+        },
+        {
+          "text": "normalizing",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1606,
+            "y": 3671,
+            "width": 372,
+            "height": 131,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.8561537
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2012,
+            "y": 3681,
+            "width": 138,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.984872
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2179,
+            "y": 3684,
+            "width": 168,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98513776
+        },
+        {
+          "text": "in",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2397,
+            "y": 3689,
+            "width": 86,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9937819
+        },
+        {
+          "text": "other",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2525,
+            "y": 3693,
+            "width": 188,
+            "height": 125,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9896629
+        },
+        {
+          "text": "to",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 102,
+            "y": 3783,
+            "width": 121,
+            "height": 148,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9822282
+        },
+        {
+          "text": "make",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 265,
+            "y": 3790,
+            "width": 213,
+            "height": 153,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98935527
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 497,
+            "y": 3802,
+            "width": 173,
+            "height": 151,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.993375
+        },
+        {
+          "text": "model",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 706,
+            "y": 3813,
+            "width": 218,
+            "height": 152,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96598965
+        },
+        {
+          "text": "much",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 978,
+            "y": 3826,
+            "width": 207,
+            "height": 153,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.971282
+        },
+        {
+          "text": "more",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1227,
+            "y": 3839,
+            "width": 168,
+            "height": 151,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.85820556
+        },
+        {
+          "text": "efficient",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1420,
+            "y": 3849,
+            "width": 341,
+            "height": 159,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9868617
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1808,
+            "y": 3868,
+            "width": 144,
+            "height": 150,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9563401
+        },
+        {
+          "text": "for",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1943,
+            "y": 3876,
+            "width": 137,
+            "height": 148,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9923576
+        },
+        {
+          "text": "training",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2137,
+            "y": 3885,
+            "width": 400,
+            "height": 163,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.91872483
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2531,
+            "y": 3905,
+            "width": 67,
+            "height": 145,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9193448
+        }
+      ],
+      "segmentation_confidence": 0.5,
+      "review_flags": [],
+      "processing_status": "complete"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q29",
+      "question_type": "short_answer",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "segmentation_confidence": 0.0,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q30",
+      "question_type": "short_answer",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "segmentation_confidence": 0.0,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q31",
+      "question_type": "short_answer",
+      "extracted_text": "K in K K - - means means represent the number of data point .",
+      "normalized_text": "K in K K - - means means represent the number of data point .",
+      "page_start": 2,
+      "page_end": 2,
+      "ocr_confidence": 0.8822668733333333,
+      "word_evidence": [
+        {
+          "text": "K",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 222,
+            "y": 4038,
+            "width": 76,
+            "height": 66,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.43137175
+        },
+        {
+          "text": "in",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 349,
+            "y": 4036,
+            "width": 97,
+            "height": 67,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9632013
+        },
+        {
+          "text": "K",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 486,
+            "y": 4008,
+            "width": 84,
+            "height": 120,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.64244545
+        },
+        {
+          "text": "K",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 490,
+            "y": 4034,
+            "width": 87,
+            "height": 66,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.5544214
+        },
+        {
+          "text": "-",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 555,
+            "y": 4033,
+            "width": 62,
+            "height": 66,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96247953
+        },
+        {
+          "text": "-",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 558,
+            "y": 4010,
+            "width": 66,
+            "height": 119,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96365225
+        },
+        {
+          "text": "means",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 595,
+            "y": 4011,
+            "width": 224,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9576719
+        },
+        {
+          "text": "means",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 596,
+            "y": 4030,
+            "width": 217,
+            "height": 69,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.98994005
+        },
+        {
+          "text": "represent",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 903,
+            "y": 4022,
+            "width": 350,
+            "height": 130,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96754646
+        },
+        {
+          "text": "the",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1359,
+            "y": 4038,
+            "width": 131,
+            "height": 121,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99378663
+        },
+        {
+          "text": "number",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1510,
+            "y": 4044,
+            "width": 271,
+            "height": 126,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.94678205
+        },
+        {
+          "text": "of",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1848,
+            "y": 4055,
+            "width": 120,
+            "height": 122,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.9861208
+        },
+        {
+          "text": "data",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 1980,
+            "y": 4060,
+            "width": 175,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.99279046
+        },
+        {
+          "text": "point",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2231,
+            "y": 4069,
+            "width": 207,
+            "height": 124,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.96352607
+        },
+        {
+          "text": ".",
+          "page_number": 2,
+          "bounding_box": {
+            "x": 2437,
+            "y": 4076,
+            "width": 44,
+            "height": 118,
+            "coordinate_space": "pixel"
+          },
+          "confidence": 0.918267
+        }
+      ],
+      "segmentation_confidence": 0.5,
+      "review_flags": [
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "needs_review"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q32",
+      "question_type": "short_answer",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "segmentation_confidence": 0.0,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q33",
+      "question_type": "short_answer",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "segmentation_confidence": 0.0,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q34",
+      "question_type": "short_answer",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "segmentation_confidence": 0.0,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    },
+    {
+      "student_id": "Student_26",
+      "source_document_id": "Student_26",
+      "question_id": "Q35",
+      "question_type": "short_answer",
+      "extracted_text": "",
+      "normalized_text": "",
+      "page_start": null,
+      "page_end": null,
+      "ocr_confidence": null,
+      "word_evidence": [],
+      "segmentation_confidence": 0.0,
+      "review_flags": [
+        "missing_answer",
+        "uncertain_question_boundary"
+      ],
+      "processing_status": "missing"
+    }
+  ],
+  "processing_status": "needs_review",
+  "error_codes": []
+}

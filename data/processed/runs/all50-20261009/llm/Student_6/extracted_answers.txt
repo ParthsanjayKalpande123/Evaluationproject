@@ -1,0 +1,35 @@
+Q1 - [MISSING — REVIEW REQUIRED]
+Q2 - C
+Q3 - C J ८
+Q4 - Semi - stuctured data is the combination of structured data and uristructured data which is need to do the data preprocessing proces to be able for machine to understand it .
+Q5 - B
+Q6 - B
+Q7 - B
+Q8 - C
+Q9 - A
+Q10 - B = B ال
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - C
+Q13 - B
+Q14 - C
+Q15 - B
+Q16 - C
+Q17 - A
+Q18 - C
+Q19 - B
+Q20 - C 3/3
+Q21 - Supervised learning is a method of machine learning algorithm that provide dependence input as well as correct the independence output for predictio the result in m a dataset . it amo 1 to find the mapping function to map the dependence variable ( x ) with independence variable ( y ) .
+Q22 - [MISSING — REVIEW REQUIRED]
+Q23 - [MISSING — REVIEW REQUIRED]
+Q24 - Challenge of machine leaming . Most of the cata are raw 50 it is difficult and take time for machine to learn Select algorithm - it is very complex complex to to study study the large comount of data and hard to Λ
+Q25 - Application of data science - Transportation - Financial - Health Banking .
+Q26 - -- structured data is the data that is predefined in dataset that can be understand by machine .
+Q27 - ше can find out the outlier in the data by compare all the data , and the outlier is the abnormal data compare to the other data in the dataset . 1/3
+Q28 - Data preprocessing is the process to make raw data to become a data set that can understand by machine
+Q29 - [MISSING — REVIEW REQUIRED]
+Q30 - The continuous attributes are discretized by changing to interdal form . 2/3 ↓ D
+Q31 - K in k - means algorithm is the number of predefind cluster that need to be use in the proccess .
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - 10.45 P. ) : Good classification , all the data are separate P.2 : Bad classification : the are some clada lett . P.3 : Bad classification Because the space between the boundary line is small .
+Q35 - [MISSING — REVIEW REQUIRED]

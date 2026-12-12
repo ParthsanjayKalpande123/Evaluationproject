@@ -1,0 +1,35 @@
+Q1 - A
+Q2 - , 1
+Q3 - 3 , A J C
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - , C.
+Q6 - , B
+Q7 - , B
+Q8 - , C
+Q9 - , C
+Q10 - , , B
+Q11 - , B
+Q12 - , C
+Q13 - , B
+Q14 - , C
+Q15 - , D
+Q16 - C
+Q17 - , A
+Q18 - C
+Q19 - , B 20C 3/3
+Q20 - [MISSING — REVIEW REQUIRED]
+Q21 - [MISSING — REVIEW REQUIRED]
+Q22 - , on model M1 , we got 99 % accuracy for trainning dataset but with testing data it provice @ only 3.0 % 50 te it's mean this model is accuracy for training and for for testing testing dataset dataset is may have hall valu or any outlier data .
+Q23 - , Regression analysis analysis is the way to anlyson the predict outcome of resute after we made Regression .
+Q24 - Supervised Learing is machine Learing that need to take Lable data , they are take variable ( f to as as the the input input and and return as the target . + wo Challenges of Machine Leaving - Follow the Pattern or Follow rule and we need to test the output Value with acture vale if the our actule value is big and large it's Consume a lot of cost and resu resource one machine learing algorithm is supprot Only Specal Problem if we face differient issue we need to use andother algorithmy
+Q25 - , two two major application of data Science Face recondition Language recondition
+Q26 - ) Structured data is the date that have well- Structur or well Formate , on the other hand the semi - structured is the data that not well - struct yet , it's still have other Formate exist on data .
+Q27 - , in other to Find Outlier in data : we have serveral methods but one approche to Find outlier is to use cross - validation .
+Q28 - Data pre - processing : is the Process to Validate date to make sure that Processing is clean , orangize , does't have num value and data Before well formate in other to traine in to movie . 1/3 Th
+Q29 - , why data normalization is required required in in K K - - NN NN , , Because Because in K - NN is the Machi ne learing to Fine the near close of difference class withe the distance , while the reormalization is the way to Fine the output as 0 or 1 So that we Com use normalization K - NN to Support normalization to Fine the out put
+Q30 - continuous attributes are discretized by using the step time we Can have continous So that att ribtes .
+Q31 - , Kin K - means algorithm is the number of time that we fine the Mean vales in K - means . 2/3 3/4 ( 26
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

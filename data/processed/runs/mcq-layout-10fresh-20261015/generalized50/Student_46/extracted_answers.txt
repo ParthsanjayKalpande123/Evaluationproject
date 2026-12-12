@@ -1,0 +1,35 @@
+Q1 - D i arwall dood amon of local CT
+Q2 - C 18. C
+Q3 - A
+Q4 - C
+Q5 - B
+Q6 - A
+Q7 - A
+Q8 - C
+Q9 - D
+Q10 - B
+Q11 - B
+Q12 - C
+Q13 - B
+Q14 - C 0722
+Q15 - D
+Q16 - C
+Q17 - B a falacton CI Answer по
+Q18 - [MISSING — REVIEW REQUIRED]
+Q19 - B
+Q20 - C of
+Q21 - Supervised marchine learning iS an algorithm that was trained on label Data and try to predict the label of new input .
+Q22 - M1 model seem to have good accuracy with training Data but It has low accuracy with testing data , we Can Say Sny that this model is overfitting , we need to do Something to make it more generalize .
+Q23 - [MISSING — REVIEW REQUIRED]
+Q24 - two Challenges of machine learning algorithmn - Accuracy : The model need to perform well - Resource : Computation Resoure needed to make abetter OA model Data : We need to collect proper @ata in order to make Our model better .
+Q25 - . two major application of Data Science T House price prediction ( Regression ) → Bad news classification ( classification )
+Q26 - . Difference between Structure and Semi - Structured Data . structured Data : it is properly Store in a specific Pormat like table → Semi- Structured : Data was stored in Json or xml .
+Q27 - To Find outlier in Dataset their are mutiple technique T plot Data in Scatter plot → plot Data in Box plot → See the Distribution of the Data .
+Q28 - Regression analysis TS a technique that we use to find The relationship between feature . . Data pre - processing is a technique 05 Step in order to process and transform the Decta before fitting it to a machine learning calgorithm .
+Q29 - in KNN Data need to be normalize because KNN it ucalculate the distance between data point and classify the Data point into Specific class base on it neighbour , if we don't normalize Data the model will bias & to a Specific Reature .
+Q30 - We Can discretized the Continuous attribute by set the range of each cluess , Example : Age : 5-10 ( kids ) ( 10-18 ) adult
+Q31 - K is the number of Centroid or cluster in K.means .
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - Gradient descent is an hyperparameter tuning techEnga bar OT technique that used used in machine learning that try to optimized the cost by adjusting the weight . tela
+Q34 - Comment on sum classifer → the First model seem to have a good performane because it is properly Classify the Data and the distane between boudary line is large enough → The Second model performe not well because it missed classified the class the data not property was overlap withe the boundary line . T The Third model Seem Seem to to be be over overfitting because The distance between the boundary line is small .
+Q35 - Radial Basic function 13 SVM . work by Calculate The Distance between boundary to point and it's respetive class . fo ed

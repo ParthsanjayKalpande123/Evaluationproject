@@ -1,0 +1,35 @@
+Q1 - of 1 . , D of 11
+Q2 - , C
+Q3 - , A J A of 1
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - , B
+Q6 - , C
+Q7 - B
+Q8 - [MISSING — REVIEW REQUIRED]
+Q9 - [MISSING — REVIEW REQUIRED]
+Q10 - , B
+Q11 - , B
+Q12 - C
+Q13 - [MISSING — REVIEW REQUIRED]
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - , B
+Q16 - , B
+Q17 - , B
+Q18 - , C
+Q19 - , B
+Q20 - , C
+Q21 - , Supervised learning is one of machine learning technique that let the model train with label data .
+Q22 - ૧ , . Model ML is overfitting because this model give higher accuracy only on train data but fail in test data .
+Q23 - , Regression analysis is an analyze of regression problem which is the continouse value .
+Q24 - , Elucidate 2 challenge of mudhine learning : - large amount of data ; this will cost more even time and space memor ; " " Unclean data : dirty data will make accuracy low or fail to
+Q25 - , two major application of data science : predict out put . Self - driving car . Stock price prediction .
+Q26 - , Structured data : is a well organize data such as CSV file . Unstructured data is an unorganize datal such as Json file .
+Q27 - , We can find out the outlier in the data by calculating the Standard deviation which if the data that has 3 times of Standard deviation is out or less than that compare from mean it count as outliers .
+Q28 - , Data pre - processing is a step of data andyze that are include cleaning data , hovedling missing value , transform cat , and splitting data . M
+Q29 - , The reason that normalization is required in K - NN is because KNN is a lazy algorithm that will use to store the train data and it the will take more time to train if it not transforming .
+Q30 - , Continous onttributes are discretized by grouping it into groups
+Q31 - K in h - mean algorithm is the number of cluster in the algorithm .
+Q32 - , Nare few hyperparameter of machine learning algorithm are : max_lead , max_node 1 k Gradient descent is method that use to find the best , out come of classification problem . bust
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - , Radial Basis function Kernel work in SVM : is work to find the best fit that can seperate the Classifier .

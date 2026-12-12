@@ -1,0 +1,35 @@
+Q1 - - > D of ↑ A tod 80101011 = CI
+Q2 - [MISSING — REVIEW REQUIRED]
+Q3 - T D со No : 27015 boog boop
+Q4 - - > A
+Q5 - Î - > B
+Q6 - → B
+Q7 - → B
+Q8 - → C
+Q9 - - > A
+Q10 - - Т - > B
+Q11 - → B
+Q12 - → C phob
+Q13 - - > B
+Q14 - - > C
+Q15 - - B
+Q16 - - C
+Q17 - → A
+Q18 - [MISSING — REVIEW REQUIRED]
+Q19 - - > B
+Q20 - → D
+Q21 - Supervised Learning is a type of machine learning learn that Using label jata to predict the output .
+Q22 - . give only 3 accuracy accura for testing testin low datset , It's a really ассика accura су so it's a bad model .
+Q23 - Regression ana FOR . analysis IS a method to evaluate the performance as metrics such as : R - squared , mean absolute error and root mean square error .
+Q24 - 2 Challenges of Machine Learning ! f Collecting the dataset that are correct + Data pre - processing
+Q25 - 2 major applications of data science ; + predict the stock price + health checking system
+Q26 - + Stue Structured data is a data that a machine can easily understand . Mostly it's in a spreadsheet form . + Semi - Stuctured data is a data that a machine both and human Can understand . Mostly it's in XML , HTML form . In order to find an outlier
+Q27 - in the data to set a we need range of data , so if any da ta abnormal distance from that lies an range . It will be outlier . Data
+Q28 - pre - processing is a method which take raw into a data and transform it a meaning ful data So that machine can understand . and analyze .
+Q29 - Data normalization is requried in K - NN because we need to scale huge data so that it can be presented in a smaller range .
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - k in k - mean algorithm represent the number number of clusters or sub subgroups .
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - 1 . In the first graph : + good classification f good distance between the lines @ . In the second graph : f bad classification + good distance between the lines 3 . In the third graph : & good good classification + bad distance between the lines Model MI 30 %
+Q35 - [MISSING — REVIEW REQUIRED]

@@ -1,0 +1,579 @@
+{
+  "experiment": "core_generalized_MCq_layout_output_on_saved_all50_OCR_no_external_API_calls",
+  "students": 50,
+  "pdf_hash_matches": 50,
+  "pages_reprocessed_from_saved_ocr": 200,
+  "page_errors_in_saved_ocr": 0,
+  "gemini_calls": 0,
+  "vision_calls": 0,
+  "cohort_results": {
+    "development_students_1_10": {
+      "mcq": {
+        "baseline_segment_text": {
+          "matched_answers": 200,
+          "coverage_percent": 84.5,
+          "exact_matches": 80,
+          "exact_match_percent": 40.0,
+          "character_accuracy_percent": -574.5,
+          "word_accuracy_percent": -86.5,
+          "normalized_edit_similarity_percent": 10.54
+        },
+        "layout_direct_only_abstaining": {
+          "matched_answers": 200,
+          "coverage_percent": 75.5,
+          "exact_matches": 151,
+          "exact_match_percent": 75.5,
+          "character_accuracy_percent": 75.5,
+          "word_accuracy_percent": 75.5,
+          "normalized_edit_similarity_percent": 75.5
+        },
+        "layout_errors_among_emitted": 0,
+        "review_only_suggestions": 9
+      },
+      "whole_document": {
+        "baseline_segment_text": {
+          "matched_answers": 313,
+          "coverage_percent": 86.26,
+          "exact_matches": 80,
+          "exact_match_percent": 25.56,
+          "character_accuracy_percent": 58.82,
+          "word_accuracy_percent": 28.71,
+          "normalized_edit_similarity_percent": 64.51
+        },
+        "direct_layout_choices_with_abstention": {
+          "matched_answers": 313,
+          "coverage_percent": 80.51,
+          "exact_matches": 134,
+          "exact_match_percent": 42.81,
+          "character_accuracy_percent": 63.5,
+          "word_accuracy_percent": 37.0,
+          "normalized_edit_similarity_percent": 66.76
+        }
+      },
+      "review_suggestion_diagnostic": {
+        "suggestions_scored": 9,
+        "correct_vs_teacher_selection": 8,
+        "incorrect_vs_teacher_selection": 1,
+        "not_scored": 0,
+        "hypothetical_all_suggestions_emitted_exact_percent": 79.5,
+        "note": "Post-hoc diagnostic only; suggestions remain review-only and are not part of production accuracy."
+      }
+    },
+    "not_used_to_tune_layout_decoder_students_11_50": {
+      "mcq": {
+        "baseline_segment_text": {
+          "matched_answers": 787,
+          "coverage_percent": 76.87,
+          "exact_matches": 287,
+          "exact_match_percent": 36.47,
+          "character_accuracy_percent": -1112.58,
+          "word_accuracy_percent": -190.09,
+          "normalized_edit_similarity_percent": 5.56
+        },
+        "layout_direct_only_abstaining": {
+          "matched_answers": 787,
+          "coverage_percent": 67.34,
+          "exact_matches": 519,
+          "exact_match_percent": 65.95,
+          "character_accuracy_percent": 65.95,
+          "word_accuracy_percent": 65.95,
+          "normalized_edit_similarity_percent": 65.95
+        },
+        "layout_errors_among_emitted": 11,
+        "review_only_suggestions": 21
+      },
+      "whole_document": {
+        "baseline_segment_text": {
+          "matched_answers": 1256,
+          "coverage_percent": 80.49,
+          "exact_matches": 289,
+          "exact_match_percent": 23.01,
+          "character_accuracy_percent": 50.32,
+          "word_accuracy_percent": 22.75,
+          "normalized_edit_similarity_percent": 58.94
+        },
+        "direct_layout_choices_with_abstention": {
+          "matched_answers": 1256,
+          "coverage_percent": 73.96,
+          "exact_matches": 485,
+          "exact_match_percent": 38.61,
+          "character_accuracy_percent": 60.74,
+          "word_accuracy_percent": 35.87,
+          "normalized_edit_similarity_percent": 64.28
+        }
+      },
+      "review_suggestion_diagnostic": {
+        "suggestions_scored": 21,
+        "correct_vs_teacher_selection": 20,
+        "incorrect_vs_teacher_selection": 1,
+        "not_scored": 0,
+        "hypothetical_all_suggestions_emitted_exact_percent": 68.49,
+        "note": "Post-hoc diagnostic only; suggestions remain review-only and are not part of production accuracy."
+      }
+    },
+    "all_50": {
+      "mcq": {
+        "baseline_segment_text": {
+          "matched_answers": 987,
+          "coverage_percent": 78.42,
+          "exact_matches": 367,
+          "exact_match_percent": 37.18,
+          "character_accuracy_percent": -1003.55,
+          "word_accuracy_percent": -169.1,
+          "normalized_edit_similarity_percent": 6.21
+        },
+        "layout_direct_only_abstaining": {
+          "matched_answers": 987,
+          "coverage_percent": 69.0,
+          "exact_matches": 670,
+          "exact_match_percent": 67.88,
+          "character_accuracy_percent": 67.88,
+          "word_accuracy_percent": 67.88,
+          "normalized_edit_similarity_percent": 67.88
+        },
+        "layout_errors_among_emitted": 11,
+        "review_only_suggestions": 30
+      },
+      "whole_document": {
+        "baseline_segment_text": {
+          "matched_answers": 1569,
+          "coverage_percent": 81.64,
+          "exact_matches": 369,
+          "exact_match_percent": 23.52,
+          "character_accuracy_percent": 51.79,
+          "word_accuracy_percent": 23.8,
+          "normalized_edit_similarity_percent": 59.87
+        },
+        "direct_layout_choices_with_abstention": {
+          "matched_answers": 1569,
+          "coverage_percent": 75.27,
+          "exact_matches": 619,
+          "exact_match_percent": 39.45,
+          "character_accuracy_percent": 61.22,
+          "word_accuracy_percent": 36.06,
+          "normalized_edit_similarity_percent": 64.7
+        }
+      },
+      "review_suggestion_diagnostic": {
+        "suggestions_scored": 30,
+        "correct_vs_teacher_selection": 28,
+        "incorrect_vs_teacher_selection": 2,
+        "not_scored": 0,
+        "hypothetical_all_suggestions_emitted_exact_percent": 70.72,
+        "note": "Post-hoc diagnostic only; suggestions remain review-only and are not part of production accuracy."
+      }
+    }
+  },
+  "per_student_development_cohort": [
+    {
+      "student_id": "Student_1",
+      "mcq_correct_direct": 17,
+      "mcq_emitted": 17,
+      "mcq_abstained": 3,
+      "review_suggestions": 1,
+      "unmapped_segments": 8
+    },
+    {
+      "student_id": "Student_2",
+      "mcq_correct_direct": 15,
+      "mcq_emitted": 15,
+      "mcq_abstained": 5,
+      "review_suggestions": 2,
+      "unmapped_segments": 1
+    },
+    {
+      "student_id": "Student_3",
+      "mcq_correct_direct": 16,
+      "mcq_emitted": 16,
+      "mcq_abstained": 4,
+      "review_suggestions": 0,
+      "unmapped_segments": 1
+    },
+    {
+      "student_id": "Student_4",
+      "mcq_correct_direct": 15,
+      "mcq_emitted": 15,
+      "mcq_abstained": 5,
+      "review_suggestions": 0,
+      "unmapped_segments": 3
+    },
+    {
+      "student_id": "Student_5",
+      "mcq_correct_direct": 17,
+      "mcq_emitted": 17,
+      "mcq_abstained": 3,
+      "review_suggestions": 1,
+      "unmapped_segments": 0
+    },
+    {
+      "student_id": "Student_6",
+      "mcq_correct_direct": 17,
+      "mcq_emitted": 17,
+      "mcq_abstained": 3,
+      "review_suggestions": 1,
+      "unmapped_segments": 0
+    },
+    {
+      "student_id": "Student_7",
+      "mcq_correct_direct": 13,
+      "mcq_emitted": 13,
+      "mcq_abstained": 7,
+      "review_suggestions": 3,
+      "unmapped_segments": 0
+    },
+    {
+      "student_id": "Student_8",
+      "mcq_correct_direct": 6,
+      "mcq_emitted": 6,
+      "mcq_abstained": 14,
+      "review_suggestions": 0,
+      "unmapped_segments": 17
+    },
+    {
+      "student_id": "Student_9",
+      "mcq_correct_direct": 17,
+      "mcq_emitted": 17,
+      "mcq_abstained": 3,
+      "review_suggestions": 0,
+      "unmapped_segments": 0
+    },
+    {
+      "student_id": "Student_10",
+      "mcq_correct_direct": 18,
+      "mcq_emitted": 18,
+      "mcq_abstained": 2,
+      "review_suggestions": 1,
+      "unmapped_segments": 0
+    }
+  ],
+  "interpretation": "Students 1-10 were used to develop the layout decoder. Students 11-50 were not used to tune its layout rules, so report them separately. This is still a same-dataset evaluation and does not establish external generalization.",
+  "limitations": [
+    "Whole-document references are the supplied workbook transcriptions and were not independently audited.",
+    "Teacher marks record selected choices, not answer-key correctness.",
+    "This tests OCR question assignment and page geometry, not handwritten character recognition.",
+    "All scores count abstentions as empty outputs; emitted-choice accuracy is reported with coverage.",
+    "No scores were modified or filtered to meet a target threshold."
+  ],
+  "per_student_validation_cohort": [
+    {
+      "student_id": "Student_11",
+      "mcq_correct_direct": 14,
+      "mcq_emitted": 15,
+      "mcq_abstained": 5,
+      "review_suggestions": 0,
+      "unmapped_segments": 1
+    },
+    {
+      "student_id": "Student_12",
+      "mcq_correct_direct": 16,
+      "mcq_emitted": 16,
+      "mcq_abstained": 4,
+      "review_suggestions": 0,
+      "unmapped_segments": 4
+    },
+    {
+      "student_id": "Student_13",
+      "mcq_correct_direct": 17,
+      "mcq_emitted": 17,
+      "mcq_abstained": 3,
+      "review_suggestions": 0,
+      "unmapped_segments": 3
+    },
+    {
+      "student_id": "Student_14",
+      "mcq_correct_direct": 0,
+      "mcq_emitted": 0,
+      "mcq_abstained": 20,
+      "review_suggestions": 0,
+      "unmapped_segments": 10
+    },
+    {
+      "student_id": "Student_15",
+      "mcq_correct_direct": 19,
+      "mcq_emitted": 19,
+      "mcq_abstained": 1,
+      "review_suggestions": 0,
+      "unmapped_segments": 0
+    },
+    {
+      "student_id": "Student_16",
+      "mcq_correct_direct": 4,
+      "mcq_emitted": 6,
+      "mcq_abstained": 14,
+      "review_suggestions": 1,
+      "unmapped_segments": 0
+    },
+    {
+      "student_id": "Student_17",
+      "mcq_correct_direct": 14,
+      "mcq_emitted": 14,
+      "mcq_abstained": 6,
+      "review_suggestions": 1,
+      "unmapped_segments": 5
+    },
+    {
+      "student_id": "Student_18",
+      "mcq_correct_direct": 0,
+      "mcq_emitted": 0,
+      "mcq_abstained": 18,
+      "review_suggestions": 0,
+      "unmapped_segments": 0
+    },
+    {
+      "student_id": "Student_19",
+      "mcq_correct_direct": 8,
+      "mcq_emitted": 8,
+      "mcq_abstained": 10,
+      "review_suggestions": 3,
+      "unmapped_segments": 0
+    },
+    {
+      "student_id": "Student_20",
+      "mcq_correct_direct": 15,
+      "mcq_emitted": 15,
+      "mcq_abstained": 4,
+      "review_suggestions": 0,
+      "unmapped_segments": 1
+    },
+    {
+      "student_id": "Student_21",
+      "mcq_correct_direct": 18,
+      "mcq_emitted": 18,
+      "mcq_abstained": 2,
+      "review_suggestions": 1,
+      "unmapped_segments": 3
+    },
+    {
+      "student_id": "Student_22",
+      "mcq_correct_direct": 11,
+      "mcq_emitted": 13,
+      "mcq_abstained": 7,
+      "review_suggestions": 1,
+      "unmapped_segments": 4
+    },
+    {
+      "student_id": "Student_23",
+      "mcq_correct_direct": 10,
+      "mcq_emitted": 10,
+      "mcq_abstained": 10,
+      "review_suggestions": 0,
+      "unmapped_segments": 3
+    },
+    {
+      "student_id": "Student_24",
+      "mcq_correct_direct": 11,
+      "mcq_emitted": 11,
+      "mcq_abstained": 9,
+      "review_suggestions": 1,
+      "unmapped_segments": 5
+    },
+    {
+      "student_id": "Student_25",
+      "mcq_correct_direct": 14,
+      "mcq_emitted": 15,
+      "mcq_abstained": 5,
+      "review_suggestions": 1,
+      "unmapped_segments": 4
+    },
+    {
+      "student_id": "Student_26",
+      "mcq_correct_direct": 13,
+      "mcq_emitted": 13,
+      "mcq_abstained": 7,
+      "review_suggestions": 0,
+      "unmapped_segments": 1
+    },
+    {
+      "student_id": "Student_27",
+      "mcq_correct_direct": 17,
+      "mcq_emitted": 17,
+      "mcq_abstained": 3,
+      "review_suggestions": 1,
+      "unmapped_segments": 3
+    },
+    {
+      "student_id": "Student_28",
+      "mcq_correct_direct": 9,
+      "mcq_emitted": 9,
+      "mcq_abstained": 11,
+      "review_suggestions": 0,
+      "unmapped_segments": 6
+    },
+    {
+      "student_id": "Student_29",
+      "mcq_correct_direct": 18,
+      "mcq_emitted": 18,
+      "mcq_abstained": 2,
+      "review_suggestions": 0,
+      "unmapped_segments": 0
+    },
+    {
+      "student_id": "Student_30",
+      "mcq_correct_direct": 14,
+      "mcq_emitted": 14,
+      "mcq_abstained": 6,
+      "review_suggestions": 1,
+      "unmapped_segments": 1
+    },
+    {
+      "student_id": "Student_31",
+      "mcq_correct_direct": 7,
+      "mcq_emitted": 7,
+      "mcq_abstained": 13,
+      "review_suggestions": 0,
+      "unmapped_segments": 5
+    },
+    {
+      "student_id": "Student_32",
+      "mcq_correct_direct": 19,
+      "mcq_emitted": 19,
+      "mcq_abstained": 1,
+      "review_suggestions": 0,
+      "unmapped_segments": 1
+    },
+    {
+      "student_id": "Student_33",
+      "mcq_correct_direct": 0,
+      "mcq_emitted": 0,
+      "mcq_abstained": 20,
+      "review_suggestions": 0,
+      "unmapped_segments": 25
+    },
+    {
+      "student_id": "Student_34",
+      "mcq_correct_direct": 11,
+      "mcq_emitted": 12,
+      "mcq_abstained": 6,
+      "review_suggestions": 0,
+      "unmapped_segments": 1
+    },
+    {
+      "student_id": "Student_35",
+      "mcq_correct_direct": 14,
+      "mcq_emitted": 14,
+      "mcq_abstained": 6,
+      "review_suggestions": 0,
+      "unmapped_segments": 5
+    },
+    {
+      "student_id": "Student_36",
+      "mcq_correct_direct": 18,
+      "mcq_emitted": 19,
+      "mcq_abstained": 1,
+      "review_suggestions": 0,
+      "unmapped_segments": 4
+    },
+    {
+      "student_id": "Student_37",
+      "mcq_correct_direct": 16,
+      "mcq_emitted": 16,
+      "mcq_abstained": 4,
+      "review_suggestions": 0,
+      "unmapped_segments": 1
+    },
+    {
+      "student_id": "Student_38",
+      "mcq_correct_direct": 17,
+      "mcq_emitted": 18,
+      "mcq_abstained": 2,
+      "review_suggestions": 0,
+      "unmapped_segments": 2
+    },
+    {
+      "student_id": "Student_39",
+      "mcq_correct_direct": 15,
+      "mcq_emitted": 15,
+      "mcq_abstained": 5,
+      "review_suggestions": 0,
+      "unmapped_segments": 2
+    },
+    {
+      "student_id": "Student_40",
+      "mcq_correct_direct": 18,
+      "mcq_emitted": 18,
+      "mcq_abstained": 2,
+      "review_suggestions": 1,
+      "unmapped_segments": 0
+    },
+    {
+      "student_id": "Student_41",
+      "mcq_correct_direct": 18,
+      "mcq_emitted": 18,
+      "mcq_abstained": 2,
+      "review_suggestions": 0,
+      "unmapped_segments": 0
+    },
+    {
+      "student_id": "Student_42",
+      "mcq_correct_direct": 16,
+      "mcq_emitted": 16,
+      "mcq_abstained": 4,
+      "review_suggestions": 0,
+      "unmapped_segments": 2
+    },
+    {
+      "student_id": "Student_43",
+      "mcq_correct_direct": 14,
+      "mcq_emitted": 14,
+      "mcq_abstained": 6,
+      "review_suggestions": 4,
+      "unmapped_segments": 2
+    },
+    {
+      "student_id": "Student_44",
+      "mcq_correct_direct": 19,
+      "mcq_emitted": 19,
+      "mcq_abstained": 1,
+      "review_suggestions": 0,
+      "unmapped_segments": 5
+    },
+    {
+      "student_id": "Student_45",
+      "mcq_correct_direct": 16,
+      "mcq_emitted": 16,
+      "mcq_abstained": 4,
+      "review_suggestions": 0,
+      "unmapped_segments": 0
+    },
+    {
+      "student_id": "Student_46",
+      "mcq_correct_direct": 17,
+      "mcq_emitted": 17,
+      "mcq_abstained": 0,
+      "review_suggestions": 0,
+      "unmapped_segments": 3
+    },
+    {
+      "student_id": "Student_47",
+      "mcq_correct_direct": 6,
+      "mcq_emitted": 7,
+      "mcq_abstained": 13,
+      "review_suggestions": 1,
+      "unmapped_segments": 2
+    },
+    {
+      "student_id": "Student_48",
+      "mcq_correct_direct": 10,
+      "mcq_emitted": 10,
+      "mcq_abstained": 7,
+      "review_suggestions": 1,
+      "unmapped_segments": 11
+    },
+    {
+      "student_id": "Student_49",
+      "mcq_correct_direct": 12,
+      "mcq_emitted": 13,
+      "mcq_abstained": 7,
+      "review_suggestions": 2,
+      "unmapped_segments": 1
+    },
+    {
+      "student_id": "Student_50",
+      "mcq_correct_direct": 14,
+      "mcq_emitted": 14,
+      "mcq_abstained": 6,
+      "review_suggestions": 1,
+      "unmapped_segments": 2
+    }
+  ]
+}

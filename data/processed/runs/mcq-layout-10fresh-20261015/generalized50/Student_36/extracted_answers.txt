@@ -1,0 +1,35 @@
+Q1 - A
+Q2 - C challenges of Machine learning Elucidate any 1 . Difficult means that based on my It solution to the problem . everywhere but finding the is experience , dataset current problem is really hard dataset to our right accuracy is low . sometime the depends on the others to Some prediction need Online Irediction , we need . : Amazon vector . For example but we couldn't get exact prediction prediction can do the interest or their favourite things so the data of human TS quite not correct . accuracy technique to predict on Our problems S. Finding the processing is a way or or technique to Data pre -
+Q3 - B
+Q4 - . C
+Q5 - . B
+Q6 - . R
+Q7 - . A
+Q8 - . D
+Q9 - D
+Q10 - B
+Q11 - B
+Q12 - . C
+Q13 - . B
+Q14 - C
+Q15 - C
+Q16 - C stob A
+Q17 - [MISSING — REVIEW REQUIRED]
+Q18 - C
+Q19 - A
+Q20 - . C page 1/14
+Q21 - / Supervised learning is modeling of the and dependencies between the output and prediction input and get the prediction result , the future data will be following the old result . human TS a teacher , it's provide the training data for the input and prediction input input and and output
+Q22 - [MISSING — REVIEW REQUIRED]
+Q23 - % . Regression data . applications of data science 25/2 Major data science to predict the Health Sector : we use Symthons of the patience order Ex : Amazon Online Prediction - prediction : prediction of Sy stam
+Q24 - / dataset that give accurate to find the
+Q25 - [MISSING — REVIEW REQUIRED]
+Q26 - / Distinguish between the terms Semi - Structured Structured some Degree data High Degree data need to do data processing Can be readable by computer Store in spreadsheet in order to make computer : ( csv .. ) understand Example For example . ( Ison ) analysis : is the analyze related the numerical
+Q27 - / In order to find out the outlier in the data we need to know - Virtualization calculate distance . mean the number of class .
+Q28 - / machine learning algorithms . transform study and filtering raw data into the format that the computer can understand Name few hyperparameters of machine learning
+Q29 - . because big data so difficult to handle التو ماجد to pousses you cow labott
+Q30 - % for prediction data .
+Q31 - / Kin ти K - mean algorithm mean of MI Model has high accuracy of
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - .31 IS unsupervised learning page 3/2
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

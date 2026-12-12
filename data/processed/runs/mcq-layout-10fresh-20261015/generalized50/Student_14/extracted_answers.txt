@@ -1,0 +1,35 @@
+Q1 - [MISSING — REVIEW REQUIRED]
+Q2 - [MISSING — REVIEW REQUIRED]
+Q3 - [MISSING — REVIEW REQUIRED]
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - [MISSING — REVIEW REQUIRED]
+Q6 - [MISSING — REVIEW REQUIRED]
+Q7 - [MISSING — REVIEW REQUIRED]
+Q8 - [MISSING — REVIEW REQUIRED]
+Q9 - [MISSING — REVIEW REQUIRED]
+Q10 - % B
+Q11 - B
+Q12 - [MISSING — REVIEW REQUIRED]
+Q13 - [MISSING — REVIEW REQUIRED]
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - % D
+Q16 - [MISSING — REVIEW REQUIRED]
+Q17 - [MISSING — REVIEW REQUIRED]
+Q18 - [MISSING — REVIEW REQUIRED]
+Q19 - % B
+Q20 - [MISSING — REVIEW REQUIRED]
+Q21 - OD 12 % C ) . Supervised Learning is a machine learning model for that it train computers wilby feeding labeled data that to do learning .
+Q22 - ) . Model M1 has 99 % accuracy for trainning dataset and 30 % accuraky for testing dataset . Ho Comment : Model ML still needs to do more optimization by changing some dependant veepara- meher and . Regression analysis is a technique to identifly
+Q23 - ) the the relationship between features and to output the continious value prediction .
+Q24 - % . Elucidat amy two challenge of Machine Learning : + Data preprocessing : data must be clean and properly segregate the content . If the dota model is ted with rubbish data , it will also prodout put rubbish . selection : identifying the relationships features + and dependant variables that idependent between affect & the performance of the would optimizly model .
+Q25 - List out any two major applications of data science : + Real Estate price prediction + Medical sector : Heart disease detection / analysis . 0/0
+Q26 - ) + Structure data : are data with proper that comes with proper rows & colunm ( table format ) , + semist Ex : database data ; excel format ; csv CSV . . + semi structured data - Aris datatype that structure in various format such as XML ; JSON ; HTML ....
+Q27 - ) . We can find out an outier in the Dota by + Visualization calculatining distances from the between data points + sorting technique
+Q28 - ) . Data pre processing # is is the the process process to prepare data befor it gets into the analysis or modelting Phase which could mean the data is biased and leads to rubbish model . Data preprocessing includes : Data profiling , cleansing transnformation , reduction , extraction and normalization . @lo ( 2 ) / ( 4 )
+Q29 - ) . Data normalization is required in K - NN because K - NN ot algorithm is a classification algorith that need to group ) categorised data when data is large it leads to K - NN to provide inaccurate the distances class and . it comsume more time to compute
+Q30 - ) . The continous attributes are discretized by using the regression methods for instance : Linear Regression ,
+Q31 - & D D ) K in Kmeans algorithm represent number of clusters .
+Q32 - ) . Hyperparameters of machine learning algorithm no + Accuracy + Confusion matix + Evaluation + time complexity 0/14
+Q33 - ) . Gradient Unsupervised descent is an algorithmn to machine learning classification technique which is to find relationship between parent - child data . predicted data .
+Q34 - ) + Picture 1 , classifier 1 : the model classifies well by spilting the two class with enough length between each class + Classifier 2 : the modeh SUM model , classifies the data poorly where it has several datapoints in between the parallel lines ( classifier lines ) + Clarifier 3 : the SVM mode classifies the cata into two classes but the entenge distance between the parallel lines are still small .
+Q35 - [MISSING — REVIEW REQUIRED]

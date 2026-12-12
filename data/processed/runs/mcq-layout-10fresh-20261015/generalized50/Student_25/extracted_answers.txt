@@ -1,0 +1,35 @@
+Q1 - [MISSING — REVIEW REQUIRED]
+Q2 - . A. Little or No auto correlation . C Zevo Distance
+Q3 - . A. Hamming of 4
+Q4 - . B. regression of A
+Q5 - 6. B. Random forest 6C Boosting
+Q6 - [MISSING — REVIEW REQUIRED]
+Q7 - . A. Zera
+Q8 - . C Tvun
+Q9 - 2. Points
+Q10 - B. Mean
+Q11 - ==== A. a real number
+Q12 - . C. feature selection
+Q13 - [MISSING — REVIEW REQUIRED]
+Q14 - C. time series regression
+Q15 - . B. Logistic algorithm ( model Variables )
+Q16 - C. parameters of ML
+Q17 - A. True
+Q18 - C. Along diagonal
+Q19 - B. TP / ( TP + FN )
+Q20 - C. Margin points Page 1 of 4 이 CI
+Q21 - Supervised learning is an algorithm that the Labels data trains for model have for . KNN prediction , telinear regression data . Supervised learning + Nat SVM . analysis iS used to predicted
+Q22 - . model MI is bed because it only 30 % of accuracy between data that have provide . ItA
+Q23 - Regression Values . Continuous is positive integer . K - means algorithm
+Q24 - algorithm to
+Q25 - list rating ( in KNN ) science . regonition credi Video cars fan t A - driving Self of Machine learning Elucidate any two challeges divides . a dataset of of
+Q26 - Structured data is cuell organized data in which can be easier understand by Kernal -Semi Structured data is low - organized data in . which can be hard understand by Hernal human like . CSV YML .
+Q27 - data . Et . Age : the population of the population . is different So Age . 200 the classifiers the Linear performace of
+Q28 - Data preprocessing is the process before appying the data . ML algorithms .. There many step such as data cleasing data transform date
+Q29 - [MISSING — REVIEW REQUIRED]
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - K in applications of data out any two major
+Q32 - . hyperparameters of machine Learning algorithms Variables . is ML algorithms try to optimize model
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - . Outlier in Data is find Data that 13 , 24 different , 30,200 , 40

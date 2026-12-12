@@ -1,0 +1,35 @@
+Q1 - [MISSING — REVIEW REQUIRED]
+Q2 - B is reliable for analysis and trawing .
+Q3 - B ,
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - A
+Q6 - A
+Q7 - B
+Q8 - С
+Q9 - A
+Q10 - C
+Q11 - B
+Q12 - C
+Q13 - B
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - D
+Q16 - D
+Q17 - B
+Q18 - C
+Q19 - D
+Q20 - C Z
+Q21 - Supervised leaming iS a type of machine learning algorithm that learn to predict new values based on past observation of a given labeled dataset . too much
+Q22 - Model Me TS the result of not providing enough tre training data or not splitting the training and testing data set correctly result in a high accuracy for training while it performed poorly он new unseen data .
+Q23 - [MISSING — REVIEW REQUIRED]
+Q24 - [MISSING — REVIEW REQUIRED]
+Q25 - Major applications of data sciences are for -Re commendation system streaming streaming platform Image search for e - commerce
+Q26 - Distinguish between Structured and semi - structured data . with - Structured data ave data that comes ай Orderly manner In the form of rows and columns . For example database , spreed sheet . -Semi - structured data are data that is sturctured but in an unordered manner . It can comes in ти different format well For example JSON and XML . as
+Q27 - To detect outlier in a data set which is needed to analyse and produce reliable data we сам вет Culculate the zscore zecove for each data row . which will determine if тв the data is an outlier depending он the result .
+Q28 - Data pre - processing is the process in a data Science life cycle that involve cleaning data , handling missing data and / or transforming data so that the dater
+Q29 - Data normalization is important and required for K - NN because K - NN IS a type of lazy machine that doesn't need training . and All the learning algorithm data are mostly classified based On calculation of the distance between each point 04 the plane .
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - [MISSING — REVIEW REQUIRED]
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

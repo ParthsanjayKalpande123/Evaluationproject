@@ -1,0 +1,35 @@
+Q1 - C
+Q2 - c
+Q3 - D of 6 on CI Hose
+Q4 - D Tram - Test set ratio Lov
+Q5 - A
+Q6 - B
+Q7 - B
+Q8 - D
+Q9 - Ө
+Q10 - B NOT
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - C
+Q13 - B رہیں
+Q14 - B с
+Q15 - B
+Q16 - B
+Q17 - no B Page 1 of 6
+Q18 - ८
+Q19 - A
+Q20 - B
+Q21 - Supervised Learning is a type of machine learning that oune used to train and predict that data are labeled .
+Q22 - Model M1 is not a good model , despite bemg able to get a 99 % accuracy for tram dataset it still fails at the testing dataset . This can occur to certam reasons : - Lack of Dataset - Bad feature Selection Тоо many outliers I No Feature Engineering .
+Q23 - Regression Analysis is the monitoring of the relationship between variables with contronous value .
+Q24 - 2 challenges of Machine Learning : - Data : This is a major problem , even with the best ML Algorithms with bad data the output would also be bad . Da no 5 of 6 จ Uncertainties : Despite having enough data to 8 e tram the model , this still could not determme the performance . Smee uncertainties may occur , it may effect it's performance .
+Q25 - 2 major applications of data science : Heart - Failure Prediction Classifying of Tumor is Dormant or Malignant . Page 2 of 6 To find
+Q26 - Structured Data Semi - Structured Data tabular format - Are in Not in tabular format Has all features that Has features all mixed buikis up conclusion format of Excel , CSV - format of image , video , Sound
+Q27 - the outlier in the Data we could W perform a standard deviation by using using the mean as a middle point to determine which data is furthest , the the fut furthest are the outliers .
+Q28 - Data pre - processmg is a stage in the data science life - cycle . Durmg this stage is where we pre pare the data set in order to feed it to the model for th tram and Testing . In this stage , wa perform mg : ---- handing miss value Outlier Detection feature Selection Feature Engineering
+Q29 - Data normalization is required . K - NN , because we need to divide the data set into class ΟΥ group that has similar property . This will allow the k - NN model to train with table labeled data and precisely make better prediction .
+Q30 - Continuous Attributes are discretized by calculating the the mean of the Attribute and measure the distance from one another .
+Q31 - k in K K - means algorithms refers to the e number of clusters that we will use to divide the data data set set into when fiting fiti the model .
+Q32 - A few hyperparameters of ML Algorith ithms : H -n - estimators boc mean داو ۲ media neighbors bom of ti best of k number of clusters
+Q33 - Gradient Descent is the derivative value of the dependent variable , where it alters the frial output of every calculation with SVM .
+Q34 - Comment on the performance of the classifiers Classifier 1 : this is a good classifier , whereas there are no mis - classification and it remamsa , able to se Separate the data properly and has a decent дар between the Imear boundaries . ราก of : Lobom un - x Classifier 2 : this 19 a not a good classifier . There seems to be 2 different types of of data data within the Imear bound arres gap . But it Despite having a decent gap lenght , it Still s mis -classify data properly . Classifier 3 : this is an ok classifier Even though there are 20 MAIS mis- classification with the data , this classifier has a rather small gap between the linear boundaries .
+Q35 - Radial Basts Function Kernel work in SVM by measuring and and comparing the Distance of the data from the Imear boundaries . bod Page 6 of c

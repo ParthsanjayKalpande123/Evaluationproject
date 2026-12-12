@@ -1,0 +1,35 @@
+Q1 - The first classifiers is a better classifiers but not perfect yet , beacas because the Line is nearly Home # to the data points . So it can effect to accuracy . Health care sector : use to analyze th diseas of patient .
+Q2 - The secod second classifiers : is the bad one because , the some norithm rata can't point classifiore is in the data support properly Vectors . 2 # 1 Ecomerce application use to analyze the user interest and etc.
+Q3 - The & third classifiers is the classifiers perfect . peformance in of this HH three bolgotab Because the support vectors can classifiers data properly and the space between Line and data is better . This algorithm can have more accuracy in theis Classifiers .
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - [MISSING — REVIEW REQUIRED]
+Q6 - [MISSING — REVIEW REQUIRED]
+Q7 - [MISSING — REVIEW REQUIRED]
+Q8 - [MISSING — REVIEW REQUIRED]
+Q9 - [MISSING — REVIEW REQUIRED]
+Q10 - [MISSING — REVIEW REQUIRED]
+Q11 - D. All of the mentioned
+Q12 - plob with pract1920 13 with food otob to mortonggo room out me AND ford 128 195/9752 Frotting 27:00 11 / 09 /
+Q13 - [MISSING — REVIEW REQUIRED]
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - % B. Logistic regression parameter of the MI algorithm ( model variable )
+Q16 - [MISSING — REVIEW REQUIRED]
+Q17 - [MISSING — REVIEW REQUIRED]
+Q18 - [MISSING — REVIEW REQUIRED]
+Q19 - [MISSING — REVIEW REQUIRED]
+Q20 - % E. Margin points B
+Q21 - C. Zero
+Q22 - [MISSING — REVIEW REQUIRED]
+Q23 - [MISSING — REVIEW REQUIRED]
+Q24 - [MISSING — REVIEW REQUIRED]
+Q25 - % . List out any two major application of data Science :
+Q26 - [MISSING — REVIEW REQUIRED]
+Q27 - [MISSING — REVIEW REQUIRED]
+Q28 - % Data pre - processing is the process that we use to clean the dataset to make sure data set doesn't have null value in any column computer and . tranform data to a form that can understood by
+Q29 - [MISSING — REVIEW REQUIRED]
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - A. Hamming Distance
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]

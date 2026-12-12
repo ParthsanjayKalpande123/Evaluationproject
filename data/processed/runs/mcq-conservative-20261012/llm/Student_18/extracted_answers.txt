@@ -1,0 +1,35 @@
+Q1 - [MISSING — REVIEW REQUIRED]
+Q2 - O
+Q3 - 14. 13. C R
+Q4 - [MISSING — REVIEW REQUIRED]
+Q5 - 15. 16. A C
+Q6 - [MISSING — REVIEW REQUIRED]
+Q7 - 17. 18 . A.
+Q8 - A
+Q9 - [MISSING — REVIEW REQUIRED]
+Q10 - II
+Q11 - [MISSING — REVIEW REQUIRED]
+Q12 - [MISSING — REVIEW REQUIRED]
+Q13 - [MISSING — REVIEW REQUIRED]
+Q14 - [MISSING — REVIEW REQUIRED]
+Q15 - [MISSING — REVIEW REQUIRED]
+Q16 - [MISSING — REVIEW REQUIRED]
+Q17 - [MISSING — REVIEW REQUIRED]
+Q18 - [MISSING — REVIEW REQUIRED]
+Q19 - [MISSING — REVIEW REQUIRED]
+Q20 - [MISSING — REVIEW REQUIRED]
+Q21 - Supervised learning is the modem langage of algorithm model that already know ouput & imput but , giving to input to machine and give predict the output and keep going until get high level of the export . ( 23 23 . Begression analysis is the process of machine learning that are trying to understand , learning , analying the retastion . -ship of data- ( 27 ) We can use outlier delection .
+Q22 - [MISSING — REVIEW REQUIRED]
+Q23 - [MISSING — REVIEW REQUIRED]
+Q24 - [MISSING — REVIEW REQUIRED]
+Q25 - [MISSING — REVIEW REQUIRED]
+Q26 - [MISSING — REVIEW REQUIRED]
+Q27 - [MISSING — REVIEW REQUIRED]
+Q28 - [MISSING — REVIEW REQUIRED]
+Q29 - Data normalization is require in k - NN becasus it is procees of preparat . in which help organize the difficult to underston data into " normal scale . A ᄇ
+Q30 - [MISSING — REVIEW REQUIRED]
+Q31 - [MISSING — REVIEW REQUIRED]
+Q32 - [MISSING — REVIEW REQUIRED]
+Q33 - [MISSING — REVIEW REQUIRED]
+Q34 - [MISSING — REVIEW REQUIRED]
+Q35 - [MISSING — REVIEW REQUIRED]
