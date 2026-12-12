@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.venv-trocr/
+data/processed/
+/frontend/data/
+/reports/
+/ocr_performance_comparison.png
+/Review 1 PPT (1).pptx (1).pdf

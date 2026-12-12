@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="A formal, single-student evaluation of handwriting OCR output against a transcription reference."
+    >
+    <title>OCR Model Evaluation | Assessment Analytics</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#overview" aria-label="Assessment Analytics home">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span class="brand-copy">
+            <strong>Assessment</strong>
+            <span>ANALYTICS</span>
+          </span>
+        </a>
+
+        <div class="nav-caption">WORKSPACE</div>
+        <nav class="primary-nav">
+          <a class="nav-item active" href="#overview">
+            <span class="nav-icon" aria-hidden="true">▦</span>
+            <span>Evaluation overview</span>
+          </a>
+          <a class="nav-item" href="#cohort-results">
+            <span class="nav-icon" aria-hidden="true">↗</span>
+            <span>Before / after</span>
+          </a>
+          <a class="nav-item" href="#question-audit">
+            <span class="nav-icon" aria-hidden="true">≡</span>
+            <span>Question audit</span>
+          </a>
+          <a class="nav-item" href="#methodology">
+            <span class="nav-icon" aria-hidden="true">ⓘ</span>
+            <span>Methodology</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-foot">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Local evaluation report</span>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="breadcrumb">MODEL VALIDATION <span>/</span> OCR EVALUATION</div>
+          <div class="topbar-meta">
+            <span class="pilot-label">COHORT RESULTS</span>
+            <span class="avatar" aria-hidden="true">S</span>
+          </div>
+        </header>
+
+        <div class="page-content">
+          <section class="page-heading" id="overview">
+            <div>
+              <p class="eyebrow">HANDWRITING RECOGNITION</p>
+              <h1>OCR evaluation results</h1>
+              <p class="page-subtitle">
+                Cohort-level MCQ outcomes before and after post-OCR processing,
+                with a separate individual model comparison.
+              </p>
+            </div>
+            <div class="report-identity">
+              <span class="identity-label">COHORT RUN</span>
+              <strong>50 students</strong>
+              <span id="cohort-run-label">Saved Vision OCR · layout postprocessor</span>
+            </div>
+          </section>
+
+          <section class="section-block" id="cohort-results" aria-labelledby="cohort-title">
+            <div class="section-heading cohort-heading">
+              <div>
+                <p class="eyebrow">COHORT EVALUATION</p>
+                <h2 id="cohort-title">MCQ results before and after post-OCR</h2>
+                <p class="section-description">
+                  The post-OCR layout decoder reuses the saved Vision output; it
+                  does not run OCR again.
+                </p>
+              </div>
+              <div class="phase-toggle" role="group" aria-label="Select post-OCR evaluation stage">
+                <button class="phase-button" data-phase="before" type="button" aria-pressed="false">Before post-OCR</button>
+                <button class="phase-button selected" data-phase="after" type="button" aria-pressed="true">After post-OCR</button>
+              </div>
+            </div>
+            <p class="phase-description" id="phase-description"></p>
+            <div class="cohort-grid" id="cohort-metrics"></div>
+            <p class="confidence-footnote" id="confidence-footnote"></p>
+
+            <div class="whole-document-heading">
+              <div>
+                <p class="eyebrow">DESCRIPTIVE ANSWERS</p>
+                <h3>Whole-document transcription agreement</h3>
+              </div>
+              <span class="muted-small">Workbook reference · higher is better</span>
+            </div>
+            <div class="cohort-table-scroll">
+              <table class="cohort-text-table">
+                <thead>
+                  <tr>
+                    <th scope="col" rowspan="2">COHORT</th>
+                    <th scope="col" rowspan="2">ANSWER PAIRS</th>
+                    <th scope="colgroup" colspan="3">BEFORE POST-OCR</th>
+                    <th scope="colgroup" colspan="3">AFTER POST-OCR</th>
+                  </tr>
+                  <tr>
+                    <th scope="col">CHAR. ACC.</th>
+                    <th scope="col">WORD ACC.</th>
+                    <th scope="col">EDIT SIMILARITY</th>
+                    <th scope="col">CHAR. ACC.</th>
+                    <th scope="col">WORD ACC.</th>
+                    <th scope="col">EDIT SIMILARITY</th>
+                  </tr>
+                </thead>
+                <tbody id="whole-document-rows"></tbody>
+              </table>
+            </div>
+            <p class="cohort-caveat">
+              MCQ correctness is agreement with the teacher-recorded student
+              choice, not answer-key correctness. The supplied transcription
+              workbook was not independently adjudicated.
+            </p>
+          </section>
+
+          <section class="section-block individual-heading" id="individual-results" aria-labelledby="individual-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">INDIVIDUAL MODEL TEST</p>
+                <h2 id="individual-title">Student 10 · TrOCR and Google Vision</h2>
+                <p class="section-description">Detailed comparison against the visible-transcription reference.</p>
+              </div>
+              <div class="report-identity individual-identity">
+                <span class="identity-label">TrOCR MODEL</span>
+                <strong id="student-id">Student 10</strong>
+                <span id="model-label">Single-student evaluation</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="notice notice-caution" aria-label="Study scope">
+            <span class="notice-icon" aria-hidden="true">!</span>
+            <div>
+              <strong>Preliminary, single-student result</strong>
+              <p id="scope-note">
+                This pilot is not evidence of performance on other students or
+                layouts.
+              </p>
+            </div>
+          </section>
+
+          <section class="section-block" aria-labelledby="summary-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">PRIMARY RESULTS</p>
+                <h2 id="summary-title">Performance summary</h2>
+              </div>
+              <span class="sample-chip" id="sample-count">Loading sample…</span>
+            </div>
+
+            <div class="model-cards" id="model-cards" aria-live="polite"></div>
+          </section>
+
+          <section class="section-block" aria-labelledby="metrics-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">PAIRED METRICS</p>
+                <h2 id="metrics-title">Text agreement with reference</h2>
+              </div>
+              <div class="metric-legend" aria-label="Chart legend">
+                <span><i class="legend-swatch vision" aria-hidden="true"></i>Google Vision</span>
+                <span><i class="legend-swatch trocr" aria-hidden="true"></i>TrOCR</span>
+                <span class="muted-small">Higher is better</span>
+              </div>
+            </div>
+            <div class="metric-panel" id="metric-panel"></div>
+          </section>
+
+          <section class="section-block" aria-labelledby="mcq-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">OBJECTIVE ANSWERS</p>
+                <h2 id="mcq-title">MCQ choice accuracy</h2>
+              </div>
+              <span class="muted-small">Case-insensitive option match</span>
+            </div>
+            <div class="mcq-panel" id="mcq-panel"></div>
+            <p class="sensitivity-note" id="sensitivity-note"></p>
+          </section>
+
+          <section class="section-block" id="question-audit" aria-labelledby="audit-title">
+            <div class="section-heading audit-heading">
+              <div>
+                <p class="eyebrow">ANSWER-LEVEL REVIEW</p>
+                <h2 id="audit-title">Question audit</h2>
+                <p class="section-description">
+                  Compare the reference, Google Vision baseline, and TrOCR
+                  prediction for each question.
+                </p>
+              </div>
+              <button class="button button-secondary" id="download-csv" type="button">
+                <span aria-hidden="true">↓</span> Download CSV
+              </button>
+            </div>
+
+            <div class="table-toolbar">
+              <div class="filter-group" role="group" aria-label="Filter answers by type">
+                <button class="filter-button selected" data-filter="all" type="button" aria-pressed="true">All questions</button>
+                <button class="filter-button" data-filter="mcq" type="button" aria-pressed="false">MCQ</button>
+                <button class="filter-button" data-filter="written" type="button" aria-pressed="false">Written</button>
+              </div>
+              <label class="search-control">
+                <span class="visually-hidden">Search answers</span>
+                <span aria-hidden="true">⌕</span>
+                <input id="answer-search" type="search" placeholder="Search questions or text">
+              </label>
+              <label class="checkbox-control">
+                <input id="mismatches-only" type="checkbox">
+                <span>Mismatches only</span>
+              </label>
+            </div>
+
+            <div class="table-scroll">
+              <table class="answer-table">
+                <thead>
+                  <tr>
+                    <th scope="col">QUESTION</th>
+                    <th scope="col">REFERENCE TRANSCRIPTION</th>
+                    <th scope="col">GOOGLE VISION</th>
+                    <th scope="col">TrOCR</th>
+                    <th scope="col">STATUS</th>
+                  </tr>
+                </thead>
+                <tbody id="answer-rows">
+                  <tr><td class="loading-cell" colspan="5">Loading question-level results…</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-footer" id="table-footer"></div>
+          </section>
+
+          <section class="section-block" id="methodology" aria-labelledby="method-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">INTERPRETATION</p>
+                <h2 id="method-title">Methodology &amp; limitations</h2>
+              </div>
+            </div>
+            <div class="method-grid">
+              <article class="method-card">
+                <div class="method-icon" aria-hidden="true">01</div>
+                <div>
+                  <h3>Reference and sample</h3>
+                  <p>
+                    Predictions are compared with the supplied exact-visible-
+                    transcription workbook. Confirmed rows form the primary
+                    sample; unavailable answers are not scored. A partly cut-off
+                    answer is excluded from primary metrics and shown in
+                    sensitivity results.
+                  </p>
+                </div>
+              </article>
+              <article class="method-card">
+                <div class="method-icon" aria-hidden="true">02</div>
+                <div>
+                  <h3>How to read the metrics</h3>
+                  <p>
+                    Text is normalized with Unicode NFKC and collapsed
+                    whitespace. Character and word accuracy use pooled edit
+                    distance and can fall below zero on poor predictions.
+                    Normalized edit similarity accounts for the longer string.
+                    MCQ accuracy compares option letters without case.
+                  </p>
+                </div>
+              </article>
+              <article class="method-card method-card-wide">
+                <div class="method-icon" aria-hidden="true">03</div>
+                <div>
+                  <h3>Model-input limitation</h3>
+                  <p id="method-note">
+                    TrOCR used answer-line crops based on word boxes from the
+                    existing Google Vision result. It therefore does not
+                    represent an independent, full-page TrOCR run and may miss
+                    writing not detected by Vision. Segmentation and question
+                    assignment can also affect the text compared here.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="formula-note" id="formula-note"></div>
+          </section>
+
+          <footer class="page-footer">
+            <span>ASSESSMENT ANALYTICS <span class="footer-divider">•</span> MODEL VALIDATION</span>
+            <span>For research review only · Not a grading decision</span>
+          </footer>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

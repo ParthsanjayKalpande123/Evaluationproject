@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "default_profile": "automatic",
+  "reading_order": "auto",
+  "preprocessing": {
+    "selected_variant": "original",
+    "comparison_variants": [
+      "original",
+      "autocontrast",
+      "contrast_1_25",
+      "median_3",
+      "threshold_170"
+    ],
+    "compare_first_page_only": true,
+    "variants_are_sent_to_ocr": false
+  },
+  "segmentation": {
+    "name": "automatic",
+    "reading_order": "auto",
+    "left_region_fraction": 0.35,
+    "minimum_evidence_score": 0.52,
+    "maximum_ocr_marker_confidence": 0.2,
+    "section_pattern": "^\\s*(?:part|section|unit)\\s+(?P<section>[A-Za-z0-9IVXivx]+)(?:\\s*[:.)-]\\s*|\\s+|$)(?P<rest>.*)$",
+    "question_patterns": [
+      {
+        "name": "question_prefix",
+        "expression": "^\\s*(?:question|q)\\s*(?P<label>\\d+(?:\\.\\d+)*(?:\\([A-Za-z0-9ivxIVX]+\\))?)\\s*[:.)-]?\\s*(?P<rest>.*)$"
+      },
+      {
+        "name": "hierarchical_label",
+        "expression": "^\\s*(?P<label>\\d+(?:\\.\\d+)*\\([A-Za-z0-9ivxIVX]+\\))\\s*[.):\\-]?\\s*(?P<rest>.*)$"
+      },
+      {
+        "name": "numbered_label",
+        "expression": "^\\s*(?P<label>\\d+(?:\\.\\d+)*)(?:[.):\\-]\\s*|\\s+|$)(?P<rest>.*)$"
+      }
+    ]
+  },
+  "preprocessing_policy": {
+    "default": "no_change",
+    "deskew": "not_implemented",
+    "cropping": "not_implemented",
+    "rotation_correction": "source_pdf_rotation_only",
+    "binary_threshold": "comparison_only"
+  }
+}
